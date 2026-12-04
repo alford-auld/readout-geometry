@@ -1,0 +1,7 @@
+# H1: hbar frozen at 1e-3 (log_hbar_init = ln 1e-3).
+model_type: pse
+data: data/train_100m
+total_tokens: 20000000
+model:
+  learn_hbar: false
+  log_hbar_init: -6.907755278982137

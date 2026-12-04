@@ -1,0 +1,4 @@
+# Tier 1: main PSE model, m = 4n, 100M tokens = 12207 steps.
+model_type: pse
+data: data/train_100m
+total_tokens: 100000000

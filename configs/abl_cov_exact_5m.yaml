@@ -1,0 +1,7 @@
+# Upper reference: exact covariance leakage in training (materialized Hessians, O(n^2 m) per
+# token), 5M tokens = 610 steps.
+model_type: pse
+data: data/train_100m
+total_tokens: 5000000
+model:
+  cov_mode: exact

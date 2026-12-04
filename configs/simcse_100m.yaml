@@ -1,0 +1,6 @@
+# Tier 1: SimCSE-small on the two corrupted views (views: noise) + 0.1 x MLM on view 1.
+model_type: simcse
+data: data/train_100m
+total_tokens: 100000000
+baseline:
+  views: noise

@@ -1,0 +1,5 @@
+# Tier 1: TSDAE (deletion noise 0.6, 2-layer decoder attending only to the pooled vector).
+model_type: tsdae
+data: data/train_100m
+total_tokens: 100000000
+baseline: {}

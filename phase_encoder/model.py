@@ -417,7 +417,7 @@ class SentenceHead(nn.Module):
     def __init__(self, cfg: ModelConfig):
         super().__init__()
         self.g_s = mx.zeros((cfg.n_modes,))
-        self.log_tau = mx.array(0.0)
+        self.log_tau = mx.array(float(cfg.log_tau_init))
 
     def __call__(self, state: State, pad_mask):
         m = pad_mask.astype(state.b.dtype)[..., None]

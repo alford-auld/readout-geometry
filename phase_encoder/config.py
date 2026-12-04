@@ -31,6 +31,7 @@ class ModelConfig:
     learn_hbar: bool = True
     log_hbar_init: float = 0.0      # H1 ablation: learn_hbar=False, log_hbar_init=log(1e-3)
     zero_c: bool = False            # H3 ablation: c := 0 after every operation
+    log_tau_init: float = 0.0       # sentence-head temperature; Sigma_K = tau / sum(Lambda)
 
     @property
     def hidden(self) -> int:
@@ -65,6 +66,26 @@ class TrainConfig:
     seed: int = 0
     model: ModelConfig = field(default_factory=ModelConfig)
     noise: NoiseConfig = field(default_factory=NoiseConfig)
+    # --- training loop (phase_encoder/train.py) ---
+    model_type: str = "pse"         # pse | bert | simcse | tsdae
+    baseline: dict = field(default_factory=dict)   # kwargs of the baseline's config dataclass
+    data_dir: str = "data"          # noise tables (typo/synonym)
+    seq_len: int = 128              # batches are padded to this length; steps = tokens/(B*seq_len)
+    grad_clip: float = 1.0
+    log_every: int = 20
+    eval_every: int = 500
+    eval_data: str = "data/heldout_1m"
+    eval_batches: int = 20
+    eval_seed: int = 12345          # fixed span choice and corruption for every evaluation
+    eval_cov_mode: str = "exact"    # PSE covariance mode at evaluation
+    eval_chunk: int = 16            # spans per forward at evaluation (memory)
+    keep_ckpts: int = 2
+    compile: bool = True
+    act_checkpoint: bool = True     # PSE: recompute blocks in the backward pass
+    concat_views: bool = True       # PSE: encode both views in one 2B forward
+    aux_mode: str = "auto"          # PSE aux stats: inline | separate (extra no-grad forward) | auto
+    aux_every: int = 1              # PSE, separate aux: stats/violations every k steps (+~300 ms each)
+    idx_bucket: int = 512           # PSE: loss-position count padded to a multiple (compile shapes)
 
     def to_dict(self):
         return asdict(self)

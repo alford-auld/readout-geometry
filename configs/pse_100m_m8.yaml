@@ -1,0 +1,6 @@
+# Tier 1: parameter-matched PSE (m = 8n), 100M tokens.
+model_type: pse
+data: data/train_100m
+total_tokens: 100000000
+model:
+  hidden_mult: 8

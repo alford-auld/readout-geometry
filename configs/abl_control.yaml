@@ -1,0 +1,4 @@
+# Tier 2 control (3 seeds: --set seed=0/1/2, separate --run-dir each): PSE defaults, 20M tokens.
+model_type: pse
+data: data/train_100m
+total_tokens: 20000000

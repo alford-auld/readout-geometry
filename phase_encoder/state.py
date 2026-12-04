@@ -46,7 +46,7 @@ class State(NamedTuple):
         return self.sa * self.sb - self.c * self.c
 
 
-def violations(state: State, hbar, eps: float = 1e-5) -> mx.array:
+def violations(state: State, hbar, eps: float = 1e-4) -> mx.array:
     """Number of modes violating the constraint.
 
     In fp32, D = sa*sb - c**2 is only resolved to about eps32 * sa*sb, so the tolerance

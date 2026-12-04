@@ -1,0 +1,5 @@
+# M1: PSE with the spec defaults (§8), 10M tokens = 1221 steps at batch 64 x 128.
+# Everything not listed here is the TrainConfig / ModelConfig / NoiseConfig default.
+model_type: pse
+data: data/train_10m
+total_tokens: 10000000

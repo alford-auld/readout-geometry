@@ -1,0 +1,6 @@
+# Covariance leakage: mean-field (diag) instead of Hutchinson in training. Evaluation stays exact.
+model_type: pse
+data: data/train_100m
+total_tokens: 20000000
+model:
+  cov_mode: diag

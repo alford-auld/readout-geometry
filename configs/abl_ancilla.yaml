@@ -1,0 +1,7 @@
+# §5.4: ancilla modes (m_a = 128) with per-mode shears in the wide space, then partial trace.
+model_type: pse
+data: data/train_100m
+total_tokens: 20000000
+model:
+  shear: ancilla
+  n_ancilla: 128

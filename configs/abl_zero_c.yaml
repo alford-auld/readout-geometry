@@ -1,0 +1,6 @@
+# H3: correlation c := 0 after every operation, in training.
+model_type: pse
+data: data/train_100m
+total_tokens: 20000000
+model:
+  zero_c: true

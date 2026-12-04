@@ -1,0 +1,6 @@
+# 0.2.1 objective ablation: fixed corruption rate p = 0.15, no 1/p weighting.
+model_type: pse
+data: data/train_100m
+total_tokens: 20000000
+noise:
+  fixed_p: 0.15

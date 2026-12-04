@@ -1,0 +1,6 @@
+# Tier 1: BERT-small (d 256, 6 layers) with the PSE noise and token loss. For fairness it trains on
+# BOTH corrupted views every step (loss on (v1, v2) and on the swapped batch, averaged).
+model_type: bert
+data: data/train_100m
+total_tokens: 100000000
+baseline: {}
