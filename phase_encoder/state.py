@@ -46,8 +46,13 @@ class State(NamedTuple):
         return self.sa * self.sb - self.c * self.c
 
 
-def violations(state: State, hbar, eps: float = 1e-6) -> mx.array:
-    """Number of modes violating the constraint (relative tolerance eps)."""
+def violations(state: State, hbar, eps: float = 1e-5) -> mx.array:
+    """Number of modes violating the constraint.
+
+    In fp32, D = sa*sb - c**2 is only resolved to about eps32 * sa*sb, so the tolerance
+    has an absolute part proportional to sa*sb in addition to the relative eps.
+    """
     bound = (hbar * hbar) / 4
-    bad = (state.det < bound * (1 - eps)) | (state.sa <= 0) | (state.sb <= 0)
+    tol = eps * bound + 64 * 1.1920929e-07 * state.sa * state.sb
+    bad = (state.det < bound - tol) | (state.sa <= 0) | (state.sb <= 0)
     return mx.sum(bad)
