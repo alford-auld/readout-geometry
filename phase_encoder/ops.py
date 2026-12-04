@@ -33,10 +33,11 @@ def _inv_vjp(primals, cotangent, output):
 
 @_inv.jvp
 def _inv_jvp(primals, tangents):
-    (M,) = primals
-    (dM,) = tangents
+    # MLX passes bare arrays (not 1-tuples) for a single-argument custom function.
+    M = primals[0] if isinstance(primals, (tuple, list)) else primals
+    dM = tangents[0] if isinstance(tangents, (tuple, list)) else tangents
     Minv = _inv(M)
-    return (-(Minv @ dM @ Minv),)
+    return -(Minv @ dM @ Minv)
 
 
 def cayley(A_raw: mx.array) -> mx.array:
