@@ -19,7 +19,7 @@ class ModelConfig:
     hidden_mult: int = 4            # m = hidden_mult * n_modes
     film_rank: int = 32
     gamma_max: float = 1.0
-    r_max: float = 2.0
+    r_max: float = 0.5              # spec: 2.0; diverges in training (squeeze saturates, variances reach 1e8)
     rho_min: float = 0.1
     max_len: int = 128
     score: str = "v1"               # v0 | v1 | v2 (§5.1)
@@ -31,7 +31,7 @@ class ModelConfig:
     learn_hbar: bool = True
     log_hbar_init: float = 0.0      # H1 ablation: learn_hbar=False, log_hbar_init=log(1e-3)
     zero_c: bool = False            # H3 ablation: c := 0 after every operation
-    log_tau_init: float = 0.0       # sentence-head temperature; Sigma_K = tau / sum(Lambda)
+    log_tau_init: float = 4.6       # tau ~ 100 (span length); tau = 1 makes InfoNCE far too sharp at init
 
     @property
     def hidden(self) -> int:
