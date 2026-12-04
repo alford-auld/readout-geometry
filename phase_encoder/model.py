@@ -230,10 +230,10 @@ class BlockA(nn.Module):
 class FiLM(nn.Module):
     """[gamma, beta] = [gamma0, beta0] + U GELU(W ctx); gamma clipped to +-gamma_max."""
 
-    def __init__(self, ctx_dim: int, rank: int, width: int, gamma_max: float):
+    def __init__(self, ctx_dim: int, rank: int, width: int, gamma_max: float, gamma_init: float = 0.0):
         super().__init__()
         self.width, self.gamma_max = width, gamma_max
-        self.gamma0 = mx.zeros((width,))
+        self.gamma0 = gamma_init * mx.random.normal((width,)) if gamma_init else mx.zeros((width,))
         self.beta0 = mx.zeros((width,))
         self.W = nn.Linear(ctx_dim, rank)
         self.U = nn.Linear(rank, 2 * width, bias=False)
@@ -259,21 +259,21 @@ class BlockB(nn.Module):
             self.A2 = mx.zeros((n, n))
             self.K_kick = mx.random.normal((m, n)) / math.sqrt(n)
             self.K_drift = mx.random.normal((m, n)) / math.sqrt(n)
-            self.film_kick = FiLM(2 * n, rF, m, cfg.gamma_max)
-            self.film_drift = FiLM(2 * n, rF, m, cfg.gamma_max)
+            self.film_kick = FiLM(2 * n, rF, m, cfg.gamma_max, cfg.gamma_init)
+            self.film_drift = FiLM(2 * n, rF, m, cfg.gamma_max, cfg.gamma_init)
         elif cfg.shear == "mode":
             self.A2 = mx.zeros((n, n))
             self.k_kick = mx.ones((n,))                            # [interp] per-mode k init 1
             self.k_drift = mx.ones((n,))
-            self.film_kick = FiLM(2 * n, rF, n, cfg.gamma_max)
-            self.film_drift = FiLM(2 * n, rF, n, cfg.gamma_max)
+            self.film_kick = FiLM(2 * n, rF, n, cfg.gamma_max, cfg.gamma_init)
+            self.film_drift = FiLM(2 * n, rF, n, cfg.gamma_max, cfg.gamma_init)
         elif cfg.shear == "ancilla":
             w = n + cfg.n_ancilla
             self.A_anc = mx.zeros((w, w))
             self.k_kick = mx.ones((w,))
             self.k_drift = mx.ones((w,))
-            self.film_kick = FiLM(2 * n, rF, w, cfg.gamma_max)
-            self.film_drift = FiLM(2 * n, rF, w, cfg.gamma_max)
+            self.film_kick = FiLM(2 * n, rF, w, cfg.gamma_max, cfg.gamma_init)
+            self.film_drift = FiLM(2 * n, rF, w, cfg.gamma_max, cfg.gamma_init)
         else:
             raise ValueError(f"unknown shear {cfg.shear!r}")
 
