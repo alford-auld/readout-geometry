@@ -32,7 +32,8 @@ class ModelConfig:
     log_hbar_init: float = 0.0      # H1 ablation: learn_hbar=False, log_hbar_init=log(1e-3)
     zero_c: bool = False            # H3 ablation: c := 0 after every operation
     gamma_init: float = 0.0         # std of the kick/drift gains gamma0 at init (spec: 0, B = identity)
-    log_tau_init: float = 4.6       # tau ~ 100 (span length); tau = 1 makes InfoNCE far too sharp at init
+    phase_rot: str = "none"         # none | mode | ctx: per-mode (a, b) rotation at the end of B
+    log_tau_init: float = 4.6      # tau ~ 100 (span length); tau = 1 makes InfoNCE far too sharp at init
 
     @property
     def hidden(self) -> int:

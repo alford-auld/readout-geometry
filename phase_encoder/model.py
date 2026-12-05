@@ -276,12 +276,36 @@ class BlockB(nn.Module):
             self.film_drift = FiLM(2 * n, rF, w, cfg.gamma_max, cfg.gamma_init)
         else:
             raise ValueError(f"unknown shear {cfg.shear!r}")
+        # Phase rotation (a, b) -> R(theta)(a, b), last op of the block. Parameters exist only
+        # when enabled, so phase_rot="none" keeps the parameter tree (and checkpoints) unchanged.
+        self.phase_rot = cfg.phase_rot
+        if cfg.phase_rot in ("mode", "ctx"):
+            self.theta0 = mx.zeros((n,))                            # identity at init
+        if cfg.phase_rot == "ctx":
+            self.W_theta = nn.Linear(2 * n, n)
+            self.W_theta.weight = mx.zeros_like(self.W_theta.weight)
+            self.W_theta.bias = mx.zeros_like(self.W_theta.bias)
+        elif cfg.phase_rot not in ("none", "mode"):
+            raise ValueError(f"unknown phase_rot {cfg.phase_rot!r}")
 
     def _z(self, s: State) -> State:
         return ops.zero_correlation(s) if self.zero_c else s
 
     def squeeze_r(self, ctx):
         return self.r_max * mx.tanh(self.W_r(ctx))
+
+    def rot_theta(self, ctx):
+        """Rotation angles (..., n) (unbounded: the rotation is periodic), or None if off."""
+        if self.phase_rot == "mode":
+            return self.theta0
+        if self.phase_rot == "ctx":
+            return self.theta0 + self.W_theta(ctx)
+        return None
+
+    def _rotate(self, s: State, ctx) -> State:
+        if self.phase_rot == "none":
+            return s
+        return self._z(ops.rotate(s, self.rot_theta(ctx)))
 
     def __call__(self, state: State, ctx, hbar, cov_mode="hutchinson", n_probes=2,
                  probes=(None, None)):
@@ -294,7 +318,7 @@ class BlockB(nn.Module):
             gd, bd = self.film_drift(ctx)
             s = ops.ancilla_block(s, ops.cayley(self.A_anc), (self.k_kick, gk, bk),
                                   (self.k_drift, gd, bd), self.n_anc, hbar)
-            return z(s), r
+            return self._rotate(z(s), ctx), r
         gk, bk = self.film_kick(ctx)
         if self.shear == "wide":
             s = z(ops.wide_kick(s, self.K_kick, gk, bk, cov_mode, n_probes, probes=probes[0]))
@@ -306,7 +330,7 @@ class BlockB(nn.Module):
             s = z(ops.wide_drift(s, self.K_drift, gd, bd, cov_mode, n_probes, probes=probes[1]))
         else:
             s = z(ops.mode_drift(s, self.k_drift, gd, bd))
-        return s, r
+        return self._rotate(s, ctx), r
 
 
 # ---------------------------------------------------------------------------
@@ -343,17 +367,22 @@ class Encoder(nn.Module):
             keys = mx.random.split(key, 2 * cfg.n_blocks) if key is not None \
                 else [None] * (2 * cfg.n_blocks)
         aux = {"violations_embed": real_violations(state, pad_mask, hbar)} if return_aux else None
-        names = ("viol_A", "lam", "abs_r")
+        rot = cfg.phase_rot != "none"
+        names = ("viol_A", "lam", "abs_r") + (("abs_theta",) if rot else ())
         stats = {k: [] for k in names + ("viol_B", "sa", "sb", "abs_c", "max_log_ratio")}
 
         def layer(i, probes, hbar, *fields):
             st, ctx = self.blocks_a[i](State(*fields), pad_mask, hbar, attn_window)
             extra = ()
             if return_aux:
-                extra = (mx.stack([real_violations(st, pad_mask, hbar).astype(mx.float32),
-                                   _masked_mean(mx.exp(ctx[..., cfg.n_modes:]), pad_mask),
-                                   _masked_mean(mx.abs(self.blocks_b[i].squeeze_r(ctx)),
-                                                pad_mask)]),)
+                blk = self.blocks_b[i]
+                vals = [real_violations(st, pad_mask, hbar).astype(mx.float32),
+                        _masked_mean(mx.exp(ctx[..., cfg.n_modes:]), pad_mask),
+                        _masked_mean(mx.abs(blk.squeeze_r(ctx)), pad_mask)]
+                if rot:
+                    th = mx.broadcast_to(blk.rot_theta(ctx), ctx.shape[:-1] + (cfg.n_modes,))
+                    vals.append(_masked_mean(mx.abs(th), pad_mask))
+                extra = (mx.stack(vals),)
             st, _ = self.blocks_b[i](st, ctx, hbar, cov_mode, n_probes, probes)
             return tuple(st) + extra
 

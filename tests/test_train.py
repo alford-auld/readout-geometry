@@ -207,3 +207,25 @@ def test_nan_abort(synth, tmp_path):
     assert meta["abort"] is True
     w = mx.load(str(diags[0] / "model.safetensors"))
     assert all(bool(mx.all(mx.isfinite(v))) for v in w.values())
+
+
+@pytest.mark.parametrize("rot", ["mode", "ctx"])
+def test_pse_phase_rot_smoke(synth, tmp_path, rot):
+    """10 compiled, activation-checkpointed steps with the phase rotation on: finite, valid, and
+    the rotation leaves its identity initialization."""
+    model_kw = dict(TINY_MODEL, phase_rot=rot)
+    cfg = tiny_cfg(synth, "pse", steps=10, eval_batches=1, model=model_kw)
+    assert cfg.compile and cfg.act_checkpoint and cfg.model.phase_rot == rot
+    out = run(cfg, tmp_path / rot, quiet=True)
+    recs = [r for r in read_log(tmp_path / rot) if "loss" in r and not r.get("eval")]
+    assert out["step"] == 10 and all(np.isfinite(r["loss"]) for r in recs)
+    assert out["violations_total"] == 0
+    p = dict(tree_flatten(out["model"].parameters()))
+    for i in range(TINY_MODEL["n_blocks"]):
+        assert float(mx.max(mx.abs(p[f"encoder.blocks_b.{i}.theta0"]))) > 0
+        if rot == "ctx":
+            assert float(mx.max(mx.abs(p[f"encoder.blocks_b.{i}.W_theta.weight"]))) > 0
+    decay, nodecay = decay_split(out["model"])
+    assert "encoder.blocks_b.0.theta0" in nodecay
+    if rot == "ctx":
+        assert "encoder.blocks_b.0.W_theta.weight" in decay

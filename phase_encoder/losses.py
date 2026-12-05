@@ -202,6 +202,8 @@ def aux_metrics(aux_d: dict, state2: State | None = None, pm2=None) -> dict:
         out.update(det_margin(state2, pm2, aux_d["hbar"]))
     for k in ("lam", "abs_r", "sa", "sb", "abs_c", "max_log_ratio", "violations"):
         out[f"blk_{k}"] = aux_d[k]
+    if "abs_theta" in aux_d:                     # only when the phase rotation is on
+        out["blk_abs_theta"] = aux_d["abs_theta"]
     return out
 
 

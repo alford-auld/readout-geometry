@@ -80,6 +80,37 @@ def squeeze(state: State, r: mx.array) -> State:
     return State(state.a * e, state.b * ei, state.sa * (e * e), state.c, state.sb * (ei * ei))
 
 
+def rotate(state: State, theta: mx.array) -> State:
+    """Per-mode phase rotation (passive, symplectic): with C = cos t, S = sin t,
+        a' = C a + S b,   b' = -S a + C b,
+    and the covariance exactly by Sigma' = R Sigma R^T, R = [[C, S], [-S, C]]:
+        sa' = C^2 sa + S^2 sb + 2CS c
+        sb' = S^2 sa + C^2 sb - 2CS c
+        c'  = CS (sb - sa) + (C - S)(C + S) c
+    Every coefficient is built from the same rounded (C, S), so the update is an exact
+    congruence by a matrix of determinant C^2 + S^2 = 1 +- eps: D' = (C^2 + S^2)^2 D. The
+    variances are sums of non-negative terms whenever |c| is not near sqrt(sa sb) (no
+    cancellation of the form (sa+sb)/2 - (sa-sb)/2 cos 2t, which loses the small variance
+    entirely when sa/sb is extreme). theta (..., n) broadcasts against the state.
+    """
+    a, b, sa, c, sb = state
+    C = mx.cos(theta)
+    S = mx.sin(theta)
+    CC, SS, CS = C * C, S * S, C * S
+    cs2c = 2.0 * CS * c
+    return State(C * a + S * b, C * b - S * a,
+                 CC * sa + SS * sb + cs2c,
+                 CS * (sb - sa) + (C - S) * (C + S) * c,
+                 SS * sa + CC * sb - cs2c)
+
+
+def rotate_inverse(a: mx.array, b: mx.array, theta: mx.array):
+    """Means-only inverse of rotate: rotation by -theta."""
+    C = mx.cos(theta)
+    S = mx.sin(theta)
+    return C * a - S * b, S * a + C * b
+
+
 def kalman_measure(state: State, lam: mx.array, beta: mx.array, hbar) -> State:
     """Per-mode Kalman measurement of b (noise variance 1/lam) plus hbar^2 lam / 4 back-action
     on sa (spec §5.1). Preserves D >= hbar^2/4 exactly: D'' = delta (D + hbar^2/4 lam sb)."""
