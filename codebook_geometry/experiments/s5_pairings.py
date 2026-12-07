@@ -62,6 +62,15 @@ COLS = [f"{s}_{w}_{k}" for s in SOURCES for w in WEIGHTINGS for k in STATS] + ["
 POS_TYPES = {0: "source", 1: "prefix", 2: "special"}
 THRESHOLDS = (0.90, 0.95, 0.99)
 
+def _show_path(p) -> str:
+    """Path as printed in reports: relative to the repository root, never absolute."""
+    p = Path(p)
+    try:
+        return str(p.resolve().relative_to(Path(__file__).resolve().parents[2]))
+    except ValueError:
+        return p.name
+
+
 
 def kind_tag(stack: str, kind: str) -> str:
     return {"encoder/self": "enc_self", "decoder/self": "dec_self", "decoder/cross": "cross"}[f"{stack}/{kind}"]
@@ -873,7 +882,7 @@ def write_report(out: Path, report: Path, a) -> None:
     """Tables of all parts (generated). Interpretation is written by hand below the tables."""
     L = [f"# S5 learned pairings in attention: generated tables ({a.model})", "",
          f"Generated {time.strftime('%Y-%m-%d %H:%M')} by `codebook_geometry/experiments/s5_pairings.py` "
-         f"from `{out}`.", ""]
+         f"from `{_show_path(out)}`.", ""]
     g = _load(out / "gaussian.json")
     p1 = {lab: _load(out / f"part1_{lab}.json") for lab in ("trained", "random_init")}
     if p1["trained"]:

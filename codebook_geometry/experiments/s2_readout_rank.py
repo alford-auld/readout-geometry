@@ -57,6 +57,15 @@ PTYPES = {0: "sentence", 1: "prefix", 2: "eos"}
 NRANK_TOL = 1e-6
 SPEC_GRID = (1, 2, 5, 10, 20, 50, 100, 200, 400)
 
+def _show_path(p) -> str:
+    """Path as printed in reports: relative to the repository root, never absolute."""
+    p = Path(p)
+    try:
+        return str(p.resolve().relative_to(Path(__file__).resolve().parents[2]))
+    except ValueError:
+        return p.name
+
+
 
 def log(msg: str) -> None:
     print(f"[{time.strftime('%H:%M:%S')}] {msg}", flush=True)
@@ -1104,7 +1113,7 @@ def write_report(res: dict, path: Path, out: Path) -> None:
     d = res["d"]
     L = [f"# S2 what the output reads from the encoder: generated tables ({res['model']}, task `{res['task']}`)", "",
          f"Generated {time.strftime('%Y-%m-%d %H:%M')} by `codebook_geometry/experiments/s2_readout_rank.py "
-         f"--phase analyse` from `{out}`. Values: mean [95% CI, cluster bootstrap over sentences]. "
+         f"--phase analyse` from `{_show_path(out)}`. Values: mean [95% CI, cluster bootstrap over sentences]. "
          f"n = {res['n_sentences']} sentences ({res['n_exact_copy']} exact copies), K = {res['K']}, d = {d}.", "",
          "Definitions: PR = (tr F)^2 / tr F^2 of the full spectrum; r_x = eigenvalues carrying x% of tr F; "
          f"nrank = #{{lam_i > {NRANK_TOL:g} lam_1}}; ceiling = min(T (K-1), d) (rank bound of the accumulated "

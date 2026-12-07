@@ -1,12 +1,18 @@
-Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 7161.87it/s]
+
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 202/202 [00:00<00:00, 7161.87it/s]
 [2026-12-07 09:12:54] loaded trained bert-base-uncased on mps in 5.5s (read offset 0, causal False)
 [2026-12-07 09:16:44] shuffle_diag bert-base-uncased: 241.6s -> runs/rg/ettin17m/followup/shuffle_diag_bert-base-uncased.json
-Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 24984.69it/s]
+
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 48/48 [00:00<00:00, 24984.69it/s]
 [2026-12-07 09:16:49] loaded trained jhu-clsp/ettin-encoder-17m on mps in 1.3s (read offset 0, causal False)
 [2026-12-07 09:18:19] shuffle_diag jhu-clsp/ettin-encoder-17m: 94.5s -> runs/rg/ettin17m/followup/shuffle_diag_ettin-encoder.json
 [2026-12-07 09:18:19] ##### jhu-clsp/ettin-encoder-17m: e2 with pooled Cov_all -> runs/rg/ettin17m/ettin-encoder/e2_shufpool
 [2026-12-07 09:18:19] === stage e2_shufpool (full) -> runs/rg/ettin17m/ettin-encoder
-Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 17479.30it/s]
+
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 48/48 [00:00<00:00, 17479.30it/s]
 [2026-12-07 09:18:19] loaded trained jhu-clsp/ettin-encoder-17m on mps in 0.4s (read offset 0, causal False)
 [2026-12-07 09:18:20] e2 trained/visible: 651 types, 158403 states, Cov_all from pooled types_visible rows (top-3 PCs carry 0.358 of the variance), 1.0s
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
@@ -16,7 +22,7 @@ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF
 [2026-12-07 09:34:29] e2 trained/visible types: 151/651 (23%) elapsed 16m08s, ETA 53m27s
 [2026-12-07 09:38:17] e2 trained/visible types: 201/651 (31%) elapsed 19m56s, ETA 44m38s
 [2026-12-07 09:42:28] e2 trained/visible types: 251/651 (39%) elapsed 24m07s, ETA 38m27s
-~/.local/share/uv/python/cpython-3.13.9-macos-aarch64-none/lib/python3.13/multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-x5mvztth'}
+multiprocessing/resource_tracker.py:324: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-x5mvztth'}
   warnings.warn(
 [2026-12-07 10:33:12] ##### jhu-clsp/ettin-encoder-17m: e2 with pooled Cov_all -> runs/rg/ettin17m/ettin-encoder/e2_shufpool
 [2026-12-07 10:33:13] === stage e2_shufpool (full) -> runs/rg/ettin17m/ettin-encoder

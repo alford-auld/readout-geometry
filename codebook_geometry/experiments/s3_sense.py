@@ -97,6 +97,15 @@ FEAS_TASKS = ("paraphrase_reword", "correct", "translate_de", "span_sentinel")
 # ============================================================================================
 # design
 
+def _show_path(p) -> str:
+    """Path as printed in reports: relative to the repository root, never absolute."""
+    p = Path(p)
+    try:
+        return str(p.resolve().relative_to(Path(__file__).resolve().parents[2]))
+    except ValueError:
+        return p.name
+
+
 
 def load_tokenizer(model: str = MODEL):
     from transformers import AutoTokenizer
@@ -1065,7 +1074,7 @@ def render_report(res: dict, args) -> str:
     w = L.append
     w("# S3: where sense and context variation go (tables)\n")
     w(f"Generated {time.strftime('%Y-%m-%d %H:%M:%S')} by `codebook_geometry/experiments/s3_sense.py --phase analyse` "
-      f"from the caches under `{args.out}`. Model `{res['model']}`; Fisher about the final normed encoder "
+      f"from the caches under `{_show_path(args.out)}`. Model `{res['model']}`; Fisher about the final normed encoder "
       "output, accumulated over the teacher-forced greedy output; visible subspace = top eigenvectors "
       "carrying 90/95/99% of tr F. Enrichment = visible fraction / (r/d) (random-subspace expectation 1). "
       "Summaries of enrichments are geometric means; CIs are 95% percentile cluster-bootstrap intervals "
