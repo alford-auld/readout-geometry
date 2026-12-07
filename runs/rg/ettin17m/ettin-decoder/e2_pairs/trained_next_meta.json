@@ -1,0 +1,13 @@
+{
+ "d": 256,
+ "m": 64,
+ "block_types": 24,
+ "n_types": 651,
+ "fisher": "exact (full vocabulary)",
+ "random_subspace_check": {
+  "mean_v_over_k_d": 1.001804249040451,
+  "sd": 0.05343865048252155,
+  "n": 640
+ },
+ "seconds": 647.0524091720581
+}

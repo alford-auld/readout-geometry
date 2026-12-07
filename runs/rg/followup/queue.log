@@ -1,0 +1,7 @@
+[2026-12-07 10:33:11] before shuffle_diag: free disk 5 GB; total = 8192.00M  used = 7552.00M  free = 640.00M  (encrypted)
+[2026-12-07 11:44:32] shuffle_diag exit 0 maxrss           2967322624  maximum resident set size
+[2026-12-07 11:44:32] before e2_topk: free disk 4 GB; total = 9216.00M  used = 8072.38M  free = 1143.62M  (encrypted)
+[2026-12-07 12:09:51] e2_topk exit 0 maxrss           1138933760  maximum resident set size
+[2026-12-07 12:09:51] before tables: free disk 4 GB; total = 9216.00M  used = 7624.00M  free = 1592.00M  (encrypted)
+[2026-12-07 12:10:48] tables exit 0 maxrss            952745984  maximum resident set size
+[2026-12-07 12:10:48] queue done

@@ -1,0 +1,10 @@
+{
+ "bytes_per_store": {
+  "trained/uniform_next": 25661440,
+  "trained/types_next": 81268736,
+  "init/uniform_next": 25661440,
+  "init/types_next": 81268736
+ },
+ "total_bytes": 213860352,
+ "positions_bytes": 6475776
+}

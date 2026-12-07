@@ -1,0 +1,44 @@
+{
+ "trained": {
+  "read_offset": 0,
+  "wrong_offset": -1,
+  "n_rows": 512,
+  "conditions": {
+   "masked": {
+    "acc_read_offset": 0.560546875,
+    "acc_wrong_offset": 0.0,
+    "nll_read_offset": 2.4125179797410965
+   },
+   "visible": {
+    "acc_read_offset": 0.9921875,
+    "acc_wrong_offset": 0.0,
+    "nll_read_offset": 0.048419299550005235
+   }
+  },
+  "max_abs_logit_diff_split_vs_hf": 0.0,
+  "max_abs_logit": 35.68042755126953,
+  "head_split_ok": true,
+  "offset_ok": true
+ },
+ "init": {
+  "read_offset": 0,
+  "wrong_offset": -1,
+  "n_rows": 512,
+  "conditions": {
+   "masked": {
+    "acc_read_offset": 0.0,
+    "acc_wrong_offset": 0.0,
+    "nll_read_offset": 10.866028666496277
+   },
+   "visible": {
+    "acc_read_offset": 0.0,
+    "acc_wrong_offset": 0.0,
+    "nll_read_offset": 10.862882524728775
+   }
+  },
+  "max_abs_logit_diff_split_vs_hf": 0.0,
+  "max_abs_logit": 1.6059855222702026,
+  "head_split_ok": true,
+  "offset_ok": false
+ }
+}

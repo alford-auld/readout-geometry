@@ -1,0 +1,57 @@
+{
+ "out": "runs/rg/m1_recheck",
+ "report_dir": "report/rg",
+ "smoke": false,
+ "model_name": "bert-base-uncased",
+ "seed": 0,
+ "data_dir": "data/rg",
+ "n_sentences": 50000,
+ "max_len": 64,
+ "uniform_n": 50000,
+ "uniform_cap": 4,
+ "types_min_count": 200,
+ "types_per_type": 250,
+ "types_max": null,
+ "wic_max_train": null,
+ "wic_max_val": null,
+ "K": 256,
+ "threshold": 0.95,
+ "thresholds": [
+  0.9,
+  0.95,
+  0.99
+ ],
+ "e1_sens_n": 5000,
+ "e1_Ks": [
+  64,
+  256,
+  1024
+ ],
+ "e1_part_rows": 5000,
+ "e2_n_random": 10,
+ "aniso_k": 3,
+ "e2_part_types": 50,
+ "n_boot": 2000,
+ "fwd_batch": 128,
+ "fisher_chunk": 128,
+ "consistency_rows": 2048,
+ "device": null,
+ "variants": [
+  "trained"
+ ],
+ "conditions": [
+  "masked",
+  "visible"
+ ],
+ "e2_shuffled": true,
+ "with_wic": false,
+ "read_offset": null,
+ "min_pos": 0,
+ "positions_dir": null,
+ "fisher_mode": "topk",
+ "exact_batch": 1024,
+ "exact_k_head": 256,
+ "e1_sens_exact": false,
+ "offset_check": false,
+ "offset_check_rows": 512
+}

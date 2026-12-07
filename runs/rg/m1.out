@@ -1,0 +1,671 @@
+[2026-12-06 10:45:06] === stage extract (full) -> runs/rg/m1
+[2026-12-06 10:45:09] corpus: 50000 sentences, 1246919 non-special tokens, 52 truncated at 64
+[2026-12-06 10:45:11] positions: uniform 50000, types 690 types / 167828 positions, wic 6065/6066 pairs ok (2.7s)
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 39291.82it/s]
+[2026-12-06 10:45:15] loaded trained bert-base-uncased on mps in 2.8s
+[2026-12-06 10:45:31] forward trained/uniform_masked: 3328/50000 (7%) elapsed 15s, ETA 3m36s
+[2026-12-06 10:45:46] forward trained/uniform_masked: 7680/50000 (15%) elapsed 31s, ETA 2m50s
+[2026-12-06 10:46:01] forward trained/uniform_masked: 12288/50000 (25%) elapsed 46s, ETA 2m21s
+[2026-12-06 10:46:16] forward trained/uniform_masked: 17280/50000 (35%) elapsed 1m01s, ETA 1m56s
+[2026-12-06 10:46:32] forward trained/uniform_masked: 22272/50000 (45%) elapsed 1m16s, ETA 1m35s
+[2026-12-06 10:46:47] forward trained/uniform_masked: 27392/50000 (55%) elapsed 1m32s, ETA 1m16s
+[2026-12-06 10:47:02] forward trained/uniform_masked: 32768/50000 (66%) elapsed 1m47s, ETA 56s
+[2026-12-06 10:47:17] forward trained/uniform_masked: 37760/50000 (76%) elapsed 2m02s, ETA 40s
+[2026-12-06 10:47:32] forward trained/uniform_masked: 43904/50000 (88%) elapsed 2m17s, ETA 19s
+[2026-12-06 10:47:44] forward trained/uniform_masked: 50000/50000 (100%) elapsed 2m29s, ETA 0s
+[2026-12-06 10:47:44] trained/uniform_masked: 50000 sequences in 148.9s (336 seq/s)
+[2026-12-06 10:47:59] forward trained/uniform_visible: 5070/50000 (10%) elapsed 15s, ETA 2m13s
+[2026-12-06 10:48:14] forward trained/uniform_visible: 11133/50000 (22%) elapsed 30s, ETA 1m45s
+[2026-12-06 10:48:29] forward trained/uniform_visible: 17741/50000 (35%) elapsed 45s, ETA 1m22s
+[2026-12-06 10:48:45] forward trained/uniform_visible: 24717/50000 (49%) elapsed 1m00s, ETA 1m02s
+[2026-12-06 10:49:00] forward trained/uniform_visible: 32423/50000 (65%) elapsed 1m16s, ETA 41s
+[2026-12-06 10:49:15] forward trained/uniform_visible: 40756/50000 (82%) elapsed 1m31s, ETA 21s
+[2026-12-06 10:49:29] forward trained/uniform_visible: 50000/50000 (100%) elapsed 1m45s, ETA 0s
+[2026-12-06 10:49:29] trained/uniform_visible: 30620 sequences in 104.8s (292 seq/s)
+[2026-12-06 10:49:45] forward trained/types_masked: 1920/167828 (1%) elapsed 16s, ETA 22m51s
+[2026-12-06 10:50:00] forward trained/types_masked: 4352/167828 (3%) elapsed 31s, ETA 19m30s
+[2026-12-06 10:50:16] forward trained/types_masked: 6912/167828 (4%) elapsed 47s, ETA 18m10s
+[2026-12-06 10:50:31] forward trained/types_masked: 9600/167828 (6%) elapsed 1m02s, ETA 17m05s
+[2026-12-06 10:50:46] forward trained/types_masked: 12288/167828 (7%) elapsed 1m17s, ETA 16m18s
+[2026-12-06 10:51:02] forward trained/types_masked: 15104/167828 (9%) elapsed 1m33s, ETA 15m36s
+[2026-12-06 10:51:17] forward trained/types_masked: 17920/167828 (11%) elapsed 1m48s, ETA 15m00s
+[2026-12-06 10:51:32] forward trained/types_masked: 20864/167828 (12%) elapsed 2m03s, ETA 14m26s
+[2026-12-06 10:51:47] forward trained/types_masked: 23808/167828 (14%) elapsed 2m18s, ETA 13m56s
+[2026-12-06 10:52:03] forward trained/types_masked: 26752/167828 (16%) elapsed 2m34s, ETA 13m30s
+[2026-12-06 10:52:18] forward trained/types_masked: 29824/167828 (18%) elapsed 2m49s, ETA 13m01s
+[2026-12-06 10:52:33] forward trained/types_masked: 33024/167828 (20%) elapsed 3m04s, ETA 12m33s
+[2026-12-06 10:52:49] forward trained/types_masked: 36224/167828 (22%) elapsed 3m20s, ETA 12m05s
+[2026-12-06 10:53:04] forward trained/types_masked: 39424/167828 (23%) elapsed 3m35s, ETA 11m40s
+[2026-12-06 10:53:19] forward trained/types_masked: 42752/167828 (25%) elapsed 3m50s, ETA 11m14s
+[2026-12-06 10:53:35] forward trained/types_masked: 46080/167828 (27%) elapsed 4m06s, ETA 10m49s
+[2026-12-06 10:53:50] forward trained/types_masked: 49536/167828 (30%) elapsed 4m21s, ETA 10m24s
+[2026-12-06 10:54:06] forward trained/types_masked: 52992/167828 (32%) elapsed 4m37s, ETA 9m59s
+[2026-12-06 10:54:21] forward trained/types_masked: 56576/167828 (34%) elapsed 4m52s, ETA 9m34s
+[2026-12-06 10:54:37] forward trained/types_masked: 60160/167828 (36%) elapsed 5m07s, ETA 9m10s
+[2026-12-06 10:54:52] forward trained/types_masked: 63744/167828 (38%) elapsed 5m23s, ETA 8m47s
+[2026-12-06 10:55:07] forward trained/types_masked: 67456/167828 (40%) elapsed 5m38s, ETA 8m23s
+[2026-12-06 10:55:22] forward trained/types_masked: 71168/167828 (42%) elapsed 5m53s, ETA 8m00s
+[2026-12-06 10:55:38] forward trained/types_masked: 75008/167828 (45%) elapsed 6m09s, ETA 7m36s
+[2026-12-06 10:55:53] forward trained/types_masked: 78976/167828 (47%) elapsed 6m24s, ETA 7m12s
+[2026-12-06 10:56:08] forward trained/types_masked: 82944/167828 (49%) elapsed 6m39s, ETA 6m49s
+[2026-12-06 10:56:24] forward trained/types_masked: 87040/167828 (52%) elapsed 6m55s, ETA 6m25s
+[2026-12-06 10:56:39] forward trained/types_masked: 91264/167828 (54%) elapsed 7m10s, ETA 6m01s
+[2026-12-06 10:56:54] forward trained/types_masked: 95488/167828 (57%) elapsed 7m25s, ETA 5m37s
+[2026-12-06 10:57:10] forward trained/types_masked: 99840/167828 (59%) elapsed 7m40s, ETA 5m14s
+[2026-12-06 10:57:25] forward trained/types_masked: 104320/167828 (62%) elapsed 7m56s, ETA 4m50s
+[2026-12-06 10:57:40] forward trained/types_masked: 108928/167828 (65%) elapsed 8m11s, ETA 4m25s
+[2026-12-06 10:57:55] forward trained/types_masked: 113536/167828 (68%) elapsed 8m26s, ETA 4m02s
+[2026-12-06 10:58:10] forward trained/types_masked: 118400/167828 (71%) elapsed 8m41s, ETA 3m37s
+[2026-12-06 10:58:25] forward trained/types_masked: 123520/167828 (74%) elapsed 8m56s, ETA 3m12s
+[2026-12-06 10:58:40] forward trained/types_masked: 128896/167828 (77%) elapsed 9m11s, ETA 2m47s
+[2026-12-06 10:58:56] forward trained/types_masked: 134528/167828 (80%) elapsed 9m26s, ETA 2m20s
+[2026-12-06 10:59:11] forward trained/types_masked: 140416/167828 (84%) elapsed 9m42s, ETA 1m54s
+[2026-12-06 10:59:26] forward trained/types_masked: 146688/167828 (87%) elapsed 9m57s, ETA 1m26s
+[2026-12-06 10:59:41] forward trained/types_masked: 153472/167828 (91%) elapsed 10m12s, ETA 57s
+[2026-12-06 10:59:56] forward trained/types_masked: 161152/167828 (96%) elapsed 10m27s, ETA 26s
+[2026-12-06 11:00:07] forward trained/types_masked: 167828/167828 (100%) elapsed 10m38s, ETA 0s
+[2026-12-06 11:00:07] trained/types_masked: 167828 sequences in 638.1s (263 seq/s)
+[2026-12-06 11:00:22] forward trained/types_visible: 13980/167828 (8%) elapsed 15s, ETA 2m46s
+[2026-12-06 11:00:38] forward trained/types_visible: 29970/167828 (18%) elapsed 31s, ETA 2m22s
+[2026-12-06 11:00:53] forward trained/types_visible: 44947/167828 (27%) elapsed 46s, ETA 2m06s
+[2026-12-06 11:01:08] forward trained/types_visible: 59720/167828 (36%) elapsed 1m01s, ETA 1m50s
+[2026-12-06 11:01:23] forward trained/types_visible: 74990/167828 (45%) elapsed 1m16s, ETA 1m34s
+[2026-12-06 11:01:39] forward trained/types_visible: 90315/167828 (54%) elapsed 1m31s, ETA 1m19s
+[2026-12-06 11:01:54] forward trained/types_visible: 104790/167828 (62%) elapsed 1m47s, ETA 1m04s
+[2026-12-06 11:02:09] forward trained/types_visible: 119260/167828 (71%) elapsed 2m02s, ETA 50s
+[2026-12-06 11:02:24] forward trained/types_visible: 134458/167828 (80%) elapsed 2m17s, ETA 34s
+[2026-12-06 11:02:39] forward trained/types_visible: 149041/167828 (89%) elapsed 2m32s, ETA 19s
+[2026-12-06 11:02:54] forward trained/types_visible: 165050/167828 (98%) elapsed 2m47s, ETA 3s
+[2026-12-06 11:02:57] forward trained/types_visible: 167828/167828 (100%) elapsed 2m49s, ETA 0s
+[2026-12-06 11:02:57] trained/types_visible: 46940 sequences in 169.4s (277 seq/s)
+[2026-12-06 11:03:12] forward trained/shuffled_visible: 1664/167828 (1%) elapsed 15s, ETA 25m43s
+[2026-12-06 11:03:27] forward trained/shuffled_visible: 3840/167828 (2%) elapsed 31s, ETA 21m43s
+[2026-12-06 11:03:43] forward trained/shuffled_visible: 6400/167828 (4%) elapsed 46s, ETA 19m27s
+[2026-12-06 11:03:58] forward trained/shuffled_visible: 8960/167828 (5%) elapsed 1m02s, ETA 18m11s
+[2026-12-06 11:04:14] forward trained/shuffled_visible: 11648/167828 (7%) elapsed 1m17s, ETA 17m10s
+[2026-12-06 11:04:29] forward trained/shuffled_visible: 14464/167828 (9%) elapsed 1m32s, ETA 16m21s
+[2026-12-06 11:04:45] forward trained/shuffled_visible: 17408/167828 (10%) elapsed 1m48s, ETA 15m35s
+[2026-12-06 11:05:00] forward trained/shuffled_visible: 20352/167828 (12%) elapsed 2m04s, ETA 14m55s
+[2026-12-06 11:05:15] forward trained/shuffled_visible: 23296/167828 (14%) elapsed 2m19s, ETA 14m20s
+[2026-12-06 11:05:30] forward trained/shuffled_visible: 26368/167828 (16%) elapsed 2m34s, ETA 13m45s
+[2026-12-06 11:05:46] forward trained/shuffled_visible: 29568/167828 (18%) elapsed 2m49s, ETA 13m11s
+[2026-12-06 11:06:01] forward trained/shuffled_visible: 32768/167828 (20%) elapsed 3m04s, ETA 12m39s
+[2026-12-06 11:06:16] forward trained/shuffled_visible: 36096/167828 (22%) elapsed 3m20s, ETA 12m08s
+[2026-12-06 11:06:32] forward trained/shuffled_visible: 39552/167828 (24%) elapsed 3m35s, ETA 11m38s
+[2026-12-06 11:06:47] forward trained/shuffled_visible: 43008/167828 (26%) elapsed 3m50s, ETA 11m09s
+[2026-12-06 11:07:02] forward trained/shuffled_visible: 46592/167828 (28%) elapsed 4m06s, ETA 10m40s
+[2026-12-06 11:07:18] forward trained/shuffled_visible: 50304/167828 (30%) elapsed 4m21s, ETA 10m10s
+[2026-12-06 11:07:33] forward trained/shuffled_visible: 54144/167828 (32%) elapsed 4m36s, ETA 9m41s
+[2026-12-06 11:07:49] forward trained/shuffled_visible: 58112/167828 (35%) elapsed 4m52s, ETA 9m11s
+[2026-12-06 11:08:04] forward trained/shuffled_visible: 62080/167828 (37%) elapsed 5m07s, ETA 8m43s
+[2026-12-06 11:08:19] forward trained/shuffled_visible: 66176/167828 (39%) elapsed 5m22s, ETA 8m15s
+[2026-12-06 11:08:34] forward trained/shuffled_visible: 70400/167828 (42%) elapsed 5m38s, ETA 7m47s
+[2026-12-06 11:08:50] forward trained/shuffled_visible: 74752/167828 (45%) elapsed 5m53s, ETA 7m20s
+[2026-12-06 11:09:05] forward trained/shuffled_visible: 79104/167828 (47%) elapsed 6m08s, ETA 6m53s
+[2026-12-06 11:09:20] forward trained/shuffled_visible: 83584/167828 (50%) elapsed 6m23s, ETA 6m26s
+[2026-12-06 11:09:35] forward trained/shuffled_visible: 88320/167828 (53%) elapsed 6m38s, ETA 5m59s
+[2026-12-06 11:09:50] forward trained/shuffled_visible: 93184/167828 (56%) elapsed 6m54s, ETA 5m31s
+[2026-12-06 11:10:05] forward trained/shuffled_visible: 98048/167828 (58%) elapsed 7m09s, ETA 5m05s
+[2026-12-06 11:10:20] forward trained/shuffled_visible: 103040/167828 (61%) elapsed 7m24s, ETA 4m39s
+[2026-12-06 11:10:35] forward trained/shuffled_visible: 108288/167828 (65%) elapsed 7m39s, ETA 4m12s
+[2026-12-06 11:10:51] forward trained/shuffled_visible: 113792/167828 (68%) elapsed 7m54s, ETA 3m45s
+[2026-12-06 11:11:06] forward trained/shuffled_visible: 119552/167828 (71%) elapsed 8m09s, ETA 3m18s
+[2026-12-06 11:11:21] forward trained/shuffled_visible: 125568/167828 (75%) elapsed 8m25s, ETA 2m50s
+[2026-12-06 11:11:36] forward trained/shuffled_visible: 131840/167828 (79%) elapsed 8m40s, ETA 2m22s
+[2026-12-06 11:11:52] forward trained/shuffled_visible: 138496/167828 (83%) elapsed 8m55s, ETA 1m53s
+[2026-12-06 11:12:07] forward trained/shuffled_visible: 145408/167828 (87%) elapsed 9m10s, ETA 1m25s
+[2026-12-06 11:12:22] forward trained/shuffled_visible: 151680/167828 (90%) elapsed 9m25s, ETA 1m00s
+[2026-12-06 11:12:37] forward trained/shuffled_visible: 159872/167828 (95%) elapsed 9m40s, ETA 29s
+[2026-12-06 11:12:49] forward trained/shuffled_visible: 167828/167828 (100%) elapsed 9m52s, ETA 0s
+[2026-12-06 11:12:49] trained/shuffled_visible: 167828 sequences in 592.2s (283 seq/s)
+[2026-12-06 11:13:04] forward trained/wic_masked: 7424/12130 (61%) elapsed 15s, ETA 10s
+[2026-12-06 11:13:11] forward trained/wic_masked: 12130/12130 (100%) elapsed 22s, ETA 0s
+[2026-12-06 11:13:11] trained/wic_masked: 12130 sequences in 22.0s (550 seq/s)
+[2026-12-06 11:13:26] forward trained/wic_visible: 8448/12130 (70%) elapsed 15s, ETA 7s
+[2026-12-06 11:13:29] forward trained/wic_visible: 12130/12130 (100%) elapsed 18s, ETA 0s
+[2026-12-06 11:13:29] trained/wic_visible: 12130 sequences in 18.5s (657 seq/s)
+[2026-12-06 11:13:31] loaded init bert-base-uncased on mps in 1.4s
+[2026-12-06 11:13:47] forward init/uniform_masked: 2176/50000 (4%) elapsed 16s, ETA 5m45s
+[2026-12-06 11:14:02] forward init/uniform_masked: 5248/50000 (10%) elapsed 31s, ETA 4m26s
+[2026-12-06 11:14:18] forward init/uniform_masked: 8576/50000 (17%) elapsed 47s, ETA 3m45s
+[2026-12-06 11:14:33] forward init/uniform_masked: 12160/50000 (24%) elapsed 1m02s, ETA 3m13s
+[2026-12-06 11:14:48] forward init/uniform_masked: 15744/50000 (31%) elapsed 1m17s, ETA 2m48s
+[2026-12-06 11:15:03] forward init/uniform_masked: 19584/50000 (39%) elapsed 1m32s, ETA 2m23s
+[2026-12-06 11:15:19] forward init/uniform_masked: 23808/50000 (48%) elapsed 1m48s, ETA 1m58s
+[2026-12-06 11:15:34] forward init/uniform_masked: 28288/50000 (57%) elapsed 2m03s, ETA 1m34s
+[2026-12-06 11:15:49] forward init/uniform_masked: 33408/50000 (67%) elapsed 2m18s, ETA 1m09s
+[2026-12-06 11:16:05] forward init/uniform_masked: 39040/50000 (78%) elapsed 2m34s, ETA 43s
+[2026-12-06 11:16:20] forward init/uniform_masked: 46080/50000 (92%) elapsed 2m49s, ETA 14s
+[2026-12-06 11:16:26] forward init/uniform_masked: 50000/50000 (100%) elapsed 2m55s, ETA 0s
+[2026-12-06 11:16:26] init/uniform_masked: 50000 sequences in 175.2s (285 seq/s)
+[2026-12-06 11:16:41] forward init/uniform_visible: 5331/50000 (11%) elapsed 15s, ETA 2m07s
+[2026-12-06 11:16:57] forward init/uniform_visible: 11625/50000 (23%) elapsed 31s, ETA 1m41s
+[2026-12-06 11:17:12] forward init/uniform_visible: 18449/50000 (37%) elapsed 46s, ETA 1m19s
+[2026-12-06 11:17:27] forward init/uniform_visible: 25360/50000 (51%) elapsed 1m01s, ETA 59s
+[2026-12-06 11:17:42] forward init/uniform_visible: 32836/50000 (66%) elapsed 1m16s, ETA 40s
+[2026-12-06 11:17:57] forward init/uniform_visible: 41105/50000 (82%) elapsed 1m31s, ETA 20s
+[2026-12-06 11:18:11] forward init/uniform_visible: 50000/50000 (100%) elapsed 1m44s, ETA 0s
+[2026-12-06 11:18:11] init/uniform_visible: 30620 sequences in 104.4s (293 seq/s)
+[2026-12-06 11:18:26] forward init/types_masked: 1792/167828 (1%) elapsed 16s, ETA 24m20s
+[2026-12-06 11:18:42] forward init/types_masked: 4096/167828 (2%) elapsed 31s, ETA 20m36s
+[2026-12-06 11:18:57] forward init/types_masked: 6656/167828 (4%) elapsed 46s, ETA 18m39s
+[2026-12-06 11:19:12] forward init/types_masked: 9344/167828 (6%) elapsed 1m02s, ETA 17m25s
+[2026-12-06 11:19:28] forward init/types_masked: 12032/167828 (7%) elapsed 1m17s, ETA 16m36s
+[2026-12-06 11:19:43] forward init/types_masked: 14336/167828 (9%) elapsed 1m33s, ETA 16m31s
+[2026-12-06 11:19:58] forward init/types_masked: 16896/167828 (10%) elapsed 1m48s, ETA 16m01s
+[2026-12-06 11:20:14] forward init/types_masked: 19712/167828 (12%) elapsed 2m03s, ETA 15m27s
+[2026-12-06 11:20:29] forward init/types_masked: 22400/167828 (13%) elapsed 2m18s, ETA 14m58s
+[2026-12-06 11:20:45] forward init/types_masked: 25344/167828 (15%) elapsed 2m34s, ETA 14m26s
+[2026-12-06 11:21:00] forward init/types_masked: 28416/167828 (17%) elapsed 2m49s, ETA 13m51s
+[2026-12-06 11:21:15] forward init/types_masked: 31488/167828 (19%) elapsed 3m05s, ETA 13m20s
+[2026-12-06 11:21:31] forward init/types_masked: 34560/167828 (21%) elapsed 3m20s, ETA 12m51s
+[2026-12-06 11:21:46] forward init/types_masked: 37504/167828 (22%) elapsed 3m35s, ETA 12m29s
+[2026-12-06 11:22:01] forward init/types_masked: 40448/167828 (24%) elapsed 3m50s, ETA 12m06s
+[2026-12-06 11:22:16] forward init/types_masked: 42880/167828 (26%) elapsed 4m06s, ETA 11m55s
+[2026-12-06 11:22:31] forward init/types_masked: 45696/167828 (27%) elapsed 4m21s, ETA 11m37s
+[2026-12-06 11:22:47] forward init/types_masked: 48640/167828 (29%) elapsed 4m36s, ETA 11m16s
+[2026-12-06 11:23:02] forward init/types_masked: 51456/167828 (31%) elapsed 4m51s, ETA 10m59s
+[2026-12-06 11:23:17] forward init/types_masked: 54400/167828 (32%) elapsed 5m07s, ETA 10m40s
+[2026-12-06 11:23:33] forward init/types_masked: 57984/167828 (35%) elapsed 5m22s, ETA 10m10s
+[2026-12-06 11:23:48] forward init/types_masked: 61696/167828 (37%) elapsed 5m37s, ETA 9m40s
+[2026-12-06 11:24:03] forward init/types_masked: 65408/167828 (39%) elapsed 5m52s, ETA 9m12s
+[2026-12-06 11:24:18] forward init/types_masked: 68992/167828 (41%) elapsed 6m08s, ETA 8m47s
+[2026-12-06 11:24:34] forward init/types_masked: 72832/167828 (43%) elapsed 6m23s, ETA 8m20s
+[2026-12-06 11:24:49] forward init/types_masked: 76800/167828 (46%) elapsed 6m38s, ETA 7m52s
+[2026-12-06 11:25:04] forward init/types_masked: 80640/167828 (48%) elapsed 6m53s, ETA 7m27s
+[2026-12-06 11:25:19] forward init/types_masked: 84608/167828 (50%) elapsed 7m08s, ETA 7m01s
+[2026-12-06 11:25:34] forward init/types_masked: 88960/167828 (53%) elapsed 7m24s, ETA 6m33s
+[2026-12-06 11:25:49] forward init/types_masked: 93184/167828 (56%) elapsed 7m39s, ETA 6m07s
+[2026-12-06 11:26:04] forward init/types_masked: 97664/167828 (58%) elapsed 7m54s, ETA 5m40s
+[2026-12-06 11:26:20] forward init/types_masked: 101632/167828 (61%) elapsed 8m09s, ETA 5m18s
+[2026-12-06 11:26:35] forward init/types_masked: 105472/167828 (63%) elapsed 8m24s, ETA 4m58s
+[2026-12-06 11:26:50] forward init/types_masked: 110208/167828 (66%) elapsed 8m39s, ETA 4m31s
+[2026-12-06 11:27:05] forward init/types_masked: 114688/167828 (68%) elapsed 8m54s, ETA 4m07s
+[2026-12-06 11:27:20] forward init/types_masked: 119808/167828 (71%) elapsed 9m09s, ETA 3m40s
+[2026-12-06 11:27:35] forward init/types_masked: 125312/167828 (75%) elapsed 9m25s, ETA 3m12s
+[2026-12-06 11:27:50] forward init/types_masked: 130944/167828 (78%) elapsed 9m40s, ETA 2m43s
+[2026-12-06 11:28:06] forward init/types_masked: 136832/167828 (82%) elapsed 9m55s, ETA 2m15s
+[2026-12-06 11:28:21] forward init/types_masked: 142976/167828 (85%) elapsed 10m10s, ETA 1m46s
+[2026-12-06 11:28:36] forward init/types_masked: 149760/167828 (89%) elapsed 10m26s, ETA 1m15s
+[2026-12-06 11:28:51] forward init/types_masked: 157056/167828 (94%) elapsed 10m41s, ETA 44s
+[2026-12-06 11:29:06] forward init/types_masked: 163328/167828 (97%) elapsed 10m56s, ETA 18s
+[2026-12-06 11:29:14] forward init/types_masked: 167828/167828 (100%) elapsed 11m04s, ETA 0s
+[2026-12-06 11:29:14] init/types_masked: 167828 sequences in 663.6s (253 seq/s)
+[2026-12-06 11:29:30] forward init/types_visible: 13218/167828 (8%) elapsed 15s, ETA 3m01s
+[2026-12-06 11:29:45] forward init/types_visible: 29315/167828 (17%) elapsed 31s, ETA 2m27s
+[2026-12-06 11:30:00] forward init/types_visible: 44947/167828 (27%) elapsed 46s, ETA 2m06s
+[2026-12-06 11:30:16] forward init/types_visible: 59720/167828 (36%) elapsed 1m01s, ETA 1m51s
+[2026-12-06 11:30:31] forward init/types_visible: 75471/167828 (45%) elapsed 1m17s, ETA 1m34s
+[2026-12-06 11:30:46] forward init/types_visible: 91236/167828 (54%) elapsed 1m32s, ETA 1m17s
+[2026-12-06 11:31:01] forward init/types_visible: 104349/167828 (62%) elapsed 1m47s, ETA 1m05s
+[2026-12-06 11:31:17] forward init/types_visible: 118869/167828 (71%) elapsed 2m02s, ETA 50s
+[2026-12-06 11:31:32] forward init/types_visible: 134768/167828 (80%) elapsed 2m17s, ETA 34s
+[2026-12-06 11:31:47] forward init/types_visible: 150944/167828 (90%) elapsed 2m33s, ETA 17s
+[2026-12-06 11:32:02] forward init/types_visible: 167828/167828 (100%) elapsed 2m47s, ETA 0s
+[2026-12-06 11:32:02] init/types_visible: 46940 sequences in 167.5s (280 seq/s)
+[2026-12-06 11:32:17] forward init/shuffled_visible: 1792/167828 (1%) elapsed 15s, ETA 23m45s
+[2026-12-06 11:32:33] forward init/shuffled_visible: 4224/167828 (3%) elapsed 31s, ETA 20m07s
+[2026-12-06 11:32:48] forward init/shuffled_visible: 6784/167828 (4%) elapsed 47s, ETA 18m28s
+[2026-12-06 11:33:04] forward init/shuffled_visible: 9472/167828 (6%) elapsed 1m02s, ETA 17m14s
+[2026-12-06 11:33:19] forward init/shuffled_visible: 12288/167828 (7%) elapsed 1m17s, ETA 16m15s
+[2026-12-06 11:33:34] forward init/shuffled_visible: 15232/167828 (9%) elapsed 1m32s, ETA 15m26s
+[2026-12-06 11:33:50] forward init/shuffled_visible: 18304/167828 (11%) elapsed 1m48s, ETA 14m42s
+[2026-12-06 11:34:05] forward init/shuffled_visible: 21376/167828 (13%) elapsed 2m03s, ETA 14m05s
+[2026-12-06 11:34:20] forward init/shuffled_visible: 24192/167828 (14%) elapsed 2m18s, ETA 13m42s
+[2026-12-06 11:34:36] forward init/shuffled_visible: 27136/167828 (16%) elapsed 2m34s, ETA 13m17s
+[2026-12-06 11:34:51] forward init/shuffled_visible: 30336/167828 (18%) elapsed 2m49s, ETA 12m46s
+[2026-12-06 11:35:06] forward init/shuffled_visible: 33280/167828 (20%) elapsed 3m04s, ETA 12m25s
+[2026-12-06 11:35:22] forward init/shuffled_visible: 36224/167828 (22%) elapsed 3m20s, ETA 12m08s
+[2026-12-06 11:35:37] forward init/shuffled_visible: 38912/167828 (23%) elapsed 3m36s, ETA 11m55s
+[2026-12-06 11:35:53] forward init/shuffled_visible: 41984/167828 (25%) elapsed 3m51s, ETA 11m32s
+[2026-12-06 11:36:08] forward init/shuffled_visible: 45056/167828 (27%) elapsed 4m06s, ETA 11m10s
+[2026-12-06 11:36:23] forward init/shuffled_visible: 48512/167828 (29%) elapsed 4m21s, ETA 10m42s
+[2026-12-06 11:36:38] forward init/shuffled_visible: 51328/167828 (31%) elapsed 4m36s, ETA 10m27s
+[2026-12-06 11:36:53] forward init/shuffled_visible: 54656/167828 (33%) elapsed 4m51s, ETA 10m03s
+[2026-12-06 11:37:08] forward init/shuffled_visible: 58112/167828 (35%) elapsed 5m07s, ETA 9m39s
+[2026-12-06 11:37:24] forward init/shuffled_visible: 61440/167828 (37%) elapsed 5m22s, ETA 9m17s
+[2026-12-06 11:37:39] forward init/shuffled_visible: 65152/167828 (39%) elapsed 5m37s, ETA 8m51s
+[2026-12-06 11:37:54] forward init/shuffled_visible: 69632/167828 (41%) elapsed 5m52s, ETA 8m17s
+[2026-12-06 11:38:10] forward init/shuffled_visible: 74368/167828 (44%) elapsed 6m08s, ETA 7m42s
+[2026-12-06 11:38:25] forward init/shuffled_visible: 79232/167828 (47%) elapsed 6m23s, ETA 7m08s
+[2026-12-06 11:38:40] forward init/shuffled_visible: 84224/167828 (50%) elapsed 6m38s, ETA 6m35s
+[2026-12-06 11:38:55] forward init/shuffled_visible: 89600/167828 (53%) elapsed 6m54s, ETA 6m01s
+[2026-12-06 11:39:10] forward init/shuffled_visible: 95104/167828 (57%) elapsed 7m09s, ETA 5m28s
+[2026-12-06 11:39:26] forward init/shuffled_visible: 100992/167828 (60%) elapsed 7m24s, ETA 4m54s
+[2026-12-06 11:39:41] forward init/shuffled_visible: 107136/167828 (64%) elapsed 7m39s, ETA 4m20s
+[2026-12-06 11:39:56] forward init/shuffled_visible: 112128/167828 (67%) elapsed 7m54s, ETA 3m56s
+[2026-12-06 11:40:11] forward init/shuffled_visible: 118272/167828 (70%) elapsed 8m09s, ETA 3m25s
+[2026-12-06 11:40:26] forward init/shuffled_visible: 124928/167828 (74%) elapsed 8m25s, ETA 2m53s
+[2026-12-06 11:40:41] forward init/shuffled_visible: 131456/167828 (78%) elapsed 8m40s, ETA 2m24s
+[2026-12-06 11:40:57] forward init/shuffled_visible: 138240/167828 (82%) elapsed 8m55s, ETA 1m54s
+[2026-12-06 11:41:12] forward init/shuffled_visible: 145920/167828 (87%) elapsed 9m10s, ETA 1m23s
+[2026-12-06 11:41:27] forward init/shuffled_visible: 153344/167828 (91%) elapsed 9m25s, ETA 53s
+[2026-12-06 11:41:42] forward init/shuffled_visible: 161664/167828 (96%) elapsed 9m40s, ETA 22s
+[2026-12-06 11:41:51] forward init/shuffled_visible: 167828/167828 (100%) elapsed 9m49s, ETA 0s
+[2026-12-06 11:41:51] init/shuffled_visible: 167828 sequences in 588.8s (285 seq/s)
+[2026-12-06 11:42:06] forward init/wic_masked: 4352/12130 (36%) elapsed 15s, ETA 27s
+[2026-12-06 11:42:15] forward init/wic_masked: 12130/12130 (100%) elapsed 25s, ETA 0s
+[2026-12-06 11:42:15] init/wic_masked: 12130 sequences in 24.6s (493 seq/s)
+[2026-12-06 11:42:30] forward init/wic_visible: 8064/12130 (66%) elapsed 15s, ETA 8s
+[2026-12-06 11:42:34] forward init/wic_visible: 12130/12130 (100%) elapsed 19s, ETA 0s
+[2026-12-06 11:42:34] init/wic_visible: 12130 sequences in 19.1s (634 seq/s)
+[2026-12-06 11:42:35] cache size on disk: 1.80 GiB
+[2026-12-06 11:42:35] === stage extract done in 57m28s
+[2026-12-06 11:42:35] === stage e1 (full) -> runs/rg/m1
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 6042.46it/s]
+[2026-12-06 11:42:35] loaded trained bert-base-uncased on mps in 0.5s
+[2026-12-06 11:42:36] e1 check: PR eig vs Gram max rel diff 1.10e-06
+[2026-12-06 11:42:51] e1 trained/masked: 3456/50000 (7%) elapsed 15s, ETA 3m27s
+[2026-12-06 11:43:06] e1 trained/masked: 7048/50000 (14%) elapsed 31s, ETA 3m08s
+[2026-12-06 11:43:22] e1 trained/masked: 10512/50000 (21%) elapsed 46s, ETA 2m54s
+[2026-12-06 11:43:37] e1 trained/masked: 13968/50000 (28%) elapsed 1m02s, ETA 2m39s
+[2026-12-06 11:43:52] e1 trained/masked: 17560/50000 (35%) elapsed 1m17s, ETA 2m23s
+[2026-12-06 11:44:08] e1 trained/masked: 21024/50000 (42%) elapsed 1m33s, ETA 2m08s
+[2026-12-06 11:44:23] e1 trained/masked: 24736/50000 (49%) elapsed 1m48s, ETA 1m50s
+[2026-12-06 11:44:38] e1 trained/masked: 28456/50000 (57%) elapsed 2m03s, ETA 1m33s
+[2026-12-06 11:44:54] e1 trained/masked: 31920/50000 (64%) elapsed 2m18s, ETA 1m18s
+[2026-12-06 11:45:09] e1 trained/masked: 35384/50000 (71%) elapsed 2m34s, ETA 1m03s
+[2026-12-06 11:45:24] e1 trained/masked: 38840/50000 (78%) elapsed 2m49s, ETA 49s
+[2026-12-06 11:45:39] e1 trained/masked: 42304/50000 (85%) elapsed 3m04s, ETA 33s
+[2026-12-06 11:45:54] e1 trained/masked: 45896/50000 (92%) elapsed 3m19s, ETA 18s
+[2026-12-06 11:46:10] e1 trained/masked: 49480/50000 (99%) elapsed 3m35s, ETA 2s
+[2026-12-06 11:46:12] e1 trained/masked: 50000/50000 (100%) elapsed 3m37s, ETA 0s
+[2026-12-06 11:46:28] e1 K-sweep trained/masked: 10320/15000 (69%) elapsed 15s, ETA 7s
+[2026-12-06 11:46:43] e1 K-sweep trained/masked: 12176/15000 (81%) elapsed 31s, ETA 7s
+[2026-12-06 11:46:58] e1 K-sweep trained/masked: 13904/15000 (93%) elapsed 46s, ETA 4s
+[2026-12-06 11:47:08] e1 K-sweep trained/masked: 15000/15000 (100%) elapsed 55s, ETA 0s
+[2026-12-06 11:47:08] e1 trained/masked: 272.7s
+[2026-12-06 11:47:09] e1 check: PR eig vs Gram max rel diff 1.08e-06
+[2026-12-06 11:47:23] e1 trained/visible: 3200/50000 (6%) elapsed 15s, ETA 3m42s
+[2026-12-06 11:47:39] e1 trained/visible: 6152/50000 (12%) elapsed 31s, ETA 3m38s
+[2026-12-06 11:47:54] e1 trained/visible: 9736/50000 (19%) elapsed 46s, ETA 3m11s
+[2026-12-06 11:48:10] e1 trained/visible: 12688/50000 (25%) elapsed 1m02s, ETA 3m02s
+[2026-12-06 11:48:25] e1 trained/visible: 15768/50000 (32%) elapsed 1m17s, ETA 2m48s
+[2026-12-06 11:48:41] e1 trained/visible: 19224/50000 (38%) elapsed 1m33s, ETA 2m29s
+[2026-12-06 11:48:56] e1 trained/visible: 22688/50000 (45%) elapsed 1m48s, ETA 2m10s
+[2026-12-06 11:49:12] e1 trained/visible: 26152/50000 (52%) elapsed 2m04s, ETA 1m53s
+[2026-12-06 11:49:27] e1 trained/visible: 29480/50000 (59%) elapsed 2m19s, ETA 1m37s
+[2026-12-06 11:49:42] e1 trained/visible: 32816/50000 (66%) elapsed 2m34s, ETA 1m21s
+[2026-12-06 11:49:57] e1 trained/visible: 35896/50000 (72%) elapsed 2m49s, ETA 1m06s
+[2026-12-06 11:50:12] e1 trained/visible: 38968/50000 (78%) elapsed 3m04s, ETA 52s
+[2026-12-06 11:50:27] e1 trained/visible: 42304/50000 (85%) elapsed 3m19s, ETA 36s
+[2026-12-06 11:50:43] e1 trained/visible: 45640/50000 (91%) elapsed 3m35s, ETA 21s
+[2026-12-06 11:50:58] e1 trained/visible: 49096/50000 (98%) elapsed 3m50s, ETA 4s
+[2026-12-06 11:51:02] e1 trained/visible: 50000/50000 (100%) elapsed 3m54s, ETA 0s
+[2026-12-06 11:51:17] e1 K-sweep trained/visible: 10320/15000 (69%) elapsed 15s, ETA 7s
+[2026-12-06 11:51:33] e1 K-sweep trained/visible: 12112/15000 (81%) elapsed 30s, ETA 7s
+[2026-12-06 11:51:48] e1 K-sweep trained/visible: 13968/15000 (93%) elapsed 45s, ETA 3s
+[2026-12-06 11:51:56] e1 K-sweep trained/visible: 15000/15000 (100%) elapsed 54s, ETA 0s
+[2026-12-06 11:51:56] e1 trained/visible: 288.2s
+[2026-12-06 11:51:57] loaded init bert-base-uncased on mps in 1.4s
+[2026-12-06 11:51:58] e1 check: PR eig vs Gram max rel diff 4.23e-07
+[2026-12-06 11:52:13] e1 init/masked: 3712/50000 (7%) elapsed 15s, ETA 3m13s
+[2026-12-06 11:52:28] e1 init/masked: 7432/50000 (15%) elapsed 31s, ETA 2m57s
+[2026-12-06 11:52:44] e1 init/masked: 11152/50000 (22%) elapsed 46s, ETA 2m42s
+[2026-12-06 11:52:59] e1 init/masked: 14864/50000 (30%) elapsed 1m02s, ETA 2m26s
+[2026-12-06 11:53:14] e1 init/masked: 18584/50000 (37%) elapsed 1m17s, ETA 2m10s
+[2026-12-06 11:53:29] e1 init/masked: 22304/50000 (45%) elapsed 1m32s, ETA 1m54s
+[2026-12-06 11:53:45] e1 init/masked: 25896/50000 (52%) elapsed 1m47s, ETA 1m40s
+[2026-12-06 11:54:00] e1 init/masked: 29352/50000 (59%) elapsed 2m02s, ETA 1m26s
+[2026-12-06 11:54:15] e1 init/masked: 33072/50000 (66%) elapsed 2m18s, ETA 1m11s
+[2026-12-06 11:54:31] e1 init/masked: 36792/50000 (74%) elapsed 2m33s, ETA 55s
+[2026-12-06 11:54:46] e1 init/masked: 40512/50000 (81%) elapsed 2m49s, ETA 39s
+[2026-12-06 11:55:01] e1 init/masked: 44224/50000 (88%) elapsed 3m04s, ETA 24s
+[2026-12-06 11:55:17] e1 init/masked: 47944/50000 (96%) elapsed 3m19s, ETA 9s
+[2026-12-06 11:55:25] e1 init/masked: 50000/50000 (100%) elapsed 3m28s, ETA 0s
+[2026-12-06 11:55:41] e1 K-sweep init/masked: 10320/15000 (69%) elapsed 15s, ETA 7s
+[2026-12-06 11:55:56] e1 K-sweep init/masked: 12144/15000 (81%) elapsed 30s, ETA 7s
+[2026-12-06 11:56:11] e1 K-sweep init/masked: 14128/15000 (94%) elapsed 46s, ETA 3s
+[2026-12-06 11:56:18] e1 K-sweep init/masked: 15000/15000 (100%) elapsed 52s, ETA 0s
+[2026-12-06 11:56:18] e1 init/masked: 260.1s
+[2026-12-06 11:56:18] e1 check: PR eig vs Gram max rel diff 3.70e-07
+[2026-12-06 11:56:33] e1 init/visible: 3840/50000 (8%) elapsed 15s, ETA 3m04s
+[2026-12-06 11:56:48] e1 init/visible: 7688/50000 (15%) elapsed 30s, ETA 2m47s
+[2026-12-06 11:57:03] e1 init/visible: 11664/50000 (23%) elapsed 46s, ETA 2m31s
+[2026-12-06 11:57:19] e1 init/visible: 15640/50000 (31%) elapsed 1m01s, ETA 2m14s
+[2026-12-06 11:57:34] e1 init/visible: 19608/50000 (39%) elapsed 1m16s, ETA 1m58s
+[2026-12-06 11:57:49] e1 init/visible: 23584/50000 (47%) elapsed 1m32s, ETA 1m43s
+[2026-12-06 11:58:05] e1 init/visible: 27560/50000 (55%) elapsed 1m47s, ETA 1m27s
+[2026-12-06 11:58:20] e1 init/visible: 31536/50000 (63%) elapsed 2m02s, ETA 1m12s
+[2026-12-06 11:58:35] e1 init/visible: 35512/50000 (71%) elapsed 2m17s, ETA 56s
+[2026-12-06 11:58:50] e1 init/visible: 39480/50000 (79%) elapsed 2m33s, ETA 41s
+[2026-12-06 11:59:05] e1 init/visible: 43456/50000 (87%) elapsed 2m48s, ETA 25s
+[2026-12-06 11:59:21] e1 init/visible: 47432/50000 (95%) elapsed 3m03s, ETA 10s
+[2026-12-06 11:59:30] e1 init/visible: 50000/50000 (100%) elapsed 3m13s, ETA 0s
+[2026-12-06 11:59:46] e1 K-sweep init/visible: 10576/15000 (71%) elapsed 15s, ETA 6s
+[2026-12-06 12:00:01] e1 K-sweep init/visible: 12656/15000 (84%) elapsed 30s, ETA 6s
+[2026-12-06 12:00:16] e1 K-sweep init/visible: 14736/15000 (98%) elapsed 45s, ETA 1s
+[2026-12-06 12:00:18] e1 K-sweep init/visible: 15000/15000 (100%) elapsed 47s, ETA 0s
+[2026-12-06 12:00:18] e1 init/visible: 240.2s
+[2026-12-06 12:00:28] e1 summary in 9.8s: H2 perm fails, perm_freq fails
+[2026-12-06 12:00:28] === stage e1 done in 17m53s
+[2026-12-06 12:00:28] === stage e2 (full) -> runs/rg/m1
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 7327.56it/s]
+[2026-12-06 12:00:28] loaded trained bert-base-uncased on mps in 0.7s
+[2026-12-06 12:00:30] e2 trained/masked: 690 types, 167828 states, Cov_all from masked uniform (top-3 PCs carry 0.087 of the variance), 2.0s
+[2026-12-06 12:00:46] e2 trained/masked types: 24/690 (3%) elapsed 16s, ETA 7m11s
+[2026-12-06 12:01:01] e2 trained/masked types: 47/690 (7%) elapsed 31s, ETA 6m58s
+[2026-12-06 12:01:17] e2 trained/masked types: 72/690 (10%) elapsed 46s, ETA 6m36s
+[2026-12-06 12:01:32] e2 trained/masked types: 96/690 (14%) elapsed 1m01s, ETA 6m20s
+[2026-12-06 12:01:47] e2 trained/masked types: 120/690 (17%) elapsed 1m17s, ETA 6m05s
+[2026-12-06 12:02:03] e2 trained/masked types: 144/690 (21%) elapsed 1m32s, ETA 5m51s
+[2026-12-06 12:02:18] e2 trained/masked types: 167/690 (24%) elapsed 1m48s, ETA 5m38s
+[2026-12-06 12:02:34] e2 trained/masked types: 190/690 (28%) elapsed 2m03s, ETA 5m24s
+[2026-12-06 12:02:49] e2 trained/masked types: 213/690 (31%) elapsed 2m19s, ETA 5m11s
+[2026-12-06 12:03:05] e2 trained/masked types: 236/690 (34%) elapsed 2m34s, ETA 4m56s
+[2026-12-06 12:03:20] e2 trained/masked types: 258/690 (37%) elapsed 2m49s, ETA 4m43s
+[2026-12-06 12:03:35] e2 trained/masked types: 281/690 (41%) elapsed 3m05s, ETA 4m29s
+[2026-12-06 12:03:51] e2 trained/masked types: 304/690 (44%) elapsed 3m20s, ETA 4m14s
+[2026-12-06 12:04:06] e2 trained/masked types: 326/690 (47%) elapsed 3m35s, ETA 4m00s
+[2026-12-06 12:04:21] e2 trained/masked types: 349/690 (51%) elapsed 3m51s, ETA 3m45s
+[2026-12-06 12:04:36] e2 trained/masked types: 372/690 (54%) elapsed 4m06s, ETA 3m30s
+[2026-12-06 12:04:52] e2 trained/masked types: 395/690 (57%) elapsed 4m21s, ETA 3m15s
+[2026-12-06 12:05:07] e2 trained/masked types: 418/690 (61%) elapsed 4m37s, ETA 3m00s
+[2026-12-06 12:05:23] e2 trained/masked types: 441/690 (64%) elapsed 4m53s, ETA 2m45s
+[2026-12-06 12:05:38] e2 trained/masked types: 463/690 (67%) elapsed 5m08s, ETA 2m31s
+[2026-12-06 12:05:54] e2 trained/masked types: 486/690 (70%) elapsed 5m23s, ETA 2m16s
+[2026-12-06 12:06:09] e2 trained/masked types: 509/690 (74%) elapsed 5m38s, ETA 2m00s
+[2026-12-06 12:06:24] e2 trained/masked types: 532/690 (77%) elapsed 5m54s, ETA 1m45s
+[2026-12-06 12:06:40] e2 trained/masked types: 555/690 (80%) elapsed 6m09s, ETA 1m30s
+[2026-12-06 12:06:55] e2 trained/masked types: 578/690 (84%) elapsed 6m24s, ETA 1m14s
+[2026-12-06 12:07:10] e2 trained/masked types: 601/690 (87%) elapsed 6m40s, ETA 59s
+[2026-12-06 12:07:25] e2 trained/masked types: 624/690 (90%) elapsed 6m55s, ETA 44s
+[2026-12-06 12:07:41] e2 trained/masked types: 647/690 (94%) elapsed 7m10s, ETA 29s
+[2026-12-06 12:07:56] e2 trained/masked types: 670/690 (97%) elapsed 7m26s, ETA 13s
+[2026-12-06 12:08:10] e2 trained/masked types: 690/690 (100%) elapsed 7m39s, ETA 0s
+[2026-12-06 12:08:10] e2 trained/masked: 461.3s
+[2026-12-06 12:08:12] e2 trained/visible: 690 types, 167828 states, Cov_all from visible uniform (top-3 PCs carry 0.136 of the variance), 1.9s
+[2026-12-06 12:08:27] e2 trained/visible types: 27/690 (4%) elapsed 15s, ETA 6m18s
+[2026-12-06 12:08:43] e2 trained/visible types: 52/690 (8%) elapsed 31s, ETA 6m20s
+[2026-12-06 12:08:58] e2 trained/visible types: 77/690 (11%) elapsed 46s, ETA 6m09s
+[2026-12-06 12:09:13] e2 trained/visible types: 102/690 (15%) elapsed 1m02s, ETA 5m56s
+[2026-12-06 12:09:29] e2 trained/visible types: 127/690 (18%) elapsed 1m17s, ETA 5m42s
+[2026-12-06 12:09:44] e2 trained/visible types: 151/690 (22%) elapsed 1m32s, ETA 5m30s
+[2026-12-06 12:10:00] e2 trained/visible types: 176/690 (26%) elapsed 1m48s, ETA 5m15s
+[2026-12-06 12:10:15] e2 trained/visible types: 200/690 (29%) elapsed 2m03s, ETA 5m01s
+[2026-12-06 12:10:30] e2 trained/visible types: 224/690 (32%) elapsed 2m18s, ETA 4m47s
+[2026-12-06 12:10:45] e2 trained/visible types: 248/690 (36%) elapsed 2m33s, ETA 4m33s
+[2026-12-06 12:11:00] e2 trained/visible types: 272/690 (39%) elapsed 2m49s, ETA 4m19s
+[2026-12-06 12:11:16] e2 trained/visible types: 296/690 (43%) elapsed 3m04s, ETA 4m05s
+[2026-12-06 12:11:31] e2 trained/visible types: 320/690 (46%) elapsed 3m19s, ETA 3m50s
+[2026-12-06 12:11:46] e2 trained/visible types: 344/690 (50%) elapsed 3m34s, ETA 3m36s
+[2026-12-06 12:12:01] e2 trained/visible types: 368/690 (53%) elapsed 3m49s, ETA 3m21s
+[2026-12-06 12:12:16] e2 trained/visible types: 392/690 (57%) elapsed 4m04s, ETA 3m06s
+[2026-12-06 12:12:31] e2 trained/visible types: 416/690 (60%) elapsed 4m19s, ETA 2m51s
+[2026-12-06 12:12:46] e2 trained/visible types: 440/690 (64%) elapsed 4m35s, ETA 2m36s
+[2026-12-06 12:13:02] e2 trained/visible types: 464/690 (67%) elapsed 4m50s, ETA 2m21s
+[2026-12-06 12:13:17] e2 trained/visible types: 488/690 (71%) elapsed 5m05s, ETA 2m06s
+[2026-12-06 12:13:32] e2 trained/visible types: 513/690 (74%) elapsed 5m20s, ETA 1m51s
+[2026-12-06 12:13:48] e2 trained/visible types: 538/690 (78%) elapsed 5m36s, ETA 1m35s
+[2026-12-06 12:14:03] e2 trained/visible types: 562/690 (81%) elapsed 5m51s, ETA 1m20s
+[2026-12-06 12:14:18] e2 trained/visible types: 587/690 (85%) elapsed 6m07s, ETA 1m04s
+[2026-12-06 12:14:34] e2 trained/visible types: 612/690 (89%) elapsed 6m22s, ETA 49s
+[2026-12-06 12:14:49] e2 trained/visible types: 637/690 (92%) elapsed 6m38s, ETA 33s
+[2026-12-06 12:15:05] e2 trained/visible types: 661/690 (96%) elapsed 6m53s, ETA 18s
+[2026-12-06 12:15:20] e2 trained/visible types: 685/690 (99%) elapsed 7m08s, ETA 3s
+[2026-12-06 12:15:23] e2 trained/visible types: 690/690 (100%) elapsed 7m11s, ETA 0s
+[2026-12-06 12:15:23] e2 trained/visible: 433.4s
+[2026-12-06 12:15:25] e2 trained/shuffled: 690 types, 167828 states, Cov_all from visible uniform (top-3 PCs carry 0.136 of the variance), 1.7s
+[2026-12-06 12:15:40] e2 trained/shuffled types: 18/690 (3%) elapsed 16s, ETA 9m40s
+[2026-12-06 12:15:56] e2 trained/shuffled types: 36/690 (5%) elapsed 31s, ETA 9m16s
+[2026-12-06 12:16:11] e2 trained/shuffled types: 54/690 (8%) elapsed 46s, ETA 9m03s
+[2026-12-06 12:16:26] e2 trained/shuffled types: 72/690 (10%) elapsed 1m01s, ETA 8m47s
+[2026-12-06 12:16:41] e2 trained/shuffled types: 91/690 (13%) elapsed 1m16s, ETA 8m23s
+[2026-12-06 12:16:56] e2 trained/shuffled types: 111/690 (16%) elapsed 1m32s, ETA 7m58s
+[2026-12-06 12:17:12] e2 trained/shuffled types: 131/690 (19%) elapsed 1m47s, ETA 7m36s
+[2026-12-06 12:17:27] e2 trained/shuffled types: 152/690 (22%) elapsed 2m02s, ETA 7m13s
+[2026-12-06 12:17:43] e2 trained/shuffled types: 172/690 (25%) elapsed 2m18s, ETA 6m55s
+[2026-12-06 12:17:58] e2 trained/shuffled types: 193/690 (28%) elapsed 2m33s, ETA 6m35s
+[2026-12-06 12:18:14] e2 trained/shuffled types: 214/690 (31%) elapsed 2m49s, ETA 6m15s
+[2026-12-06 12:18:29] e2 trained/shuffled types: 235/690 (34%) elapsed 3m04s, ETA 5m56s
+[2026-12-06 12:18:44] e2 trained/shuffled types: 256/690 (37%) elapsed 3m19s, ETA 5m38s
+[2026-12-06 12:18:59] e2 trained/shuffled types: 277/690 (40%) elapsed 3m34s, ETA 5m19s
+[2026-12-06 12:19:15] e2 trained/shuffled types: 298/690 (43%) elapsed 3m50s, ETA 5m02s
+[2026-12-06 12:19:30] e2 trained/shuffled types: 319/690 (46%) elapsed 4m06s, ETA 4m46s
+[2026-12-06 12:19:46] e2 trained/shuffled types: 340/690 (49%) elapsed 4m21s, ETA 4m29s
+[2026-12-06 12:20:02] e2 trained/shuffled types: 361/690 (52%) elapsed 4m37s, ETA 4m12s
+[2026-12-06 12:20:17] e2 trained/shuffled types: 382/690 (55%) elapsed 4m52s, ETA 3m55s
+[2026-12-06 12:20:32] e2 trained/shuffled types: 401/690 (58%) elapsed 5m07s, ETA 3m41s
+[2026-12-06 12:20:48] e2 trained/shuffled types: 419/690 (61%) elapsed 5m23s, ETA 3m29s
+[2026-12-06 12:21:03] e2 trained/shuffled types: 438/690 (63%) elapsed 5m38s, ETA 3m15s
+[2026-12-06 12:21:19] e2 trained/shuffled types: 456/690 (66%) elapsed 5m54s, ETA 3m02s
+[2026-12-06 12:21:34] e2 trained/shuffled types: 474/690 (69%) elapsed 6m09s, ETA 2m48s
+[2026-12-06 12:21:50] e2 trained/shuffled types: 494/690 (72%) elapsed 6m25s, ETA 2m33s
+[2026-12-06 12:22:05] e2 trained/shuffled types: 514/690 (74%) elapsed 6m40s, ETA 2m17s
+[2026-12-06 12:22:21] e2 trained/shuffled types: 534/690 (77%) elapsed 6m56s, ETA 2m01s
+[2026-12-06 12:22:36] e2 trained/shuffled types: 554/690 (80%) elapsed 7m11s, ETA 1m46s
+[2026-12-06 12:22:51] e2 trained/shuffled types: 574/690 (83%) elapsed 7m26s, ETA 1m30s
+[2026-12-06 12:23:07] e2 trained/shuffled types: 594/690 (86%) elapsed 7m42s, ETA 1m15s
+[2026-12-06 12:23:22] e2 trained/shuffled types: 614/690 (89%) elapsed 7m57s, ETA 59s
+[2026-12-06 12:23:38] e2 trained/shuffled types: 632/690 (92%) elapsed 8m13s, ETA 45s
+[2026-12-06 12:23:53] e2 trained/shuffled types: 650/690 (94%) elapsed 8m28s, ETA 31s
+[2026-12-06 12:24:08] e2 trained/shuffled types: 669/690 (97%) elapsed 8m43s, ETA 16s
+[2026-12-06 12:24:23] e2 trained/shuffled types: 688/690 (100%) elapsed 8m59s, ETA 2s
+[2026-12-06 12:24:25] e2 trained/shuffled types: 690/690 (100%) elapsed 9m00s, ETA 0s
+[2026-12-06 12:24:25] e2 trained/shuffled: 541.9s
+[2026-12-06 12:24:27] loaded init bert-base-uncased on mps in 1.6s
+[2026-12-06 12:24:29] e2 init/masked: 690 types, 167828 states, Cov_all from masked uniform (top-3 PCs carry 0.164 of the variance), 2.2s
+[2026-12-06 12:24:44] e2 init/masked types: 21/690 (3%) elapsed 16s, ETA 8m15s
+[2026-12-06 12:25:00] e2 init/masked types: 41/690 (6%) elapsed 31s, ETA 8m10s
+[2026-12-06 12:25:15] e2 init/masked types: 61/690 (9%) elapsed 46s, ETA 7m57s
+[2026-12-06 12:25:31] e2 init/masked types: 81/690 (12%) elapsed 1m02s, ETA 7m45s
+[2026-12-06 12:25:46] e2 init/masked types: 101/690 (15%) elapsed 1m17s, ETA 7m31s
+[2026-12-06 12:26:02] e2 init/masked types: 120/690 (17%) elapsed 1m33s, ETA 7m20s
+[2026-12-06 12:26:17] e2 init/masked types: 139/690 (20%) elapsed 1m48s, ETA 7m09s
+[2026-12-06 12:26:33] e2 init/masked types: 159/690 (23%) elapsed 2m04s, ETA 6m53s
+[2026-12-06 12:26:48] e2 init/masked types: 178/690 (26%) elapsed 2m19s, ETA 6m40s
+[2026-12-06 12:27:03] e2 init/masked types: 198/690 (29%) elapsed 2m34s, ETA 6m23s
+[2026-12-06 12:27:19] e2 init/masked types: 218/690 (32%) elapsed 2m50s, ETA 6m07s
+[2026-12-06 12:27:34] e2 init/masked types: 236/690 (34%) elapsed 3m06s, ETA 5m57s
+[2026-12-06 12:27:50] e2 init/masked types: 253/690 (37%) elapsed 3m21s, ETA 5m47s
+[2026-12-06 12:28:05] e2 init/masked types: 271/690 (39%) elapsed 3m36s, ETA 5m34s
+[2026-12-06 12:28:20] e2 init/masked types: 290/690 (42%) elapsed 3m51s, ETA 5m19s
+[2026-12-06 12:28:36] e2 init/masked types: 309/690 (45%) elapsed 4m07s, ETA 5m05s
+[2026-12-06 12:28:51] e2 init/masked types: 328/690 (48%) elapsed 4m23s, ETA 4m50s
+[2026-12-06 12:29:07] e2 init/masked types: 346/690 (50%) elapsed 4m38s, ETA 4m36s
+[2026-12-06 12:29:22] e2 init/masked types: 365/690 (53%) elapsed 4m53s, ETA 4m21s
+[2026-12-06 12:29:38] e2 init/masked types: 384/690 (56%) elapsed 5m09s, ETA 4m06s
+[2026-12-06 12:29:53] e2 init/masked types: 403/690 (58%) elapsed 5m24s, ETA 3m51s
+[2026-12-06 12:30:09] e2 init/masked types: 422/690 (61%) elapsed 5m40s, ETA 3m36s
+[2026-12-06 12:30:24] e2 init/masked types: 441/690 (64%) elapsed 5m55s, ETA 3m20s
+[2026-12-06 12:30:39] e2 init/masked types: 461/690 (67%) elapsed 6m10s, ETA 3m04s
+[2026-12-06 12:30:54] e2 init/masked types: 481/690 (70%) elapsed 6m25s, ETA 2m47s
+[2026-12-06 12:31:09] e2 init/masked types: 501/690 (73%) elapsed 6m40s, ETA 2m31s
+[2026-12-06 12:31:25] e2 init/masked types: 522/690 (76%) elapsed 6m56s, ETA 2m14s
+[2026-12-06 12:31:40] e2 init/masked types: 542/690 (79%) elapsed 7m11s, ETA 1m58s
+[2026-12-06 12:31:55] e2 init/masked types: 562/690 (81%) elapsed 7m26s, ETA 1m42s
+[2026-12-06 12:32:11] e2 init/masked types: 582/690 (84%) elapsed 7m42s, ETA 1m26s
+[2026-12-06 12:32:26] e2 init/masked types: 602/690 (87%) elapsed 7m57s, ETA 1m10s
+[2026-12-06 12:32:41] e2 init/masked types: 623/690 (90%) elapsed 8m13s, ETA 53s
+[2026-12-06 12:32:57] e2 init/masked types: 643/690 (93%) elapsed 8m28s, ETA 37s
+[2026-12-06 12:33:12] e2 init/masked types: 663/690 (96%) elapsed 8m44s, ETA 21s
+[2026-12-06 12:33:28] e2 init/masked types: 683/690 (99%) elapsed 8m59s, ETA 6s
+[2026-12-06 12:33:33] e2 init/masked types: 690/690 (100%) elapsed 9m04s, ETA 0s
+[2026-12-06 12:33:33] e2 init/masked: 546.3s
+[2026-12-06 12:33:35] e2 init/visible: 690 types, 167828 states, Cov_all from visible uniform (top-3 PCs carry 0.092 of the variance), 1.9s
+[2026-12-06 12:33:50] e2 init/visible types: 20/690 (3%) elapsed 15s, ETA 8m37s
+[2026-12-06 12:34:05] e2 init/visible types: 39/690 (6%) elapsed 31s, ETA 8m29s
+[2026-12-06 12:34:21] e2 init/visible types: 58/690 (8%) elapsed 46s, ETA 8m24s
+[2026-12-06 12:34:36] e2 init/visible types: 77/690 (11%) elapsed 1m02s, ETA 8m11s
+[2026-12-06 12:34:52] e2 init/visible types: 95/690 (14%) elapsed 1m17s, ETA 8m02s
+[2026-12-06 12:35:07] e2 init/visible types: 114/690 (17%) elapsed 1m33s, ETA 7m48s
+[2026-12-06 12:35:23] e2 init/visible types: 132/690 (19%) elapsed 1m48s, ETA 7m36s
+[2026-12-06 12:35:38] e2 init/visible types: 152/690 (22%) elapsed 2m04s, ETA 7m17s
+[2026-12-06 12:35:54] e2 init/visible types: 167/690 (24%) elapsed 2m19s, ETA 7m15s
+[2026-12-06 12:36:09] e2 init/visible types: 185/690 (27%) elapsed 2m34s, ETA 7m01s
+[2026-12-06 12:36:25] e2 init/visible types: 204/690 (30%) elapsed 2m50s, ETA 6m45s
+[2026-12-06 12:36:40] e2 init/visible types: 223/690 (32%) elapsed 3m05s, ETA 6m27s
+[2026-12-06 12:36:55] e2 init/visible types: 243/690 (35%) elapsed 3m21s, ETA 6m09s
+[2026-12-06 12:37:11] e2 init/visible types: 263/690 (38%) elapsed 3m36s, ETA 5m51s
+[2026-12-06 12:37:26] e2 init/visible types: 283/690 (41%) elapsed 3m51s, ETA 5m33s
+[2026-12-06 12:37:42] e2 init/visible types: 303/690 (44%) elapsed 4m07s, ETA 5m15s
+[2026-12-06 12:37:57] e2 init/visible types: 323/690 (47%) elapsed 4m22s, ETA 4m58s
+[2026-12-06 12:38:12] e2 init/visible types: 343/690 (50%) elapsed 4m37s, ETA 4m40s
+[2026-12-06 12:38:27] e2 init/visible types: 363/690 (53%) elapsed 4m52s, ETA 4m23s
+[2026-12-06 12:38:43] e2 init/visible types: 383/690 (56%) elapsed 5m08s, ETA 4m07s
+[2026-12-06 12:38:58] e2 init/visible types: 402/690 (58%) elapsed 5m24s, ETA 3m52s
+[2026-12-06 12:39:14] e2 init/visible types: 422/690 (61%) elapsed 5m39s, ETA 3m35s
+[2026-12-06 12:39:29] e2 init/visible types: 442/690 (64%) elapsed 5m54s, ETA 3m19s
+[2026-12-06 12:39:45] e2 init/visible types: 462/690 (67%) elapsed 6m10s, ETA 3m03s
+[2026-12-06 12:40:00] e2 init/visible types: 482/690 (70%) elapsed 6m25s, ETA 2m46s
+[2026-12-06 12:40:16] e2 init/visible types: 502/690 (73%) elapsed 6m41s, ETA 2m30s
+[2026-12-06 12:40:31] e2 init/visible types: 522/690 (76%) elapsed 6m57s, ETA 2m14s
+[2026-12-06 12:40:47] e2 init/visible types: 542/690 (79%) elapsed 7m12s, ETA 1m58s
+[2026-12-06 12:41:02] e2 init/visible types: 562/690 (81%) elapsed 7m27s, ETA 1m42s
+[2026-12-06 12:41:18] e2 init/visible types: 580/690 (84%) elapsed 7m43s, ETA 1m28s
+[2026-12-06 12:41:33] e2 init/visible types: 598/690 (87%) elapsed 7m58s, ETA 1m14s
+[2026-12-06 12:41:48] e2 init/visible types: 617/690 (89%) elapsed 8m13s, ETA 58s
+[2026-12-06 12:42:04] e2 init/visible types: 635/690 (92%) elapsed 8m29s, ETA 44s
+[2026-12-06 12:42:19] e2 init/visible types: 653/690 (95%) elapsed 8m44s, ETA 30s
+[2026-12-06 12:42:34] e2 init/visible types: 671/690 (97%) elapsed 8m59s, ETA 15s
+[2026-12-06 12:42:49] e2 init/visible types: 688/690 (100%) elapsed 9m14s, ETA 2s
+[2026-12-06 12:42:51] e2 init/visible types: 690/690 (100%) elapsed 9m16s, ETA 0s
+[2026-12-06 12:42:51] e2 init/visible: 557.8s
+[2026-12-06 12:42:52] e2 init/shuffled: 690 types, 167828 states, Cov_all from visible uniform (top-3 PCs carry 0.092 of the variance), 1.6s
+[2026-12-06 12:43:07] e2 init/shuffled types: 18/690 (3%) elapsed 15s, ETA 9m23s
+[2026-12-06 12:43:23] e2 init/shuffled types: 36/690 (5%) elapsed 31s, ETA 9m16s
+[2026-12-06 12:43:38] e2 init/shuffled types: 54/690 (8%) elapsed 46s, ETA 8m58s
+[2026-12-06 12:43:53] e2 init/shuffled types: 73/690 (11%) elapsed 1m01s, ETA 8m35s
+[2026-12-06 12:44:08] e2 init/shuffled types: 92/690 (13%) elapsed 1m16s, ETA 8m14s
+[2026-12-06 12:44:24] e2 init/shuffled types: 110/690 (16%) elapsed 1m32s, ETA 8m04s
+[2026-12-06 12:44:40] e2 init/shuffled types: 126/690 (18%) elapsed 1m47s, ETA 8m00s
+[2026-12-06 12:44:55] e2 init/shuffled types: 144/690 (21%) elapsed 2m02s, ETA 7m44s
+[2026-12-06 12:45:10] e2 init/shuffled types: 163/690 (24%) elapsed 2m18s, ETA 7m26s
+[2026-12-06 12:45:25] e2 init/shuffled types: 182/690 (26%) elapsed 2m33s, ETA 7m07s
+[2026-12-06 12:45:41] e2 init/shuffled types: 201/690 (29%) elapsed 2m48s, ETA 6m49s
+[2026-12-06 12:45:56] e2 init/shuffled types: 221/690 (32%) elapsed 3m04s, ETA 6m30s
+[2026-12-06 12:46:12] e2 init/shuffled types: 241/690 (35%) elapsed 3m20s, ETA 6m12s
+[2026-12-06 12:46:27] e2 init/shuffled types: 261/690 (38%) elapsed 3m35s, ETA 5m53s
+[2026-12-06 12:46:43] e2 init/shuffled types: 282/690 (41%) elapsed 3m50s, ETA 5m33s
+[2026-12-06 12:46:58] e2 init/shuffled types: 301/690 (44%) elapsed 4m05s, ETA 5m17s
+[2026-12-06 12:47:13] e2 init/shuffled types: 322/690 (47%) elapsed 4m21s, ETA 4m58s
+[2026-12-06 12:47:28] e2 init/shuffled types: 343/690 (50%) elapsed 4m36s, ETA 4m39s
+[2026-12-06 12:47:43] e2 init/shuffled types: 364/690 (53%) elapsed 4m51s, ETA 4m21s
+[2026-12-06 12:47:59] e2 init/shuffled types: 385/690 (56%) elapsed 5m06s, ETA 4m03s
+[2026-12-06 12:48:14] e2 init/shuffled types: 405/690 (59%) elapsed 5m22s, ETA 3m46s
+[2026-12-06 12:48:29] e2 init/shuffled types: 426/690 (62%) elapsed 5m37s, ETA 3m29s
+[2026-12-06 12:48:44] e2 init/shuffled types: 447/690 (65%) elapsed 5m52s, ETA 3m11s
+[2026-12-06 12:49:00] e2 init/shuffled types: 468/690 (68%) elapsed 6m07s, ETA 2m54s
+[2026-12-06 12:49:15] e2 init/shuffled types: 489/690 (71%) elapsed 6m23s, ETA 2m37s
+[2026-12-06 12:49:30] e2 init/shuffled types: 510/690 (74%) elapsed 6m38s, ETA 2m20s
+[2026-12-06 12:49:46] e2 init/shuffled types: 532/690 (77%) elapsed 6m54s, ETA 2m03s
+[2026-12-06 12:50:01] e2 init/shuffled types: 553/690 (80%) elapsed 7m09s, ETA 1m46s
+[2026-12-06 12:50:16] e2 init/shuffled types: 574/690 (83%) elapsed 7m24s, ETA 1m30s
+[2026-12-06 12:50:31] e2 init/shuffled types: 596/690 (86%) elapsed 7m39s, ETA 1m12s
+[2026-12-06 12:50:47] e2 init/shuffled types: 619/690 (90%) elapsed 7m54s, ETA 54s
+[2026-12-06 12:51:02] e2 init/shuffled types: 642/690 (93%) elapsed 8m10s, ETA 37s
+[2026-12-06 12:51:17] e2 init/shuffled types: 665/690 (96%) elapsed 8m25s, ETA 19s
+[2026-12-06 12:51:32] e2 init/shuffled types: 688/690 (100%) elapsed 8m40s, ETA 2s
+[2026-12-06 12:51:34] e2 init/shuffled types: 690/690 (100%) elapsed 8m41s, ETA 0s
+[2026-12-06 12:51:34] e2 init/shuffled: 523.1s
+[2026-12-06 12:51:44] e2 summary in 6.8s: H3 fails; random-subspace phi (trained/masked) median 1.000 [1.000, 1.000]
+[2026-12-06 12:51:44] === stage e2 done in 51m16s
+[2026-12-06 12:51:44] === stage wic (full) -> runs/rg/m1
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 8248.63it/s]
+[2026-12-06 12:51:45] loaded trained bert-base-uncased on mps in 0.7s
+[2026-12-06 12:52:00] wic trained/masked pairs: 1280/6065 (21%) elapsed 15s, ETA 57s
+[2026-12-06 12:52:15] wic trained/masked pairs: 2432/6065 (40%) elapsed 30s, ETA 45s
+[2026-12-06 12:52:30] wic trained/masked pairs: 3584/6065 (59%) elapsed 45s, ETA 31s
+[2026-12-06 12:52:45] wic trained/masked pairs: 4736/6065 (78%) elapsed 1m00s, ETA 17s
+[2026-12-06 12:53:00] wic trained/masked pairs: 5888/6065 (97%) elapsed 1m16s, ETA 2s
+[2026-12-06 12:53:03] wic trained/masked pairs: 6065/6065 (100%) elapsed 1m18s, ETA 0s
+[2026-12-06 12:53:03] wic trained/masked: 6065 pairs in 78.1s
+[2026-12-06 12:53:18] wic trained/visible pairs: 1216/6065 (20%) elapsed 15s, ETA 1m02s
+[2026-12-06 12:53:34] wic trained/visible pairs: 2496/6065 (41%) elapsed 31s, ETA 45s
+[2026-12-06 12:53:50] wic trained/visible pairs: 3776/6065 (62%) elapsed 47s, ETA 28s
+[2026-12-06 12:54:05] wic trained/visible pairs: 4992/6065 (82%) elapsed 1m02s, ETA 13s
+[2026-12-06 12:54:18] wic trained/visible pairs: 6065/6065 (100%) elapsed 1m15s, ETA 0s
+[2026-12-06 12:54:18] wic trained/visible: 6065 pairs in 75.2s
+[2026-12-06 12:54:20] loaded init bert-base-uncased on mps in 1.4s
+[2026-12-06 12:54:35] wic init/masked pairs: 960/6065 (16%) elapsed 15s, ETA 1m21s
+[2026-12-06 12:54:51] wic init/masked pairs: 1984/6065 (33%) elapsed 31s, ETA 1m04s
+[2026-12-06 12:55:06] wic init/masked pairs: 2816/6065 (46%) elapsed 46s, ETA 53s
+[2026-12-06 12:55:21] wic init/masked pairs: 3712/6065 (61%) elapsed 1m02s, ETA 39s
+[2026-12-06 12:55:36] wic init/masked pairs: 4608/6065 (76%) elapsed 1m17s, ETA 24s
+[2026-12-06 12:55:52] wic init/masked pairs: 5568/6065 (92%) elapsed 1m33s, ETA 8s
+[2026-12-06 12:56:00] wic init/masked pairs: 6065/6065 (100%) elapsed 1m41s, ETA 0s
+[2026-12-06 12:56:00] wic init/masked: 6065 pairs in 100.9s
+[2026-12-06 12:56:16] wic init/visible pairs: 896/6065 (15%) elapsed 15s, ETA 1m28s
+[2026-12-06 12:56:32] wic init/visible pairs: 1856/6065 (31%) elapsed 31s, ETA 1m11s
+[2026-12-06 12:56:48] wic init/visible pairs: 2816/6065 (46%) elapsed 47s, ETA 55s
+[2026-12-06 12:57:03] wic init/visible pairs: 3712/6065 (61%) elapsed 1m02s, ETA 40s
+[2026-12-06 12:57:19] wic init/visible pairs: 4608/6065 (76%) elapsed 1m18s, ETA 25s
+[2026-12-06 12:57:34] wic init/visible pairs: 5504/6065 (91%) elapsed 1m34s, ETA 10s
+[2026-12-06 12:57:45] wic init/visible pairs: 6065/6065 (100%) elapsed 1m45s, ETA 0s
+[2026-12-06 12:57:45] wic init/visible: 6065 pairs in 104.8s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "readout_geometry/run_m1.py", line 45, in <module>
+    main()
+    ~~~~^^
+  File "readout_geometry/run_m1.py", line 41, in main
+    m.run(cfg)
+    ~~~~~^^^^^
+  File "readout_geometry/experiments/e2_wic.py", line 331, in run
+    res = summarise(cfg)
+  File "readout_geometry/experiments/e2_wic.py", line 258, in summarise
+    blk["h4b"] = h4b(df[SUBSETS[PRIMARY[c]](df)].reset_index(drop=True), cfg, (v, c))
+                 ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "readout_geometry/experiments/e2_wic.py", line 191, in h4b
+    preds[f] = _fit_predict(_design(df[tr], base_feats + [f]), y[tr], _design(df[va], base_feats + [f]))
+               ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "readout_geometry/experiments/e2_wic.py", line 172, in _fit_predict
+    m.fit(Xtr, ytr)
+    ~~~~~^^^^^^^^^^
+  File ".venv/lib/python3.13/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ".venv/lib/python3.13/site-packages/sklearn/pipeline.py", line 645, in fit
+    self._final_estimator.fit(Xt, y, **last_step_params["fit"])
+    ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.13/site-packages/sklearn/base.py", line 1403, in wrapper
+    return fit_method(estimator, *args, **kwargs)
+  File ".venv/lib/python3.13/site-packages/sklearn/linear_model/_logistic.py", line 1437, in fit
+    X, y = validate_data(
+           ~~~~~~~~~~~~~^
+        self,
+        ^^^^^
+    ...<5 lines>...
+        accept_large_sparse=solver not in ["liblinear", "sag", "saga"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ".venv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 3058, in validate_data
+    X, y = check_X_y(X, y, **check_params)
+           ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^
+  File ".venv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 1330, in check_X_y
+    X = check_array(
+        X,
+    ...<12 lines>...
+        input_name="X",
+    )
+  File ".venv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 1090, in check_array
+    _assert_all_finite(
+    ~~~~~~~~~~~~~~~~~~^
+        array,
+        ^^^^^^
+    ...<2 lines>...
+        allow_nan=ensure_all_finite == "allow-nan",
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ".venv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 137, in _assert_all_finite
+    _assert_all_finite_element_wise(
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        X,
+        ^^
+    ...<4 lines>...
+        input_name=input_name,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File ".venv/lib/python3.13/site-packages/sklearn/utils/validation.py", line 186, in _assert_all_finite_element_wise
+    raise ValueError(msg_err)
+ValueError: Input X contains NaN.
+LogisticRegression does not accept missing values encoded as NaN natively. For supervised learning, you might want to consider sklearn.ensemble.HistGradientBoostingClassifier and Regressor which accept missing values encoded as NaNs natively. Alternatively, it is possible to preprocess the data, for instance by using an imputer transformer in a pipeline or drop samples with missing values. See https://scikit-learn.org/stable/modules/impute.html You can find a list of all estimators that handle NaN values at the following page: https://scikit-learn.org/stable/modules/impute.html#estimators-that-handle-nan-values
+[2026-12-06 12:58:19] === stage wic (full) -> runs/rg/m1
+[2026-12-06 12:58:55] wic summary in 33.5s: H4 masked fails, visible fails
+[2026-12-06 12:58:55] === stage wic done in 35s
+[2026-12-06 12:58:57] === stage report (full) -> runs/rg/m1
+[2026-12-06 12:58:57] report written to report/rg/M1-results.md
+[2026-12-06 12:58:57] === stage report done in 0s

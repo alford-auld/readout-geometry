@@ -1,0 +1,10 @@
+{
+ "trained/masked": {
+  "seconds": 425.1,
+  "n_positions": 44160
+ },
+ "trained/visible": {
+  "seconds": 347.9,
+  "n_positions": 44160
+ }
+}

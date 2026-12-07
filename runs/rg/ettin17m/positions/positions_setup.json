@@ -1,0 +1,20 @@
+{
+ "min_pos": 2,
+ "seed": 0,
+ "n_sentences": 50000,
+ "max_len": 64,
+ "uniform_n": 50000,
+ "uniform_cap": 4,
+ "types_min_count": 200,
+ "types_per_type": 250,
+ "types_max": null,
+ "vocab_size": 50368,
+ "mask_id": 50284,
+ "special_ids": [
+  50280,
+  50281,
+  50282,
+  50283,
+  50284
+ ]
+}

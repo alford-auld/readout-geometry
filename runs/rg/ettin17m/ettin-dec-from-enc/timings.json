@@ -1,0 +1,47 @@
+{
+ "extract": {
+  "runs": [
+   {
+    "seconds": 23.7,
+    "finished": "2026-12-07 01:26:14"
+   }
+  ],
+  "seconds": 23.7
+ },
+ "e1": {
+  "runs": [
+   {
+    "seconds": 764.0,
+    "finished": "2026-12-07 02:56:17"
+   }
+  ],
+  "seconds": 764.0
+ },
+ "e2": {
+  "runs": [
+   {
+    "seconds": 1458.9,
+    "finished": "2026-12-07 06:51:08"
+   }
+  ],
+  "seconds": 1458.9
+ },
+ "e2_pairs": {
+  "runs": [
+   {
+    "seconds": 631.7,
+    "finished": "2026-12-07 09:59:36"
+   }
+  ],
+  "seconds": 631.7
+ },
+ "e2_topk": {
+  "runs": [
+   {
+    "seconds": 1046.6,
+    "finished": "2026-12-07 12:08:00"
+   }
+  ],
+  "seconds": 1046.6
+ }
+}

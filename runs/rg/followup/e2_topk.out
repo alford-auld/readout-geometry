@@ -1,0 +1,73 @@
+[2026-12-07 11:44:34] ##### jhu-clsp/ettin-encoder-17m: e2 top-K -> runs/rg/ettin17m/ettin-encoder/e2_topk
+[2026-12-07 11:44:35] === stage e2_topk (full) -> runs/rg/ettin17m/ettin-encoder
+[2026-12-07 11:44:39] loaded trained jhu-clsp/ettin-encoder-17m on mps in 2.9s (read offset 0, causal False)
+[2026-12-07 11:44:39] e2 trained/masked: 651 types, 158403 states, Cov_all from masked uniform (top-3 PCs carry 0.342 of the variance), 0.4s
+[2026-12-07 11:44:54] e2 trained/masked types: 85/651 (13%) elapsed 15s, ETA 1m40s
+[2026-12-07 11:45:10] e2 trained/masked types: 153/651 (24%) elapsed 30s, ETA 1m38s
+[2026-12-07 11:45:25] e2 trained/masked types: 225/651 (35%) elapsed 45s, ETA 1m26s
+[2026-12-07 11:45:40] e2 trained/masked types: 301/651 (46%) elapsed 1m00s, ETA 1m10s
+[2026-12-07 11:45:55] e2 trained/masked types: 380/651 (58%) elapsed 1m16s, ETA 54s
+[2026-12-07 11:46:10] e2 trained/masked types: 461/651 (71%) elapsed 1m31s, ETA 37s
+[2026-12-07 11:46:25] e2 trained/masked types: 545/651 (84%) elapsed 1m46s, ETA 21s
+[2026-12-07 11:46:40] e2 trained/masked types: 631/651 (97%) elapsed 2m01s, ETA 4s
+[2026-12-07 11:46:44] e2 trained/masked types: 651/651 (100%) elapsed 2m04s, ETA 0s
+[2026-12-07 11:46:44] e2 trained/masked: 124.8s
+[2026-12-07 11:46:44] e2 trained/visible: 651 types, 158403 states, Cov_all from visible uniform (top-3 PCs carry 0.395 of the variance), 0.5s
+[2026-12-07 11:46:59] e2 trained/visible types: 90/651 (14%) elapsed 15s, ETA 1m34s
+[2026-12-07 11:47:14] e2 trained/visible types: 181/651 (28%) elapsed 30s, ETA 1m18s
+[2026-12-07 11:47:30] e2 trained/visible types: 272/651 (42%) elapsed 45s, ETA 1m03s
+[2026-12-07 11:47:45] e2 trained/visible types: 362/651 (56%) elapsed 1m00s, ETA 48s
+[2026-12-07 11:48:00] e2 trained/visible types: 452/651 (69%) elapsed 1m16s, ETA 33s
+[2026-12-07 11:48:15] e2 trained/visible types: 542/651 (83%) elapsed 1m31s, ETA 18s
+[2026-12-07 11:48:30] e2 trained/visible types: 633/651 (97%) elapsed 1m46s, ETA 3s
+[2026-12-07 11:48:33] e2 trained/visible types: 651/651 (100%) elapsed 1m49s, ETA 0s
+[2026-12-07 11:48:33] e2 trained/visible: 109.2s
+[2026-12-07 11:48:36] e2 summary in 2.6s: H3 fails; random-subspace phi (trained/masked) median 1.000 [1.000, 1.000]
+[2026-12-07 11:48:36] === stage e2_topk done in 4m01s
+[2026-12-07 11:48:36] ##### jhu-clsp/ettin-enc-from-dec-17m: e2 top-K -> runs/rg/ettin17m/ettin-enc-from-dec/e2_topk
+[2026-12-07 11:48:36] === stage e2_topk (full) -> runs/rg/ettin17m/ettin-enc-from-dec
+[2026-12-07 11:48:36] loaded trained jhu-clsp/ettin-enc-from-dec-17m on mps in 0.2s (read offset -1, causal False)
+[2026-12-07 11:48:36] e2 trained/masked: 651 types, 158403 states, Cov_all from masked uniform (top-3 PCs carry 0.324 of the variance), 0.4s
+[2026-12-07 11:48:51] e2 trained/masked types: 83/651 (13%) elapsed 15s, ETA 1m43s
+[2026-12-07 11:49:06] e2 trained/masked types: 168/651 (26%) elapsed 30s, ETA 1m27s
+[2026-12-07 11:49:21] e2 trained/masked types: 254/651 (39%) elapsed 45s, ETA 1m11s
+[2026-12-07 11:49:37] e2 trained/masked types: 339/651 (52%) elapsed 1m00s, ETA 56s
+[2026-12-07 11:49:52] e2 trained/masked types: 424/651 (65%) elapsed 1m15s, ETA 40s
+[2026-12-07 11:50:07] e2 trained/masked types: 509/651 (78%) elapsed 1m30s, ETA 25s
+[2026-12-07 11:50:22] e2 trained/masked types: 594/651 (91%) elapsed 1m45s, ETA 10s
+[2026-12-07 11:50:32] e2 trained/masked types: 651/651 (100%) elapsed 1m55s, ETA 0s
+[2026-12-07 11:50:32] e2 trained/masked: 115.9s
+[2026-12-07 11:50:33] e2 summary in 1.2s: H3 fails; random-subspace phi (trained/masked) median 1.000 [0.999, 1.000]
+[2026-12-07 11:50:33] === stage e2_topk done in 1m57s
+[2026-12-07 11:50:33] ##### jhu-clsp/ettin-dec-from-enc-17m: e2 top-K -> runs/rg/ettin17m/ettin-dec-from-enc/e2_topk
+[2026-12-07 11:50:33] === stage e2_topk (full) -> runs/rg/ettin17m/ettin-dec-from-enc
+[2026-12-07 11:50:33] loaded trained jhu-clsp/ettin-dec-from-enc-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 11:50:34] e2 trained/next: 651 types, 158403 states, Cov_all from next uniform (top-3 PCs carry 0.419 of the variance), 0.5s
+[2026-12-07 11:50:49] e2 trained/next types: 85/651 (13%) elapsed 15s, ETA 1m40s
+[2026-12-07 11:51:04] e2 trained/next types: 173/651 (27%) elapsed 30s, ETA 1m23s
+[2026-12-07 11:51:19] e2 trained/next types: 261/651 (40%) elapsed 45s, ETA 1m08s
+[2026-12-07 11:58:38] e2 trained/next types: 287/651 (44%) elapsed 8m04s, ETA 10m14s
+[2026-12-07 12:02:09] e2 trained/next types: 325/651 (50%) elapsed 11m36s, ETA 11m38s
+[2026-12-07 12:07:06] e2 trained/next types: 360/651 (55%) elapsed 16m33s, ETA 13m23s
+[2026-12-07 12:07:22] e2 trained/next types: 435/651 (67%) elapsed 16m48s, ETA 8m20s
+[2026-12-07 12:07:37] e2 trained/next types: 524/651 (80%) elapsed 17m03s, ETA 4m08s
+[2026-12-07 12:07:52] e2 trained/next types: 613/651 (94%) elapsed 17m18s, ETA 1m04s
+[2026-12-07 12:07:58] e2 trained/next types: 651/651 (100%) elapsed 17m25s, ETA 0s
+[2026-12-07 12:07:58] e2 trained/next: 1045.3s
+[2026-12-07 12:08:00] e2 summary in 1.1s: H3 fails; random-subspace phi (trained/next) median 1.000 [1.000, 1.000]
+[2026-12-07 12:08:00] === stage e2_topk done in 17m27s
+[2026-12-07 12:08:00] ##### jhu-clsp/ettin-decoder-17m: e2 top-K -> runs/rg/ettin17m/ettin-decoder/e2_topk
+[2026-12-07 12:08:00] === stage e2_topk (full) -> runs/rg/ettin17m/ettin-decoder
+[2026-12-07 12:08:00] loaded trained jhu-clsp/ettin-decoder-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 12:08:00] e2 trained/next: 651 types, 158403 states, Cov_all from next uniform (top-3 PCs carry 0.431 of the variance), 0.6s
+[2026-12-07 12:08:16] e2 trained/next types: 89/651 (14%) elapsed 15s, ETA 1m35s
+[2026-12-07 12:08:31] e2 trained/next types: 178/651 (27%) elapsed 30s, ETA 1m20s
+[2026-12-07 12:08:46] e2 trained/next types: 268/651 (41%) elapsed 45s, ETA 1m05s
+[2026-12-07 12:09:01] e2 trained/next types: 357/651 (55%) elapsed 1m00s, ETA 50s
+[2026-12-07 12:09:16] e2 trained/next types: 448/651 (69%) elapsed 1m15s, ETA 34s
+[2026-12-07 12:09:31] e2 trained/next types: 539/651 (83%) elapsed 1m31s, ETA 19s
+[2026-12-07 12:09:46] e2 trained/next types: 631/651 (97%) elapsed 1m46s, ETA 3s
+[2026-12-07 12:09:49] e2 trained/next types: 651/651 (100%) elapsed 1m49s, ETA 0s
+[2026-12-07 12:09:49] e2 trained/next: 109.7s
+[2026-12-07 12:09:51] e2 summary in 1.1s: H3 fails; random-subspace phi (trained/next) median 1.000 [1.000, 1.001]
+[2026-12-07 12:09:51] === stage e2_topk done in 1m51s

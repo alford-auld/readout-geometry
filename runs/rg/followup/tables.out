@@ -1,0 +1,22 @@
+[2026-12-07 12:09:55] tables ettin-encoder/trained/masked: e1 bins and trace H2 done
+[2026-12-07 12:09:57] tables ettin-encoder/trained/visible: e1 bins and trace H2 done
+[2026-12-07 12:09:59] tables ettin-encoder/init/masked: e1 bins and trace H2 done
+[2026-12-07 12:10:01] tables ettin-encoder/init/visible: e1 bins and trace H2 done
+[2026-12-07 12:10:03] tables ettin-enc-from-dec/trained/masked: e1 bins and trace H2 done
+[2026-12-07 12:10:05] tables ettin-enc-from-dec/trained/visible: e1 bins and trace H2 done
+[2026-12-07 12:10:06] tables ettin-dec-from-enc/trained/next: e1 bins and trace H2 done
+[2026-12-07 12:10:08] tables ettin-decoder/trained/next: e1 bins and trace H2 done
+[2026-12-07 12:10:10] tables ettin-decoder/init/next: e1 bins and trace H2 done
+[2026-12-07 12:10:12] tables bert-base-uncased/trained/masked: e1 bins and trace H2 done
+[2026-12-07 12:10:14] tables bert-base-uncased/trained/visible: e1 bins and trace H2 done
+[2026-12-07 12:10:16] tables bert-base-uncased/init/masked: e1 bins and trace H2 done
+[2026-12-07 12:10:18] tables bert-base-uncased/init/visible: e1 bins and trace H2 done
+[2026-12-07 12:10:22] loaded trained jhu-clsp/ettin-encoder-17m on mps in 4.4s (read offset 0, causal False)
+[2026-12-07 12:10:25] loaded trained jhu-clsp/ettin-encoder-17m on mps in 0.1s (read offset 0, causal False)
+[2026-12-07 12:10:29] loaded init jhu-clsp/ettin-encoder-17m on mps in 1.7s (read offset 0, causal False)
+[2026-12-07 12:10:32] loaded trained jhu-clsp/ettin-enc-from-dec-17m on mps in 0.2s (read offset -1, causal False)
+[2026-12-07 12:10:35] loaded trained jhu-clsp/ettin-enc-from-dec-17m on mps in 0.1s (read offset -1, causal False)
+[2026-12-07 12:10:38] loaded trained jhu-clsp/ettin-dec-from-enc-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 12:10:40] loaded trained jhu-clsp/ettin-decoder-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 12:10:45] loaded init jhu-clsp/ettin-decoder-17m on mps in 1.6s (read offset -1, causal True)
+[2026-12-07 12:10:47] tables -> runs/rg/ettin17m/followup/tables.json

@@ -1,0 +1,769 @@
+[2026-12-07 01:20:10] ##### jhu-clsp/ettin-encoder-17m: stage extract
+[2026-12-07 01:20:10] === stage extract (full) -> runs/rg/ettin17m/ettin-encoder
+[2026-12-07 01:20:12] corpus: 50000 sentences, 1248946 non-special tokens (1198946 at pos >= 2), 58 truncated at 64
+[2026-12-07 01:20:13] positions: uniform 50000, types 651 types / 158403 positions (2.8s)
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 38494.57it/s]
+[2026-12-07 01:20:17] loaded trained jhu-clsp/ettin-encoder-17m on mps in 2.6s (read offset 0, causal False)
+[2026-12-07 01:20:20] offset check trained: masked acc at offset 0 0.561, at offset -1 0.000; head split max |dlogit| 0.00e+00
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[2026-12-07 01:20:33] forward trained/uniform_masked: 50000/50000 (100%) elapsed 13s, ETA 0s
+[2026-12-07 01:20:33] trained/uniform_masked: 50000 sequences in 13.0s (3842 seq/s)
+[2026-12-07 01:20:40] forward trained/uniform_visible: 50000/50000 (100%) elapsed 7s, ETA 0s
+[2026-12-07 01:20:40] trained/uniform_visible: 30617 sequences in 7.5s (4100 seq/s)
+[2026-12-07 01:20:55] forward trained/types_masked: 41728/158403 (26%) elapsed 15s, ETA 42s
+[2026-12-07 01:21:10] forward trained/types_masked: 103168/158403 (65%) elapsed 30s, ETA 16s
+[2026-12-07 01:21:20] forward trained/types_masked: 158403/158403 (100%) elapsed 39s, ETA 0s
+[2026-12-07 01:21:20] trained/types_masked: 158403 sequences in 39.3s (4026 seq/s)
+[2026-12-07 01:21:31] forward trained/types_visible: 158403/158403 (100%) elapsed 11s, ETA 0s
+[2026-12-07 01:21:31] trained/types_visible: 46363 sequences in 11.4s (4078 seq/s)
+[2026-12-07 01:21:46] forward trained/shuffled_visible: 35584/158403 (22%) elapsed 15s, ETA 52s
+[2026-12-07 01:22:01] forward trained/shuffled_visible: 95488/158403 (60%) elapsed 30s, ETA 20s
+[2026-12-07 01:22:12] forward trained/shuffled_visible: 158403/158403 (100%) elapsed 41s, ETA 0s
+[2026-12-07 01:22:12] trained/shuffled_visible: 158403 sequences in 40.5s (3907 seq/s)
+[2026-12-07 01:22:13] loaded init jhu-clsp/ettin-encoder-17m on mps in 1.7s (read offset 0, causal False)
+[2026-12-07 01:22:16] offset check init: masked acc at offset 0 0.000, at offset -1 0.000; head split max |dlogit| 0.00e+00
+[2026-12-07 01:22:31] forward init/uniform_masked: 45056/50000 (90%) elapsed 15s, ETA 2s
+[2026-12-07 01:22:32] forward init/uniform_masked: 50000/50000 (100%) elapsed 16s, ETA 0s
+[2026-12-07 01:22:32] init/uniform_masked: 50000 sequences in 15.8s (3174 seq/s)
+[2026-12-07 01:22:41] forward init/uniform_visible: 50000/50000 (100%) elapsed 9s, ETA 0s
+[2026-12-07 01:22:41] init/uniform_visible: 30617 sequences in 9.0s (3385 seq/s)
+[2026-12-07 01:22:56] forward init/types_masked: 31872/158403 (20%) elapsed 15s, ETA 1m00s
+[2026-12-07 01:23:11] forward init/types_masked: 78720/158403 (50%) elapsed 30s, ETA 30s
+[2026-12-07 01:23:26] forward init/types_masked: 147072/158403 (93%) elapsed 45s, ETA 3s
+[2026-12-07 01:23:28] forward init/types_masked: 158403/158403 (100%) elapsed 47s, ETA 0s
+[2026-12-07 01:23:28] init/types_masked: 158403 sequences in 46.6s (3396 seq/s)
+[2026-12-07 01:23:40] forward init/types_visible: 158403/158403 (100%) elapsed 13s, ETA 0s
+[2026-12-07 01:23:40] init/types_visible: 46363 sequences in 12.6s (3686 seq/s)
+[2026-12-07 01:23:56] forward init/shuffled_visible: 35072/158403 (22%) elapsed 15s, ETA 53s
+[2026-12-07 01:24:11] forward init/shuffled_visible: 93056/158403 (59%) elapsed 30s, ETA 21s
+[2026-12-07 01:24:22] forward init/shuffled_visible: 158403/158403 (100%) elapsed 41s, ETA 0s
+[2026-12-07 01:24:22] init/shuffled_visible: 158403 sequences in 41.2s (3847 seq/s)
+[2026-12-07 01:24:22] cache size on disk: 0.55 GiB
+[2026-12-07 01:24:22] === stage extract done in 4m12s
+[2026-12-07 01:24:22] ##### jhu-clsp/ettin-enc-from-dec-17m: stage extract
+[2026-12-07 01:24:22] === stage extract (full) -> runs/rg/ettin17m/ettin-enc-from-dec
+[2026-12-07 01:24:22] positions: already built (runs/rg/ettin17m/positions)
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 60133.39it/s]
+[2026-12-07 01:24:24] loaded trained jhu-clsp/ettin-enc-from-dec-17m on mps in 0.2s (read offset -1, causal False)
+[2026-12-07 01:24:26] offset check trained: masked acc at offset -1 0.531, at offset 0 0.000; head split max |dlogit| 0.00e+00
+[2026-12-07 01:24:41] forward trained/uniform_masked: 45440/50000 (91%) elapsed 15s, ETA 2s
+[2026-12-07 01:24:42] forward trained/uniform_masked: 50000/50000 (100%) elapsed 16s, ETA 0s
+[2026-12-07 01:24:42] trained/uniform_masked: 50000 sequences in 15.7s (3193 seq/s)
+[2026-12-07 01:24:51] forward trained/uniform_visible: 50000/50000 (100%) elapsed 9s, ETA 0s
+[2026-12-07 01:24:51] trained/uniform_visible: 30617 sequences in 9.0s (3389 seq/s)
+[2026-12-07 01:25:06] forward trained/types_masked: 32128/158403 (20%) elapsed 15s, ETA 59s
+[2026-12-07 01:25:21] forward trained/types_masked: 79232/158403 (50%) elapsed 30s, ETA 30s
+[2026-12-07 01:25:36] forward trained/types_masked: 148736/158403 (94%) elapsed 45s, ETA 3s
+[2026-12-07 01:25:38] forward trained/types_masked: 158403/158403 (100%) elapsed 46s, ETA 0s
+[2026-12-07 01:25:38] trained/types_masked: 158403 sequences in 46.4s (3411 seq/s)
+[2026-12-07 01:25:50] forward trained/types_visible: 158403/158403 (100%) elapsed 12s, ETA 0s
+[2026-12-07 01:25:50] trained/types_visible: 46363 sequences in 12.5s (3702 seq/s)
+[2026-12-07 01:25:50] cache size on disk: 0.20 GiB
+[2026-12-07 01:25:50] === stage extract done in 1m28s
+[2026-12-07 01:25:50] ##### jhu-clsp/ettin-dec-from-enc-17m: stage extract
+[2026-12-07 01:25:50] === stage extract (full) -> runs/rg/ettin17m/ettin-dec-from-enc
+[2026-12-07 01:25:50] positions: already built (runs/rg/ettin17m/positions)
+Loading weights:   0%|          | 0/62 [00:00<?, ?it/s]Loading weights: 100%|██████████| 62/62 [00:00<00:00, 91856.89it/s]
+[2026-12-07 01:25:52] loaded trained jhu-clsp/ettin-dec-from-enc-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 01:25:53] offset check trained: next acc at offset -1 0.289, at offset 0 0.000; head split max |dlogit| 0.00e+00
+[2026-12-07 01:26:02] forward trained/uniform_next: 50000/50000 (100%) elapsed 9s, ETA 0s
+[2026-12-07 01:26:02] trained/uniform_next: 30617 sequences in 8.7s (3513 seq/s)
+[2026-12-07 01:26:14] forward trained/types_next: 158403/158403 (100%) elapsed 12s, ETA 0s
+[2026-12-07 01:26:14] trained/types_next: 46363 sequences in 11.9s (3884 seq/s)
+[2026-12-07 01:26:14] cache size on disk: 0.10 GiB
+[2026-12-07 01:26:14] === stage extract done in 24s
+[2026-12-07 01:26:14] ##### jhu-clsp/ettin-decoder-17m: stage extract
+[2026-12-07 01:26:14] === stage extract (full) -> runs/rg/ettin17m/ettin-decoder
+[2026-12-07 01:26:14] positions: already built (runs/rg/ettin17m/positions)
+Loading weights:   0%|          | 0/62 [00:00<?, ?it/s]Loading weights: 100%|██████████| 62/62 [00:00<00:00, 76823.29it/s]
+[2026-12-07 01:26:16] loaded trained jhu-clsp/ettin-decoder-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 01:26:17] offset check trained: next acc at offset -1 0.295, at offset 0 0.000; head split max |dlogit| 0.00e+00
+[2026-12-07 01:26:26] forward trained/uniform_next: 50000/50000 (100%) elapsed 9s, ETA 0s
+[2026-12-07 01:26:26] trained/uniform_next: 30617 sequences in 8.7s (3511 seq/s)
+[2026-12-07 01:26:37] forward trained/types_next: 158403/158403 (100%) elapsed 12s, ETA 0s
+[2026-12-07 01:26:37] trained/types_next: 46363 sequences in 11.9s (3901 seq/s)
+[2026-12-07 01:26:39] loaded init jhu-clsp/ettin-decoder-17m on mps in 1.6s (read offset -1, causal True)
+[2026-12-07 01:26:40] offset check init: next acc at offset -1 0.000, at offset 0 0.000; head split max |dlogit| 0.00e+00
+[2026-12-07 01:26:49] forward init/uniform_next: 50000/50000 (100%) elapsed 9s, ETA 0s
+[2026-12-07 01:26:49] init/uniform_next: 30617 sequences in 8.6s (3542 seq/s)
+[2026-12-07 01:27:01] forward init/types_next: 158403/158403 (100%) elapsed 12s, ETA 0s
+[2026-12-07 01:27:01] init/types_next: 46363 sequences in 11.9s (3905 seq/s)
+[2026-12-07 01:27:01] cache size on disk: 0.20 GiB
+[2026-12-07 01:27:01] === stage extract done in 47s
+[2026-12-07 01:27:01] ##### jhu-clsp/ettin-encoder-17m: stage e1
+[2026-12-07 01:27:01] === stage e1 (full) -> runs/rg/ettin17m/ettin-encoder
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 62973.60it/s]
+[2026-12-07 01:27:01] loaded trained jhu-clsp/ettin-encoder-17m on mps in 0.2s (read offset 0, causal False)
+[2026-12-07 01:27:16] e1 trained/masked: 1152/50000 (2%) elapsed 15s, ETA 10m44s
+[2026-12-07 01:27:36] e1 trained/masked: 2688/50000 (5%) elapsed 35s, ETA 10m19s
+[2026-12-07 01:27:56] e1 trained/masked: 4224/50000 (8%) elapsed 55s, ETA 9m56s
+[2026-12-07 01:28:12] e1 trained/masked: 5384/50000 (11%) elapsed 1m11s, ETA 9m50s
+[2026-12-07 01:28:32] e1 trained/masked: 6920/50000 (14%) elapsed 1m31s, ETA 9m26s
+[2026-12-07 01:28:47] e1 trained/masked: 8072/50000 (16%) elapsed 1m46s, ETA 9m10s
+[2026-12-07 01:29:07] e1 trained/masked: 9608/50000 (19%) elapsed 2m06s, ETA 8m49s
+[2026-12-07 01:29:23] e1 trained/masked: 10768/50000 (22%) elapsed 2m22s, ETA 8m37s
+[2026-12-07 01:29:42] e1 trained/masked: 12304/50000 (25%) elapsed 2m41s, ETA 8m15s
+[2026-12-07 01:30:02] e1 trained/masked: 13840/50000 (28%) elapsed 3m01s, ETA 7m53s
+[2026-12-07 01:30:18] e1 trained/masked: 15000/50000 (30%) elapsed 3m17s, ETA 7m40s
+[2026-12-07 01:30:38] e1 trained/masked: 16536/50000 (33%) elapsed 3m37s, ETA 7m19s
+[2026-12-07 01:30:57] e1 trained/masked: 18072/50000 (36%) elapsed 3m56s, ETA 6m58s
+[2026-12-07 01:31:17] e1 trained/masked: 19608/50000 (39%) elapsed 4m16s, ETA 6m37s
+[2026-12-07 01:31:33] e1 trained/masked: 20768/50000 (42%) elapsed 4m32s, ETA 6m23s
+[2026-12-07 01:31:53] e1 trained/masked: 22304/50000 (45%) elapsed 4m52s, ETA 6m02s
+[2026-12-07 01:32:13] e1 trained/masked: 23840/50000 (48%) elapsed 5m11s, ETA 5m42s
+[2026-12-07 01:32:29] e1 trained/masked: 25000/50000 (50%) elapsed 5m28s, ETA 5m28s
+[2026-12-07 01:32:48] e1 trained/masked: 26536/50000 (53%) elapsed 5m47s, ETA 5m07s
+[2026-12-07 01:33:08] e1 trained/masked: 28072/50000 (56%) elapsed 6m07s, ETA 4m47s
+[2026-12-07 01:33:28] e1 trained/masked: 29608/50000 (59%) elapsed 6m27s, ETA 4m26s
+[2026-12-07 01:33:44] e1 trained/masked: 30768/50000 (62%) elapsed 6m43s, ETA 4m12s
+[2026-12-07 01:34:03] e1 trained/masked: 32304/50000 (65%) elapsed 7m02s, ETA 3m51s
+[2026-12-07 01:34:23] e1 trained/masked: 33840/50000 (68%) elapsed 7m22s, ETA 3m31s
+[2026-12-07 01:34:39] e1 trained/masked: 35000/50000 (70%) elapsed 7m38s, ETA 3m16s
+[2026-12-07 01:34:59] e1 trained/masked: 36536/50000 (73%) elapsed 7m58s, ETA 2m56s
+[2026-12-07 01:35:19] e1 trained/masked: 38072/50000 (76%) elapsed 8m18s, ETA 2m36s
+[2026-12-07 01:35:39] e1 trained/masked: 39608/50000 (79%) elapsed 8m38s, ETA 2m16s
+[2026-12-07 01:35:55] e1 trained/masked: 40768/50000 (82%) elapsed 8m54s, ETA 2m01s
+[2026-12-07 01:36:15] e1 trained/masked: 42304/50000 (85%) elapsed 9m14s, ETA 1m41s
+[2026-12-07 01:36:35] e1 trained/masked: 43840/50000 (88%) elapsed 9m34s, ETA 1m21s
+[2026-12-07 01:36:51] e1 trained/masked: 45000/50000 (90%) elapsed 9m50s, ETA 1m06s
+[2026-12-07 01:37:11] e1 trained/masked: 46536/50000 (93%) elapsed 10m10s, ETA 45s
+[2026-12-07 01:37:30] e1 trained/masked: 48072/50000 (96%) elapsed 10m29s, ETA 25s
+[2026-12-07 01:37:50] e1 trained/masked: 49608/50000 (99%) elapsed 10m49s, ETA 5s
+[2026-12-07 01:37:56] e1 trained/masked: 50000/50000 (100%) elapsed 10m55s, ETA 0s
+[2026-12-07 01:38:16] e1 K-sweep trained/masked: 1536/20000 (8%) elapsed 19s, ETA 3m46s
+[2026-12-07 01:38:34] e1 K-sweep trained/masked: 3072/20000 (15%) elapsed 38s, ETA 3m27s
+[2026-12-07 01:38:53] e1 K-sweep trained/masked: 4608/20000 (23%) elapsed 57s, ETA 3m09s
+[2026-12-07 01:39:08] e1 K-sweep trained/masked: 14352/20000 (72%) elapsed 1m12s, ETA 28s
+[2026-12-07 01:39:23] e1 K-sweep trained/masked: 19192/20000 (96%) elapsed 1m27s, ETA 4s
+[2026-12-07 01:39:26] e1 K-sweep trained/masked: 20000/20000 (100%) elapsed 1m29s, ETA 0s
+[2026-12-07 01:39:26] e1 trained/masked: 745.2s
+[2026-12-07 01:39:46] e1 trained/visible: 1536/50000 (3%) elapsed 20s, ETA 10m28s
+[2026-12-07 01:40:06] e1 trained/visible: 3072/50000 (6%) elapsed 40s, ETA 10m08s
+[2026-12-07 01:40:26] e1 trained/visible: 4608/50000 (9%) elapsed 1m00s, ETA 9m49s
+[2026-12-07 01:40:42] e1 trained/visible: 5768/50000 (12%) elapsed 1m16s, ETA 9m44s
+[2026-12-07 01:40:57] e1 trained/visible: 6920/50000 (14%) elapsed 1m31s, ETA 9m28s
+[2026-12-07 01:41:17] e1 trained/visible: 8456/50000 (17%) elapsed 1m51s, ETA 9m06s
+[2026-12-07 01:41:37] e1 trained/visible: 9992/50000 (20%) elapsed 2m11s, ETA 8m45s
+[2026-12-07 01:41:54] e1 trained/visible: 11152/50000 (22%) elapsed 2m27s, ETA 8m33s
+[2026-12-07 01:42:14] e1 trained/visible: 12688/50000 (25%) elapsed 2m47s, ETA 8m12s
+[2026-12-07 01:42:29] e1 trained/visible: 13840/50000 (28%) elapsed 3m02s, ETA 7m57s
+[2026-12-07 01:42:45] e1 trained/visible: 15000/50000 (30%) elapsed 3m19s, ETA 7m44s
+[2026-12-07 01:43:00] e1 trained/visible: 16152/50000 (32%) elapsed 3m34s, ETA 7m28s
+[2026-12-07 01:43:20] e1 trained/visible: 17688/50000 (35%) elapsed 3m54s, ETA 7m07s
+[2026-12-07 01:43:35] e1 trained/visible: 18840/50000 (38%) elapsed 4m09s, ETA 6m51s
+[2026-12-07 01:43:50] e1 trained/visible: 19992/50000 (40%) elapsed 4m24s, ETA 6m36s
+[2026-12-07 01:44:06] e1 trained/visible: 21152/50000 (42%) elapsed 4m40s, ETA 6m22s
+[2026-12-07 01:44:21] e1 trained/visible: 22304/50000 (45%) elapsed 4m55s, ETA 6m06s
+[2026-12-07 01:44:41] e1 trained/visible: 23840/50000 (48%) elapsed 5m15s, ETA 5m46s
+[2026-12-07 01:44:58] e1 trained/visible: 25000/50000 (50%) elapsed 5m31s, ETA 5m31s
+[2026-12-07 01:45:13] e1 trained/visible: 26152/50000 (52%) elapsed 5m46s, ETA 5m16s
+[2026-12-07 01:45:33] e1 trained/visible: 27688/50000 (55%) elapsed 6m06s, ETA 4m55s
+[2026-12-07 01:45:48] e1 trained/visible: 28840/50000 (58%) elapsed 6m22s, ETA 4m40s
+[2026-12-07 01:46:03] e1 trained/visible: 29992/50000 (60%) elapsed 6m37s, ETA 4m25s
+[2026-12-07 01:46:19] e1 trained/visible: 31152/50000 (62%) elapsed 6m53s, ETA 4m10s
+[2026-12-07 01:46:35] e1 trained/visible: 32304/50000 (65%) elapsed 7m08s, ETA 3m55s
+[2026-12-07 01:46:50] e1 trained/visible: 33456/50000 (67%) elapsed 7m23s, ETA 3m39s
+[2026-12-07 01:47:05] e1 trained/visible: 34608/50000 (69%) elapsed 7m39s, ETA 3m24s
+[2026-12-07 01:47:21] e1 trained/visible: 35768/50000 (72%) elapsed 7m55s, ETA 3m09s
+[2026-12-07 01:47:36] e1 trained/visible: 36920/50000 (74%) elapsed 8m10s, ETA 2m54s
+[2026-12-07 01:47:51] e1 trained/visible: 38072/50000 (76%) elapsed 8m25s, ETA 2m38s
+[2026-12-07 01:48:07] e1 trained/visible: 39224/50000 (78%) elapsed 8m40s, ETA 2m23s
+[2026-12-07 01:48:23] e1 trained/visible: 40384/50000 (81%) elapsed 8m57s, ETA 2m08s
+[2026-12-07 01:48:38] e1 trained/visible: 41536/50000 (83%) elapsed 9m12s, ETA 1m52s
+[2026-12-07 01:48:53] e1 trained/visible: 42688/50000 (85%) elapsed 9m27s, ETA 1m37s
+[2026-12-07 01:49:08] e1 trained/visible: 43840/50000 (88%) elapsed 9m42s, ETA 1m22s
+[2026-12-07 01:49:23] e1 trained/visible: 44992/50000 (90%) elapsed 9m57s, ETA 1m06s
+[2026-12-07 01:49:40] e1 trained/visible: 46152/50000 (92%) elapsed 10m14s, ETA 51s
+[2026-12-07 01:49:55] e1 trained/visible: 47304/50000 (95%) elapsed 10m29s, ETA 36s
+[2026-12-07 01:50:10] e1 trained/visible: 48456/50000 (97%) elapsed 10m44s, ETA 21s
+[2026-12-07 01:50:25] e1 trained/visible: 49608/50000 (99%) elapsed 10m59s, ETA 5s
+[2026-12-07 01:50:32] e1 trained/visible: 50000/50000 (100%) elapsed 11m06s, ETA 0s
+[2026-12-07 01:50:51] e1 K-sweep trained/visible: 1536/20000 (8%) elapsed 19s, ETA 3m51s
+[2026-12-07 01:51:11] e1 K-sweep trained/visible: 3072/20000 (15%) elapsed 39s, ETA 3m33s
+[2026-12-07 01:51:30] e1 K-sweep trained/visible: 4608/20000 (23%) elapsed 58s, ETA 3m14s
+[2026-12-07 01:51:45] e1 K-sweep trained/visible: 14352/20000 (72%) elapsed 1m13s, ETA 29s
+[2026-12-07 01:52:00] e1 K-sweep trained/visible: 19192/20000 (96%) elapsed 1m28s, ETA 4s
+[2026-12-07 01:52:03] e1 K-sweep trained/visible: 20000/20000 (100%) elapsed 1m31s, ETA 0s
+[2026-12-07 01:52:03] e1 trained/visible: 756.9s
+[2026-12-07 01:52:05] loaded init jhu-clsp/ettin-encoder-17m on mps in 1.9s (read offset 0, causal False)
+[2026-12-07 01:52:25] e1 init/masked: 1536/50000 (3%) elapsed 20s, ETA 10m27s
+[2026-12-07 01:52:40] e1 init/masked: 2688/50000 (5%) elapsed 35s, ETA 10m15s
+[2026-12-07 01:52:55] e1 init/masked: 3840/50000 (8%) elapsed 50s, ETA 10m01s
+[2026-12-07 01:53:10] e1 init/masked: 4992/50000 (10%) elapsed 1m05s, ETA 9m47s
+[2026-12-07 01:53:26] e1 init/masked: 6152/50000 (12%) elapsed 1m21s, ETA 9m41s
+[2026-12-07 01:53:42] e1 init/masked: 7304/50000 (15%) elapsed 1m37s, ETA 9m25s
+[2026-12-07 01:53:57] e1 init/masked: 8456/50000 (17%) elapsed 1m52s, ETA 9m09s
+[2026-12-07 01:54:12] e1 init/masked: 9608/50000 (19%) elapsed 2m07s, ETA 8m54s
+[2026-12-07 01:54:28] e1 init/masked: 10768/50000 (22%) elapsed 2m23s, ETA 8m42s
+[2026-12-07 01:54:44] e1 init/masked: 11920/50000 (24%) elapsed 2m39s, ETA 8m27s
+[2026-12-07 01:54:59] e1 init/masked: 13072/50000 (26%) elapsed 2m54s, ETA 8m11s
+[2026-12-07 01:55:14] e1 init/masked: 14224/50000 (28%) elapsed 3m09s, ETA 7m55s
+[2026-12-07 01:55:30] e1 init/masked: 15384/50000 (31%) elapsed 3m25s, ETA 7m42s
+[2026-12-07 01:55:46] e1 init/masked: 16536/50000 (33%) elapsed 3m41s, ETA 7m26s
+[2026-12-07 01:56:01] e1 init/masked: 17688/50000 (35%) elapsed 3m56s, ETA 7m11s
+[2026-12-07 01:56:16] e1 init/masked: 18840/50000 (38%) elapsed 4m11s, ETA 6m55s
+[2026-12-07 01:56:31] e1 init/masked: 19992/50000 (40%) elapsed 4m26s, ETA 6m39s
+[2026-12-07 01:56:47] e1 init/masked: 21152/50000 (42%) elapsed 4m42s, ETA 6m25s
+[2026-12-07 01:57:03] e1 init/masked: 22304/50000 (45%) elapsed 4m58s, ETA 6m10s
+[2026-12-07 01:57:18] e1 init/masked: 23456/50000 (47%) elapsed 5m13s, ETA 5m54s
+[2026-12-07 01:57:33] e1 init/masked: 24608/50000 (49%) elapsed 5m28s, ETA 5m39s
+[2026-12-07 01:57:50] e1 init/masked: 25768/50000 (52%) elapsed 5m45s, ETA 5m24s
+[2026-12-07 01:58:05] e1 init/masked: 26920/50000 (54%) elapsed 6m00s, ETA 5m09s
+[2026-12-07 01:58:20] e1 init/masked: 28072/50000 (56%) elapsed 6m15s, ETA 4m53s
+[2026-12-07 01:58:36] e1 init/masked: 29224/50000 (58%) elapsed 6m31s, ETA 4m38s
+[2026-12-07 01:58:52] e1 init/masked: 30384/50000 (61%) elapsed 6m47s, ETA 4m23s
+[2026-12-07 01:59:07] e1 init/masked: 31536/50000 (63%) elapsed 7m02s, ETA 4m07s
+[2026-12-07 01:59:23] e1 init/masked: 32688/50000 (65%) elapsed 7m18s, ETA 3m52s
+[2026-12-07 01:59:38] e1 init/masked: 33840/50000 (68%) elapsed 7m33s, ETA 3m36s
+[2026-12-07 01:59:53] e1 init/masked: 34992/50000 (70%) elapsed 7m48s, ETA 3m21s
+[2026-12-07 02:00:09] e1 init/masked: 36152/50000 (72%) elapsed 8m04s, ETA 3m06s
+[2026-12-07 02:00:25] e1 init/masked: 37304/50000 (75%) elapsed 8m20s, ETA 2m50s
+[2026-12-07 02:00:40] e1 init/masked: 38456/50000 (77%) elapsed 8m35s, ETA 2m35s
+[2026-12-07 02:00:55] e1 init/masked: 39608/50000 (79%) elapsed 8m50s, ETA 2m19s
+[2026-12-07 02:01:11] e1 init/masked: 40768/50000 (82%) elapsed 9m06s, ETA 2m04s
+[2026-12-07 02:01:27] e1 init/masked: 41920/50000 (84%) elapsed 9m22s, ETA 1m48s
+[2026-12-07 02:01:42] e1 init/masked: 43072/50000 (86%) elapsed 9m37s, ETA 1m33s
+[2026-12-07 02:01:57] e1 init/masked: 44224/50000 (88%) elapsed 9m52s, ETA 1m17s
+[2026-12-07 02:02:14] e1 init/masked: 45384/50000 (91%) elapsed 10m09s, ETA 1m02s
+[2026-12-07 02:02:29] e1 init/masked: 46536/50000 (93%) elapsed 10m24s, ETA 46s
+[2026-12-07 02:02:44] e1 init/masked: 47688/50000 (95%) elapsed 10m39s, ETA 31s
+[2026-12-07 02:02:59] e1 init/masked: 48840/50000 (98%) elapsed 10m54s, ETA 16s
+[2026-12-07 02:03:15] e1 init/masked: 49992/50000 (100%) elapsed 11m10s, ETA 0s
+[2026-12-07 02:03:16] e1 init/masked: 50000/50000 (100%) elapsed 11m11s, ETA 0s
+[2026-12-07 02:03:35] e1 K-sweep init/masked: 1536/20000 (8%) elapsed 19s, ETA 3m51s
+[2026-12-07 02:03:55] e1 K-sweep init/masked: 3072/20000 (15%) elapsed 38s, ETA 3m32s
+[2026-12-07 02:04:14] e1 K-sweep init/masked: 4608/20000 (23%) elapsed 58s, ETA 3m13s
+[2026-12-07 02:04:29] e1 K-sweep init/masked: 14480/20000 (72%) elapsed 1m13s, ETA 28s
+[2026-12-07 02:04:44] e1 K-sweep init/masked: 19224/20000 (96%) elapsed 1m28s, ETA 4s
+[2026-12-07 02:04:47] e1 K-sweep init/masked: 20000/20000 (100%) elapsed 1m31s, ETA 0s
+[2026-12-07 02:04:47] e1 init/masked: 761.8s
+[2026-12-07 02:05:02] e1 init/visible: 1152/50000 (2%) elapsed 15s, ETA 10m50s
+[2026-12-07 02:05:17] e1 init/visible: 2304/50000 (5%) elapsed 30s, ETA 10m29s
+[2026-12-07 02:05:32] e1 init/visible: 3456/50000 (7%) elapsed 46s, ETA 10m13s
+[2026-12-07 02:05:47] e1 init/visible: 4608/50000 (9%) elapsed 1m01s, ETA 9m58s
+[2026-12-07 02:06:04] e1 init/visible: 5768/50000 (12%) elapsed 1m17s, ETA 9m52s
+[2026-12-07 02:06:19] e1 init/visible: 6920/50000 (14%) elapsed 1m32s, ETA 9m35s
+[2026-12-07 02:06:34] e1 init/visible: 8072/50000 (16%) elapsed 1m48s, ETA 9m19s
+[2026-12-07 02:06:50] e1 init/visible: 9224/50000 (18%) elapsed 2m03s, ETA 9m03s
+[2026-12-07 02:07:06] e1 init/visible: 10384/50000 (21%) elapsed 2m19s, ETA 8m52s
+[2026-12-07 02:07:21] e1 init/visible: 11536/50000 (23%) elapsed 2m35s, ETA 8m36s
+[2026-12-07 02:07:37] e1 init/visible: 12688/50000 (25%) elapsed 2m50s, ETA 8m19s
+[2026-12-07 02:07:52] e1 init/visible: 13840/50000 (28%) elapsed 3m05s, ETA 8m04s
+[2026-12-07 02:08:07] e1 init/visible: 14992/50000 (30%) elapsed 3m20s, ETA 7m48s
+[2026-12-07 02:08:24] e1 init/visible: 16152/50000 (32%) elapsed 3m37s, ETA 7m35s
+[2026-12-07 02:08:39] e1 init/visible: 17304/50000 (35%) elapsed 3m53s, ETA 7m20s
+[2026-12-07 02:08:55] e1 init/visible: 18456/50000 (37%) elapsed 4m08s, ETA 7m04s
+[2026-12-07 02:09:11] e1 init/visible: 19608/50000 (39%) elapsed 4m24s, ETA 6m49s
+[2026-12-07 02:09:28] e1 init/visible: 20768/50000 (42%) elapsed 4m41s, ETA 6m36s
+[2026-12-07 02:09:43] e1 init/visible: 21920/50000 (44%) elapsed 4m57s, ETA 6m20s
+[2026-12-07 02:09:59] e1 init/visible: 23072/50000 (46%) elapsed 5m12s, ETA 6m04s
+[2026-12-07 02:10:14] e1 init/visible: 24224/50000 (48%) elapsed 5m27s, ETA 5m48s
+[2026-12-07 02:10:31] e1 init/visible: 25384/50000 (51%) elapsed 5m44s, ETA 5m34s
+[2026-12-07 02:10:46] e1 init/visible: 26536/50000 (53%) elapsed 5m59s, ETA 5m18s
+[2026-12-07 02:11:02] e1 init/visible: 27688/50000 (55%) elapsed 6m15s, ETA 5m02s
+[2026-12-07 02:11:17] e1 init/visible: 28840/50000 (58%) elapsed 6m30s, ETA 4m46s
+[2026-12-07 02:11:32] e1 init/visible: 29992/50000 (60%) elapsed 6m45s, ETA 4m30s
+[2026-12-07 02:11:49] e1 init/visible: 31152/50000 (62%) elapsed 7m02s, ETA 4m15s
+[2026-12-07 02:12:04] e1 init/visible: 32304/50000 (65%) elapsed 7m17s, ETA 4m00s
+[2026-12-07 02:12:19] e1 init/visible: 33456/50000 (67%) elapsed 7m33s, ETA 3m44s
+[2026-12-07 02:12:35] e1 init/visible: 34608/50000 (69%) elapsed 7m48s, ETA 3m28s
+[2026-12-07 02:12:51] e1 init/visible: 35768/50000 (72%) elapsed 8m04s, ETA 3m13s
+[2026-12-07 02:13:06] e1 init/visible: 36920/50000 (74%) elapsed 8m20s, ETA 2m57s
+[2026-12-07 02:13:22] e1 init/visible: 38072/50000 (76%) elapsed 8m35s, ETA 2m41s
+[2026-12-07 02:13:37] e1 init/visible: 39224/50000 (78%) elapsed 8m50s, ETA 2m26s
+[2026-12-07 02:13:54] e1 init/visible: 40384/50000 (81%) elapsed 9m07s, ETA 2m10s
+[2026-12-07 02:14:10] e1 init/visible: 41536/50000 (83%) elapsed 9m23s, ETA 1m55s
+[2026-12-07 02:14:25] e1 init/visible: 42688/50000 (85%) elapsed 9m38s, ETA 1m39s
+[2026-12-07 02:14:40] e1 init/visible: 43840/50000 (88%) elapsed 9m53s, ETA 1m23s
+[2026-12-07 02:14:55] e1 init/visible: 44992/50000 (90%) elapsed 10m09s, ETA 1m08s
+[2026-12-07 02:15:12] e1 init/visible: 46152/50000 (92%) elapsed 10m25s, ETA 52s
+[2026-12-07 02:15:27] e1 init/visible: 47304/50000 (95%) elapsed 10m40s, ETA 37s
+[2026-12-07 02:15:43] e1 init/visible: 48456/50000 (97%) elapsed 10m56s, ETA 21s
+[2026-12-07 02:15:58] e1 init/visible: 49608/50000 (99%) elapsed 11m11s, ETA 5s
+[2026-12-07 02:16:04] e1 init/visible: 50000/50000 (100%) elapsed 11m17s, ETA 0s
+[2026-12-07 02:16:24] e1 K-sweep init/visible: 1536/20000 (8%) elapsed 19s, ETA 3m51s
+[2026-12-07 02:16:43] e1 K-sweep init/visible: 3072/20000 (15%) elapsed 38s, ETA 3m32s
+[2026-12-07 02:17:02] e1 K-sweep init/visible: 4608/20000 (23%) elapsed 58s, ETA 3m13s
+[2026-12-07 02:17:17] e1 K-sweep init/visible: 14480/20000 (72%) elapsed 1m13s, ETA 28s
+[2026-12-07 02:17:32] e1 K-sweep init/visible: 19192/20000 (96%) elapsed 1m28s, ETA 4s
+[2026-12-07 02:17:35] e1 K-sweep init/visible: 20000/20000 (100%) elapsed 1m31s, ETA 0s
+[2026-12-07 02:17:35] e1 init/visible: 768.3s
+[2026-12-07 02:17:46] e1 summary in 10.4s: H2 perm fails, perm_freq fails
+[2026-12-07 02:17:46] === stage e1 done in 50m45s
+[2026-12-07 02:17:46] ##### jhu-clsp/ettin-enc-from-dec-17m: stage e1
+[2026-12-07 02:17:46] === stage e1 (full) -> runs/rg/ettin17m/ettin-enc-from-dec
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 53444.81it/s]
+[2026-12-07 02:17:46] loaded trained jhu-clsp/ettin-enc-from-dec-17m on mps in 0.2s (read offset -1, causal False)
+[2026-12-07 02:18:04] e1 trained/masked: 1536/50000 (3%) elapsed 18s, ETA 9m41s
+[2026-12-07 02:18:19] e1 trained/masked: 2688/50000 (5%) elapsed 34s, ETA 9m50s
+[2026-12-07 02:18:35] e1 trained/masked: 3840/50000 (8%) elapsed 49s, ETA 9m46s
+[2026-12-07 02:18:50] e1 trained/masked: 4992/50000 (10%) elapsed 1m04s, ETA 9m38s
+[2026-12-07 02:19:07] e1 trained/masked: 6152/50000 (12%) elapsed 1m21s, ETA 9m35s
+[2026-12-07 02:19:22] e1 trained/masked: 7304/50000 (15%) elapsed 1m36s, ETA 9m21s
+[2026-12-07 02:19:37] e1 trained/masked: 8456/50000 (17%) elapsed 1m52s, ETA 9m08s
+[2026-12-07 02:19:53] e1 trained/masked: 9608/50000 (19%) elapsed 2m07s, ETA 8m54s
+[2026-12-07 02:20:09] e1 trained/masked: 10768/50000 (22%) elapsed 2m23s, ETA 8m43s
+[2026-12-07 02:20:25] e1 trained/masked: 11920/50000 (24%) elapsed 2m39s, ETA 8m27s
+[2026-12-07 02:20:40] e1 trained/masked: 13072/50000 (26%) elapsed 2m54s, ETA 8m12s
+[2026-12-07 02:20:55] e1 trained/masked: 14224/50000 (28%) elapsed 3m09s, ETA 7m56s
+[2026-12-07 02:21:12] e1 trained/masked: 15384/50000 (31%) elapsed 3m26s, ETA 7m43s
+[2026-12-07 02:21:27] e1 trained/masked: 16536/50000 (33%) elapsed 3m41s, ETA 7m27s
+[2026-12-07 02:21:42] e1 trained/masked: 17688/50000 (35%) elapsed 3m56s, ETA 7m12s
+[2026-12-07 02:21:57] e1 trained/masked: 18840/50000 (38%) elapsed 4m12s, ETA 6m56s
+[2026-12-07 02:22:13] e1 trained/masked: 19992/50000 (40%) elapsed 4m27s, ETA 6m40s
+[2026-12-07 02:22:29] e1 trained/masked: 21152/50000 (42%) elapsed 4m43s, ETA 6m26s
+[2026-12-07 02:22:44] e1 trained/masked: 22304/50000 (45%) elapsed 4m59s, ETA 6m11s
+[2026-12-07 02:23:00] e1 trained/masked: 23456/50000 (47%) elapsed 5m14s, ETA 5m55s
+[2026-12-07 02:23:15] e1 trained/masked: 24608/50000 (49%) elapsed 5m29s, ETA 5m40s
+[2026-12-07 02:23:31] e1 trained/masked: 25768/50000 (52%) elapsed 5m46s, ETA 5m25s
+[2026-12-07 02:23:47] e1 trained/masked: 26920/50000 (54%) elapsed 6m01s, ETA 5m09s
+[2026-12-07 02:24:02] e1 trained/masked: 28072/50000 (56%) elapsed 6m16s, ETA 4m54s
+[2026-12-07 02:24:17] e1 trained/masked: 29224/50000 (58%) elapsed 6m31s, ETA 4m38s
+[2026-12-07 02:24:34] e1 trained/masked: 30384/50000 (61%) elapsed 6m48s, ETA 4m23s
+[2026-12-07 02:24:49] e1 trained/masked: 31536/50000 (63%) elapsed 7m03s, ETA 4m08s
+[2026-12-07 02:25:04] e1 trained/masked: 32688/50000 (65%) elapsed 7m19s, ETA 3m52s
+[2026-12-07 02:25:20] e1 trained/masked: 33840/50000 (68%) elapsed 7m34s, ETA 3m37s
+[2026-12-07 02:25:35] e1 trained/masked: 34992/50000 (70%) elapsed 7m49s, ETA 3m21s
+[2026-12-07 02:25:52] e1 trained/masked: 36152/50000 (72%) elapsed 8m06s, ETA 3m06s
+[2026-12-07 02:26:07] e1 trained/masked: 37304/50000 (75%) elapsed 8m22s, ETA 2m51s
+[2026-12-07 02:26:23] e1 trained/masked: 38456/50000 (77%) elapsed 8m37s, ETA 2m35s
+[2026-12-07 02:26:38] e1 trained/masked: 39608/50000 (79%) elapsed 8m52s, ETA 2m20s
+[2026-12-07 02:26:55] e1 trained/masked: 40768/50000 (82%) elapsed 9m09s, ETA 2m04s
+[2026-12-07 02:27:10] e1 trained/masked: 41920/50000 (84%) elapsed 9m24s, ETA 1m49s
+[2026-12-07 02:27:25] e1 trained/masked: 43072/50000 (86%) elapsed 9m39s, ETA 1m33s
+[2026-12-07 02:27:40] e1 trained/masked: 44224/50000 (88%) elapsed 9m55s, ETA 1m18s
+[2026-12-07 02:27:57] e1 trained/masked: 45384/50000 (91%) elapsed 10m11s, ETA 1m02s
+[2026-12-07 02:28:12] e1 trained/masked: 46536/50000 (93%) elapsed 10m26s, ETA 47s
+[2026-12-07 02:28:28] e1 trained/masked: 47688/50000 (95%) elapsed 10m42s, ETA 31s
+[2026-12-07 02:28:43] e1 trained/masked: 48840/50000 (98%) elapsed 10m57s, ETA 16s
+[2026-12-07 02:28:58] e1 trained/masked: 49992/50000 (100%) elapsed 11m12s, ETA 0s
+[2026-12-07 02:29:00] e1 trained/masked: 50000/50000 (100%) elapsed 11m14s, ETA 0s
+[2026-12-07 02:29:19] e1 K-sweep trained/masked: 1536/20000 (8%) elapsed 19s, ETA 3m53s
+[2026-12-07 02:29:38] e1 K-sweep trained/masked: 3072/20000 (15%) elapsed 39s, ETA 3m33s
+[2026-12-07 02:29:58] e1 K-sweep trained/masked: 4608/20000 (23%) elapsed 58s, ETA 3m14s
+[2026-12-07 02:30:13] e1 K-sweep trained/masked: 14352/20000 (72%) elapsed 1m13s, ETA 29s
+[2026-12-07 02:30:28] e1 K-sweep trained/masked: 19096/20000 (95%) elapsed 1m28s, ETA 4s
+[2026-12-07 02:30:31] e1 K-sweep trained/masked: 20000/20000 (100%) elapsed 1m31s, ETA 0s
+[2026-12-07 02:30:31] e1 trained/masked: 765.3s
+[2026-12-07 02:30:46] e1 trained/visible: 1152/50000 (2%) elapsed 15s, ETA 10m46s
+[2026-12-07 02:31:02] e1 trained/visible: 2304/50000 (5%) elapsed 30s, ETA 10m30s
+[2026-12-07 02:31:17] e1 trained/visible: 3456/50000 (7%) elapsed 46s, ETA 10m14s
+[2026-12-07 02:31:32] e1 trained/visible: 4608/50000 (9%) elapsed 1m01s, ETA 9m58s
+[2026-12-07 02:31:48] e1 trained/visible: 5768/50000 (12%) elapsed 1m17s, ETA 9m52s
+[2026-12-07 02:32:04] e1 trained/visible: 6920/50000 (14%) elapsed 1m33s, ETA 9m36s
+[2026-12-07 02:32:19] e1 trained/visible: 8072/50000 (16%) elapsed 1m48s, ETA 9m21s
+[2026-12-07 02:32:35] e1 trained/visible: 9224/50000 (18%) elapsed 2m03s, ETA 9m05s
+[2026-12-07 02:32:51] e1 trained/visible: 10384/50000 (21%) elapsed 2m20s, ETA 8m54s
+[2026-12-07 02:33:06] e1 trained/visible: 11536/50000 (23%) elapsed 2m35s, ETA 8m38s
+[2026-12-07 02:33:22] e1 trained/visible: 12688/50000 (25%) elapsed 2m50s, ETA 8m21s
+[2026-12-07 02:33:37] e1 trained/visible: 13840/50000 (28%) elapsed 3m06s, ETA 8m05s
+[2026-12-07 02:33:52] e1 trained/visible: 14992/50000 (30%) elapsed 3m21s, ETA 7m49s
+[2026-12-07 02:34:09] e1 trained/visible: 16152/50000 (32%) elapsed 3m38s, ETA 7m36s
+[2026-12-07 02:34:24] e1 trained/visible: 17304/50000 (35%) elapsed 3m53s, ETA 7m20s
+[2026-12-07 02:34:39] e1 trained/visible: 18456/50000 (37%) elapsed 4m08s, ETA 7m04s
+[2026-12-07 02:34:55] e1 trained/visible: 19608/50000 (39%) elapsed 4m24s, ETA 6m49s
+[2026-12-07 02:35:11] e1 trained/visible: 20768/50000 (42%) elapsed 4m40s, ETA 6m34s
+[2026-12-07 02:35:27] e1 trained/visible: 21920/50000 (44%) elapsed 4m55s, ETA 6m18s
+[2026-12-07 02:35:42] e1 trained/visible: 23072/50000 (46%) elapsed 5m11s, ETA 6m03s
+[2026-12-07 02:35:57] e1 trained/visible: 24224/50000 (48%) elapsed 5m26s, ETA 5m47s
+[2026-12-07 02:36:14] e1 trained/visible: 25384/50000 (51%) elapsed 5m43s, ETA 5m32s
+[2026-12-07 02:36:29] e1 trained/visible: 26536/50000 (53%) elapsed 5m58s, ETA 5m16s
+[2026-12-07 02:36:44] e1 trained/visible: 27688/50000 (55%) elapsed 6m13s, ETA 5m01s
+[2026-12-07 02:37:00] e1 trained/visible: 28840/50000 (58%) elapsed 6m28s, ETA 4m45s
+[2026-12-07 02:37:15] e1 trained/visible: 29992/50000 (60%) elapsed 6m44s, ETA 4m29s
+[2026-12-07 02:37:32] e1 trained/visible: 31152/50000 (62%) elapsed 7m00s, ETA 4m14s
+[2026-12-07 02:37:47] e1 trained/visible: 32304/50000 (65%) elapsed 7m16s, ETA 3m59s
+[2026-12-07 02:38:05] e1 trained/visible: 33456/50000 (67%) elapsed 7m34s, ETA 3m45s
+[2026-12-07 02:38:22] e1 trained/visible: 34608/50000 (69%) elapsed 7m51s, ETA 3m29s
+[2026-12-07 02:38:39] e1 trained/visible: 35768/50000 (72%) elapsed 8m08s, ETA 3m14s
+[2026-12-07 02:38:55] e1 trained/visible: 36920/50000 (74%) elapsed 8m24s, ETA 2m59s
+[2026-12-07 02:39:11] e1 trained/visible: 38072/50000 (76%) elapsed 8m40s, ETA 2m43s
+[2026-12-07 02:39:27] e1 trained/visible: 39224/50000 (78%) elapsed 8m55s, ETA 2m27s
+[2026-12-07 02:39:43] e1 trained/visible: 40384/50000 (81%) elapsed 9m12s, ETA 2m11s
+[2026-12-07 02:39:59] e1 trained/visible: 41536/50000 (83%) elapsed 9m28s, ETA 1m56s
+[2026-12-07 02:40:14] e1 trained/visible: 42688/50000 (85%) elapsed 9m43s, ETA 1m40s
+[2026-12-07 02:40:31] e1 trained/visible: 43840/50000 (88%) elapsed 10m00s, ETA 1m24s
+[2026-12-07 02:40:46] e1 trained/visible: 44992/50000 (90%) elapsed 10m15s, ETA 1m08s
+[2026-12-07 02:41:03] e1 trained/visible: 46152/50000 (92%) elapsed 10m32s, ETA 53s
+[2026-12-07 02:41:19] e1 trained/visible: 47304/50000 (95%) elapsed 10m47s, ETA 37s
+[2026-12-07 02:41:34] e1 trained/visible: 48456/50000 (97%) elapsed 11m03s, ETA 21s
+[2026-12-07 02:41:49] e1 trained/visible: 49608/50000 (99%) elapsed 11m18s, ETA 5s
+[2026-12-07 02:41:56] e1 trained/visible: 50000/50000 (100%) elapsed 11m25s, ETA 0s
+[2026-12-07 02:42:15] e1 K-sweep trained/visible: 1536/20000 (8%) elapsed 19s, ETA 3m53s
+[2026-12-07 02:42:35] e1 K-sweep trained/visible: 3072/20000 (15%) elapsed 39s, ETA 3m34s
+[2026-12-07 02:42:54] e1 K-sweep trained/visible: 4608/20000 (23%) elapsed 58s, ETA 3m14s
+[2026-12-07 02:43:09] e1 K-sweep trained/visible: 14352/20000 (72%) elapsed 1m13s, ETA 29s
+[2026-12-07 02:43:24] e1 K-sweep trained/visible: 19160/20000 (96%) elapsed 1m28s, ETA 4s
+[2026-12-07 02:43:27] e1 K-sweep trained/visible: 20000/20000 (100%) elapsed 1m31s, ETA 0s
+[2026-12-07 02:43:27] e1 trained/visible: 776.2s
+[2026-12-07 02:43:32] e1 summary in 5.1s: H2 perm fails, perm_freq fails
+[2026-12-07 02:43:32] === stage e1 done in 25m47s
+[2026-12-07 02:43:32] ##### jhu-clsp/ettin-dec-from-enc-17m: stage e1
+[2026-12-07 02:43:32] === stage e1 (full) -> runs/rg/ettin17m/ettin-dec-from-enc
+Loading weights:   0%|          | 0/62 [00:00<?, ?it/s]Loading weights: 100%|██████████| 62/62 [00:00<00:00, 72335.70it/s]
+[2026-12-07 02:43:33] loaded trained jhu-clsp/ettin-dec-from-enc-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 02:43:52] e1 trained/next: 1536/50000 (3%) elapsed 20s, ETA 10m21s
+[2026-12-07 02:44:08] e1 trained/next: 2688/50000 (5%) elapsed 35s, ETA 10m20s
+[2026-12-07 02:44:23] e1 trained/next: 3840/50000 (8%) elapsed 51s, ETA 10m09s
+[2026-12-07 02:44:39] e1 trained/next: 4992/50000 (10%) elapsed 1m06s, ETA 9m55s
+[2026-12-07 02:44:55] e1 trained/next: 6152/50000 (12%) elapsed 1m23s, ETA 9m49s
+[2026-12-07 02:45:11] e1 trained/next: 7304/50000 (15%) elapsed 1m38s, ETA 9m32s
+[2026-12-07 02:45:26] e1 trained/next: 8456/50000 (17%) elapsed 1m53s, ETA 9m16s
+[2026-12-07 02:45:41] e1 trained/next: 9608/50000 (19%) elapsed 2m08s, ETA 8m59s
+[2026-12-07 02:45:57] e1 trained/next: 10768/50000 (22%) elapsed 2m25s, ETA 8m47s
+[2026-12-07 02:46:13] e1 trained/next: 11920/50000 (24%) elapsed 2m40s, ETA 8m31s
+[2026-12-07 02:46:28] e1 trained/next: 13072/50000 (26%) elapsed 2m55s, ETA 8m14s
+[2026-12-07 02:46:43] e1 trained/next: 14224/50000 (28%) elapsed 3m10s, ETA 7m58s
+[2026-12-07 02:46:59] e1 trained/next: 15384/50000 (31%) elapsed 3m26s, ETA 7m45s
+[2026-12-07 02:47:14] e1 trained/next: 16536/50000 (33%) elapsed 3m42s, ETA 7m28s
+[2026-12-07 02:47:29] e1 trained/next: 17688/50000 (35%) elapsed 3m57s, ETA 7m12s
+[2026-12-07 02:47:45] e1 trained/next: 18840/50000 (38%) elapsed 4m12s, ETA 6m56s
+[2026-12-07 02:48:00] e1 trained/next: 19992/50000 (40%) elapsed 4m27s, ETA 6m41s
+[2026-12-07 02:48:16] e1 trained/next: 21152/50000 (42%) elapsed 4m43s, ETA 6m26s
+[2026-12-07 02:48:31] e1 trained/next: 22304/50000 (45%) elapsed 4m58s, ETA 6m11s
+[2026-12-07 02:48:47] e1 trained/next: 23456/50000 (47%) elapsed 5m14s, ETA 5m55s
+[2026-12-07 02:49:02] e1 trained/next: 24608/50000 (49%) elapsed 5m29s, ETA 5m40s
+[2026-12-07 02:49:19] e1 trained/next: 25768/50000 (52%) elapsed 5m46s, ETA 5m25s
+[2026-12-07 02:49:34] e1 trained/next: 26920/50000 (54%) elapsed 6m01s, ETA 5m10s
+[2026-12-07 02:49:49] e1 trained/next: 28072/50000 (56%) elapsed 6m16s, ETA 4m54s
+[2026-12-07 02:50:04] e1 trained/next: 29224/50000 (58%) elapsed 6m31s, ETA 4m38s
+[2026-12-07 02:50:21] e1 trained/next: 30384/50000 (61%) elapsed 6m48s, ETA 4m23s
+[2026-12-07 02:50:36] e1 trained/next: 31536/50000 (63%) elapsed 7m03s, ETA 4m08s
+[2026-12-07 02:50:51] e1 trained/next: 32688/50000 (65%) elapsed 7m18s, ETA 3m52s
+[2026-12-07 02:51:06] e1 trained/next: 33840/50000 (68%) elapsed 7m33s, ETA 3m37s
+[2026-12-07 02:51:21] e1 trained/next: 34992/50000 (70%) elapsed 7m49s, ETA 3m21s
+[2026-12-07 02:51:38] e1 trained/next: 36152/50000 (72%) elapsed 8m05s, ETA 3m06s
+[2026-12-07 02:51:53] e1 trained/next: 37304/50000 (75%) elapsed 8m20s, ETA 2m50s
+[2026-12-07 02:52:08] e1 trained/next: 38456/50000 (77%) elapsed 8m35s, ETA 2m35s
+[2026-12-07 02:52:23] e1 trained/next: 39608/50000 (79%) elapsed 8m50s, ETA 2m19s
+[2026-12-07 02:52:39] e1 trained/next: 40768/50000 (82%) elapsed 9m07s, ETA 2m04s
+[2026-12-07 02:52:55] e1 trained/next: 41920/50000 (84%) elapsed 9m22s, ETA 1m48s
+[2026-12-07 02:53:10] e1 trained/next: 43072/50000 (86%) elapsed 9m37s, ETA 1m33s
+[2026-12-07 02:53:25] e1 trained/next: 44224/50000 (88%) elapsed 9m52s, ETA 1m17s
+[2026-12-07 02:53:41] e1 trained/next: 45384/50000 (91%) elapsed 10m08s, ETA 1m02s
+[2026-12-07 02:53:56] e1 trained/next: 46536/50000 (93%) elapsed 10m23s, ETA 46s
+[2026-12-07 02:54:11] e1 trained/next: 47688/50000 (95%) elapsed 10m39s, ETA 31s
+[2026-12-07 02:54:26] e1 trained/next: 48840/50000 (98%) elapsed 10m54s, ETA 16s
+[2026-12-07 02:54:42] e1 trained/next: 49992/50000 (100%) elapsed 11m09s, ETA 0s
+[2026-12-07 02:54:43] e1 trained/next: 50000/50000 (100%) elapsed 11m10s, ETA 0s
+[2026-12-07 02:55:02] e1 K-sweep trained/next: 1536/20000 (8%) elapsed 19s, ETA 3m52s
+[2026-12-07 02:55:22] e1 K-sweep trained/next: 3072/20000 (15%) elapsed 39s, ETA 3m34s
+[2026-12-07 02:55:41] e1 K-sweep trained/next: 4608/20000 (23%) elapsed 58s, ETA 3m13s
+[2026-12-07 02:55:56] e1 K-sweep trained/next: 14352/20000 (72%) elapsed 1m13s, ETA 29s
+[2026-12-07 02:56:11] e1 K-sweep trained/next: 19128/20000 (96%) elapsed 1m28s, ETA 4s
+[2026-12-07 02:56:14] e1 K-sweep trained/next: 20000/20000 (100%) elapsed 1m31s, ETA 0s
+[2026-12-07 02:56:14] e1 trained/next: 761.1s
+[2026-12-07 02:56:17] e1 summary in 2.6s: H2 perm fails, perm_freq fails
+[2026-12-07 02:56:17] === stage e1 done in 12m44s
+[2026-12-07 02:56:17] ##### jhu-clsp/ettin-decoder-17m: stage e1
+[2026-12-07 02:56:17] === stage e1 (full) -> runs/rg/ettin17m/ettin-decoder
+Loading weights:   0%|          | 0/62 [00:00<?, ?it/s]Loading weights: 100%|██████████| 62/62 [00:00<00:00, 60419.81it/s]
+[2026-12-07 02:56:17] loaded trained jhu-clsp/ettin-decoder-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 02:56:36] e1 trained/next: 1536/50000 (3%) elapsed 20s, ETA 10m19s
+[2026-12-07 02:56:51] e1 trained/next: 2688/50000 (5%) elapsed 35s, ETA 10m10s
+[2026-12-07 02:57:07] e1 trained/next: 3840/50000 (8%) elapsed 50s, ETA 9m58s
+[2026-12-07 02:57:22] e1 trained/next: 4992/50000 (10%) elapsed 1m05s, ETA 9m44s
+[2026-12-07 02:57:38] e1 trained/next: 6152/50000 (12%) elapsed 1m21s, ETA 9m39s
+[2026-12-07 02:57:53] e1 trained/next: 7304/50000 (15%) elapsed 1m36s, ETA 9m23s
+[2026-12-07 02:58:09] e1 trained/next: 8456/50000 (17%) elapsed 1m52s, ETA 9m10s
+[2026-12-07 02:58:24] e1 trained/next: 9608/50000 (19%) elapsed 2m08s, ETA 8m57s
+[2026-12-07 02:58:41] e1 trained/next: 10768/50000 (22%) elapsed 2m24s, ETA 8m46s
+[2026-12-07 02:58:57] e1 trained/next: 11920/50000 (24%) elapsed 2m40s, ETA 8m31s
+[2026-12-07 02:59:12] e1 trained/next: 13072/50000 (26%) elapsed 2m55s, ETA 8m15s
+[2026-12-07 02:59:27] e1 trained/next: 14224/50000 (28%) elapsed 3m10s, ETA 7m59s
+[2026-12-07 02:59:43] e1 trained/next: 15384/50000 (31%) elapsed 3m27s, ETA 7m45s
+[2026-12-07 02:59:59] e1 trained/next: 16536/50000 (33%) elapsed 3m42s, ETA 7m29s
+[2026-12-07 03:00:14] e1 trained/next: 17688/50000 (35%) elapsed 3m57s, ETA 7m13s
+[2026-12-07 03:00:29] e1 trained/next: 18840/50000 (38%) elapsed 4m12s, ETA 6m57s
+[2026-12-07 03:00:45] e1 trained/next: 19992/50000 (40%) elapsed 4m28s, ETA 6m42s
+[2026-12-07 03:01:01] e1 trained/next: 21152/50000 (42%) elapsed 4m44s, ETA 6m28s
+[2026-12-07 03:01:17] e1 trained/next: 22304/50000 (45%) elapsed 5m00s, ETA 6m13s
+[2026-12-07 03:01:33] e1 trained/next: 23456/50000 (47%) elapsed 5m16s, ETA 5m57s
+[2026-12-07 03:01:48] e1 trained/next: 24608/50000 (49%) elapsed 5m31s, ETA 5m42s
+[2026-12-07 03:02:04] e1 trained/next: 25768/50000 (52%) elapsed 5m48s, ETA 5m27s
+[2026-12-07 03:02:19] e1 trained/next: 26920/50000 (54%) elapsed 6m03s, ETA 5m11s
+[2026-12-07 03:02:35] e1 trained/next: 28072/50000 (56%) elapsed 6m18s, ETA 4m55s
+[2026-12-07 03:02:50] e1 trained/next: 29224/50000 (58%) elapsed 6m33s, ETA 4m39s
+[2026-12-07 03:03:06] e1 trained/next: 30384/50000 (61%) elapsed 6m49s, ETA 4m24s
+[2026-12-07 03:03:21] e1 trained/next: 31536/50000 (63%) elapsed 7m05s, ETA 4m09s
+[2026-12-07 03:03:36] e1 trained/next: 32688/50000 (65%) elapsed 7m20s, ETA 3m53s
+[2026-12-07 03:03:51] e1 trained/next: 33840/50000 (68%) elapsed 7m35s, ETA 3m37s
+[2026-12-07 03:04:07] e1 trained/next: 34992/50000 (70%) elapsed 7m50s, ETA 3m22s
+[2026-12-07 03:04:23] e1 trained/next: 36152/50000 (72%) elapsed 8m06s, ETA 3m06s
+[2026-12-07 03:04:38] e1 trained/next: 37304/50000 (75%) elapsed 8m21s, ETA 2m51s
+[2026-12-07 03:04:53] e1 trained/next: 38456/50000 (77%) elapsed 8m36s, ETA 2m35s
+[2026-12-07 03:05:08] e1 trained/next: 39608/50000 (79%) elapsed 8m51s, ETA 2m19s
+[2026-12-07 03:05:25] e1 trained/next: 40768/50000 (82%) elapsed 9m08s, ETA 2m04s
+[2026-12-07 03:05:40] e1 trained/next: 41920/50000 (84%) elapsed 9m23s, ETA 1m48s
+[2026-12-07 03:05:55] e1 trained/next: 43072/50000 (86%) elapsed 9m38s, ETA 1m33s
+[2026-12-07 03:06:10] e1 trained/next: 44224/50000 (88%) elapsed 9m53s, ETA 1m17s
+[2026-12-07 03:06:26] e1 trained/next: 45384/50000 (91%) elapsed 10m10s, ETA 1m02s
+[2026-12-07 03:06:42] e1 trained/next: 46536/50000 (93%) elapsed 10m25s, ETA 47s
+[2026-12-07 03:06:57] e1 trained/next: 47688/50000 (95%) elapsed 10m40s, ETA 31s
+[2026-12-07 03:07:12] e1 trained/next: 48840/50000 (98%) elapsed 10m55s, ETA 16s
+[2026-12-07 03:07:27] e1 trained/next: 49992/50000 (100%) elapsed 11m10s, ETA 0s
+[2026-12-07 03:07:28] e1 trained/next: 50000/50000 (100%) elapsed 11m12s, ETA 0s
+[2026-12-07 03:07:48] e1 K-sweep trained/next: 1536/20000 (8%) elapsed 19s, ETA 3m52s
+[2026-12-07 03:08:07] e1 K-sweep trained/next: 3072/20000 (15%) elapsed 38s, ETA 3m31s
+[2026-12-07 03:08:26] e1 K-sweep trained/next: 4608/20000 (23%) elapsed 57s, ETA 3m12s
+[2026-12-07 03:08:41] e1 K-sweep trained/next: 14352/20000 (72%) elapsed 1m12s, ETA 29s
+[2026-12-07 03:08:56] e1 K-sweep trained/next: 19160/20000 (96%) elapsed 1m27s, ETA 4s
+[2026-12-07 03:08:59] e1 K-sweep trained/next: 20000/20000 (100%) elapsed 1m30s, ETA 0s
+[2026-12-07 03:08:59] e1 trained/next: 762.1s
+[2026-12-07 03:09:01] loaded init jhu-clsp/ettin-decoder-17m on mps in 1.9s (read offset -1, causal True)
+[2026-12-07 03:09:21] e1 init/next: 1536/50000 (3%) elapsed 20s, ETA 10m26s
+[2026-12-07 03:09:36] e1 init/next: 2688/50000 (5%) elapsed 35s, ETA 10m15s
+[2026-12-07 03:09:51] e1 init/next: 3840/50000 (8%) elapsed 50s, ETA 10m02s
+[2026-12-07 03:10:06] e1 init/next: 4992/50000 (10%) elapsed 1m05s, ETA 9m48s
+[2026-12-07 03:10:22] e1 init/next: 6152/50000 (12%) elapsed 1m22s, ETA 9m41s
+[2026-12-07 03:10:38] e1 init/next: 7304/50000 (15%) elapsed 1m37s, ETA 9m25s
+[2026-12-07 03:10:53] e1 init/next: 8456/50000 (17%) elapsed 1m52s, ETA 9m09s
+[2026-12-07 03:11:08] e1 init/next: 9608/50000 (19%) elapsed 2m07s, ETA 8m54s
+[2026-12-07 03:11:24] e1 init/next: 10768/50000 (22%) elapsed 2m23s, ETA 8m42s
+[2026-12-07 03:11:39] e1 init/next: 11920/50000 (24%) elapsed 2m39s, ETA 8m26s
+[2026-12-07 03:11:54] e1 init/next: 13072/50000 (26%) elapsed 2m54s, ETA 8m11s
+[2026-12-07 03:12:10] e1 init/next: 14224/50000 (28%) elapsed 3m09s, ETA 7m56s
+[2026-12-07 03:12:26] e1 init/next: 15384/50000 (31%) elapsed 3m26s, ETA 7m43s
+[2026-12-07 03:12:42] e1 init/next: 16536/50000 (33%) elapsed 3m41s, ETA 7m27s
+[2026-12-07 03:12:57] e1 init/next: 17688/50000 (35%) elapsed 3m56s, ETA 7m11s
+[2026-12-07 03:13:12] e1 init/next: 18840/50000 (38%) elapsed 4m11s, ETA 6m55s
+[2026-12-07 03:13:27] e1 init/next: 19992/50000 (40%) elapsed 4m26s, ETA 6m40s
+[2026-12-07 03:13:43] e1 init/next: 21152/50000 (42%) elapsed 4m43s, ETA 6m25s
+[2026-12-07 03:13:59] e1 init/next: 22304/50000 (45%) elapsed 4m58s, ETA 6m10s
+[2026-12-07 03:14:14] e1 init/next: 23456/50000 (47%) elapsed 5m13s, ETA 5m54s
+[2026-12-07 03:14:29] e1 init/next: 24608/50000 (49%) elapsed 5m28s, ETA 5m39s
+[2026-12-07 03:14:45] e1 init/next: 25768/50000 (52%) elapsed 5m45s, ETA 5m24s
+[2026-12-07 03:15:01] e1 init/next: 26920/50000 (54%) elapsed 6m00s, ETA 5m08s
+[2026-12-07 03:15:16] e1 init/next: 28072/50000 (56%) elapsed 6m15s, ETA 4m53s
+[2026-12-07 03:15:31] e1 init/next: 29224/50000 (58%) elapsed 6m31s, ETA 4m38s
+[2026-12-07 03:15:48] e1 init/next: 30384/50000 (61%) elapsed 6m47s, ETA 4m23s
+[2026-12-07 03:16:04] e1 init/next: 31536/50000 (63%) elapsed 7m03s, ETA 4m08s
+[2026-12-07 03:16:19] e1 init/next: 32688/50000 (65%) elapsed 7m18s, ETA 3m52s
+[2026-12-07 03:16:34] e1 init/next: 33840/50000 (68%) elapsed 7m33s, ETA 3m36s
+[2026-12-07 03:16:49] e1 init/next: 34992/50000 (70%) elapsed 7m48s, ETA 3m21s
+[2026-12-07 03:17:06] e1 init/next: 36152/50000 (72%) elapsed 8m05s, ETA 3m06s
+[2026-12-07 03:17:21] e1 init/next: 37304/50000 (75%) elapsed 8m20s, ETA 2m50s
+[2026-12-07 03:17:36] e1 init/next: 38456/50000 (77%) elapsed 8m35s, ETA 2m35s
+[2026-12-07 03:17:51] e1 init/next: 39608/50000 (79%) elapsed 8m50s, ETA 2m19s
+[2026-12-07 03:18:07] e1 init/next: 40768/50000 (82%) elapsed 9m06s, ETA 2m04s
+[2026-12-07 03:18:23] e1 init/next: 41920/50000 (84%) elapsed 9m22s, ETA 1m48s
+[2026-12-07 03:18:38] e1 init/next: 43072/50000 (86%) elapsed 9m37s, ETA 1m33s
+[2026-12-07 03:18:53] e1 init/next: 44224/50000 (88%) elapsed 9m52s, ETA 1m17s
+[2026-12-07 03:19:10] e1 init/next: 45384/50000 (91%) elapsed 10m09s, ETA 1m02s
+[2026-12-07 03:19:25] e1 init/next: 46536/50000 (93%) elapsed 10m24s, ETA 46s
+[2026-12-07 03:19:40] e1 init/next: 47688/50000 (95%) elapsed 10m39s, ETA 31s
+[2026-12-07 03:19:55] e1 init/next: 48840/50000 (98%) elapsed 10m54s, ETA 16s
+[2026-12-07 03:20:10] e1 init/next: 49992/50000 (100%) elapsed 11m09s, ETA 0s
+[2026-12-07 03:20:12] e1 init/next: 50000/50000 (100%) elapsed 11m11s, ETA 0s
+[2026-12-07 03:20:31] e1 K-sweep init/next: 1536/20000 (8%) elapsed 19s, ETA 3m52s
+[2026-12-07 03:20:50] e1 K-sweep init/next: 3072/20000 (15%) elapsed 38s, ETA 3m32s
+[2026-12-07 03:21:09] e1 K-sweep init/next: 4608/20000 (23%) elapsed 58s, ETA 3m12s
+[2026-12-07 03:21:24] e1 K-sweep init/next: 14480/20000 (72%) elapsed 1m13s, ETA 28s
+[2026-12-07 03:21:39] e1 K-sweep init/next: 19192/20000 (96%) elapsed 1m28s, ETA 4s
+[2026-12-07 03:21:42] e1 K-sweep init/next: 20000/20000 (100%) elapsed 1m31s, ETA 0s
+[2026-12-07 03:21:42] e1 init/next: 761.5s
+[2026-12-07 03:21:47] e1 summary in 5.0s: H2 perm fails, perm_freq fails
+[2026-12-07 03:21:47] === stage e1 done in 25m31s
+[2026-12-07 03:21:47] ##### jhu-clsp/ettin-encoder-17m: stage e2
+[2026-12-07 03:21:47] === stage e2 (full) -> runs/rg/ettin17m/ettin-encoder
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 61699.84it/s]
+[2026-12-07 03:21:48] loaded trained jhu-clsp/ettin-encoder-17m on mps in 0.2s (read offset 0, causal False)
+[2026-12-07 03:21:48] e2 trained/masked: 651 types, 158403 states, Cov_all from masked uniform (top-3 PCs carry 0.342 of the variance), 0.4s
+[2026-12-07 03:23:31] e2 trained/masked types: 1/651 (0%) elapsed 1m43s, ETA 18h36m37s
+[2026-12-07 03:25:19] e2 trained/masked types: 51/651 (8%) elapsed 3m31s, ETA 41m26s
+[2026-12-07 03:27:08] e2 trained/masked types: 101/651 (16%) elapsed 5m20s, ETA 29m02s
+[2026-12-07 03:28:56] e2 trained/masked types: 151/651 (23%) elapsed 7m08s, ETA 23m37s
+[2026-12-07 03:30:44] e2 trained/masked types: 201/651 (31%) elapsed 8m56s, ETA 20m01s
+[2026-12-07 03:32:33] e2 trained/masked types: 251/651 (39%) elapsed 10m45s, ETA 17m08s
+[2026-12-07 03:34:19] e2 trained/masked types: 301/651 (46%) elapsed 12m31s, ETA 14m33s
+[2026-12-07 03:36:06] e2 trained/masked types: 351/651 (54%) elapsed 14m18s, ETA 12m13s
+[2026-12-07 03:37:52] e2 trained/masked types: 401/651 (62%) elapsed 16m04s, ETA 10m01s
+[2026-12-07 03:39:37] e2 trained/masked types: 451/651 (69%) elapsed 17m49s, ETA 7m54s
+[2026-12-07 03:41:20] e2 trained/masked types: 501/651 (77%) elapsed 19m32s, ETA 5m51s
+[2026-12-07 03:43:03] e2 trained/masked types: 551/651 (85%) elapsed 21m15s, ETA 3m51s
+[2026-12-07 03:44:45] e2 trained/masked types: 601/651 (92%) elapsed 22m57s, ETA 1m55s
+[2026-12-07 03:44:50] e2 trained/masked types: 651/651 (100%) elapsed 23m02s, ETA 0s
+[2026-12-07 03:44:50] e2 trained/masked: 1382.4s
+[2026-12-07 03:44:51] e2 trained/visible: 651 types, 158403 states, Cov_all from visible uniform (top-3 PCs carry 0.395 of the variance), 0.6s
+[2026-12-07 03:46:36] e2 trained/visible types: 1/651 (0%) elapsed 1m45s, ETA 18h56m18s
+[2026-12-07 03:48:25] e2 trained/visible types: 51/651 (8%) elapsed 3m34s, ETA 42m00s
+[2026-12-07 03:50:13] e2 trained/visible types: 101/651 (16%) elapsed 5m23s, ETA 29m18s
+[2026-12-07 03:52:02] e2 trained/visible types: 151/651 (23%) elapsed 7m11s, ETA 23m47s
+[2026-12-07 03:53:49] e2 trained/visible types: 201/651 (31%) elapsed 8m59s, ETA 20m06s
+[2026-12-07 03:55:38] e2 trained/visible types: 251/651 (39%) elapsed 10m47s, ETA 17m11s
+[2026-12-07 03:57:25] e2 trained/visible types: 301/651 (46%) elapsed 12m34s, ETA 14m37s
+[2026-12-07 03:59:11] e2 trained/visible types: 351/651 (54%) elapsed 14m21s, ETA 12m16s
+[2026-12-07 04:00:57] e2 trained/visible types: 401/651 (62%) elapsed 16m06s, ETA 10m02s
+[2026-12-07 04:02:43] e2 trained/visible types: 451/651 (69%) elapsed 17m52s, ETA 7m55s
+[2026-12-07 04:04:25] e2 trained/visible types: 501/651 (77%) elapsed 19m35s, ETA 5m52s
+[2026-12-07 04:06:08] e2 trained/visible types: 551/651 (85%) elapsed 21m18s, ETA 3m52s
+[2026-12-07 04:07:50] e2 trained/visible types: 601/651 (92%) elapsed 22m59s, ETA 1m55s
+[2026-12-07 04:07:55] e2 trained/visible types: 651/651 (100%) elapsed 23m04s, ETA 0s
+[2026-12-07 04:07:55] e2 trained/visible: 1384.5s
+[2026-12-07 04:07:55] e2 trained/shuffled: 651 types, 158403 states, Cov_all from visible uniform (top-3 PCs carry 0.395 of the variance), 0.7s
+[2026-12-07 04:09:40] e2 trained/shuffled types: 1/651 (0%) elapsed 1m45s, ETA 18h58m18s
+[2026-12-07 04:11:29] e2 trained/shuffled types: 51/651 (8%) elapsed 3m33s, ETA 41m49s
+[2026-12-07 04:13:17] e2 trained/shuffled types: 101/651 (16%) elapsed 5m22s, ETA 29m15s
+[2026-12-07 04:15:06] e2 trained/shuffled types: 151/651 (23%) elapsed 7m11s, ETA 23m48s
+[2026-12-07 04:16:55] e2 trained/shuffled types: 201/651 (31%) elapsed 9m00s, ETA 20m08s
+[2026-12-07 04:18:44] e2 trained/shuffled types: 251/651 (39%) elapsed 10m48s, ETA 17m13s
+[2026-12-07 04:20:30] e2 trained/shuffled types: 301/651 (46%) elapsed 12m35s, ETA 14m38s
+[2026-12-07 04:22:17] e2 trained/shuffled types: 351/651 (54%) elapsed 14m22s, ETA 12m17s
+[2026-12-07 04:24:03] e2 trained/shuffled types: 401/651 (62%) elapsed 16m08s, ETA 10m03s
+[2026-12-07 04:25:50] e2 trained/shuffled types: 451/651 (69%) elapsed 17m54s, ETA 7m56s
+[2026-12-07 04:27:33] e2 trained/shuffled types: 501/651 (77%) elapsed 19m37s, ETA 5m53s
+[2026-12-07 04:29:16] e2 trained/shuffled types: 551/651 (85%) elapsed 21m21s, ETA 3m52s
+[2026-12-07 04:30:58] e2 trained/shuffled types: 601/651 (92%) elapsed 23m03s, ETA 1m55s
+[2026-12-07 04:31:03] e2 trained/shuffled types: 651/651 (100%) elapsed 23m08s, ETA 0s
+[2026-12-07 04:31:03] e2 trained/shuffled: 1388.4s
+[2026-12-07 04:31:05] loaded init jhu-clsp/ettin-encoder-17m on mps in 1.7s (read offset 0, causal False)
+[2026-12-07 04:31:05] e2 init/masked: 651 types, 158403 states, Cov_all from masked uniform (top-3 PCs carry 0.153 of the variance), 0.4s
+[2026-12-07 04:32:50] e2 init/masked types: 1/651 (0%) elapsed 1m45s, ETA 18h53m18s
+[2026-12-07 04:34:37] e2 init/masked types: 51/651 (8%) elapsed 3m32s, ETA 41m39s
+[2026-12-07 04:36:28] e2 init/masked types: 101/651 (16%) elapsed 5m22s, ETA 29m16s
+[2026-12-07 04:38:16] e2 init/masked types: 151/651 (23%) elapsed 7m11s, ETA 23m48s
+[2026-12-07 04:40:06] e2 init/masked types: 201/651 (31%) elapsed 9m01s, ETA 20m11s
+[2026-12-07 04:41:54] e2 init/masked types: 251/651 (39%) elapsed 10m49s, ETA 17m14s
+[2026-12-07 04:43:41] e2 init/masked types: 301/651 (46%) elapsed 12m36s, ETA 14m39s
+[2026-12-07 04:45:27] e2 init/masked types: 351/651 (54%) elapsed 14m22s, ETA 12m17s
+[2026-12-07 04:47:12] e2 init/masked types: 401/651 (62%) elapsed 16m07s, ETA 10m03s
+[2026-12-07 04:48:59] e2 init/masked types: 451/651 (69%) elapsed 17m54s, ETA 7m56s
+[2026-12-07 04:50:41] e2 init/masked types: 501/651 (77%) elapsed 19m36s, ETA 5m52s
+[2026-12-07 04:52:24] e2 init/masked types: 551/651 (85%) elapsed 21m19s, ETA 3m52s
+[2026-12-07 04:54:06] e2 init/masked types: 601/651 (92%) elapsed 23m01s, ETA 1m55s
+[2026-12-07 04:54:11] e2 init/masked types: 651/651 (100%) elapsed 23m06s, ETA 0s
+[2026-12-07 04:54:11] e2 init/masked: 1386.1s
+[2026-12-07 04:54:11] e2 init/visible: 651 types, 158403 states, Cov_all from visible uniform (top-3 PCs carry 0.136 of the variance), 0.5s
+[2026-12-07 04:55:56] e2 init/visible types: 1/651 (0%) elapsed 1m45s, ETA 18h57m19s
+[2026-12-07 04:57:45] e2 init/visible types: 51/651 (8%) elapsed 3m34s, ETA 41m53s
+[2026-12-07 04:59:34] e2 init/visible types: 101/651 (16%) elapsed 5m23s, ETA 29m17s
+[2026-12-07 05:01:23] e2 init/visible types: 151/651 (23%) elapsed 7m11s, ETA 23m48s
+[2026-12-07 05:03:11] e2 init/visible types: 201/651 (31%) elapsed 9m00s, ETA 20m08s
+[2026-12-07 05:05:00] e2 init/visible types: 251/651 (39%) elapsed 10m48s, ETA 17m13s
+[2026-12-07 05:06:47] e2 init/visible types: 301/651 (46%) elapsed 12m35s, ETA 14m38s
+[2026-12-07 05:08:33] e2 init/visible types: 351/651 (54%) elapsed 14m22s, ETA 12m17s
+[2026-12-07 05:10:19] e2 init/visible types: 401/651 (62%) elapsed 16m08s, ETA 10m04s
+[2026-12-07 05:12:07] e2 init/visible types: 451/651 (69%) elapsed 17m56s, ETA 7m57s
+[2026-12-07 05:13:50] e2 init/visible types: 501/651 (77%) elapsed 19m39s, ETA 5m53s
+[2026-12-07 05:15:33] e2 init/visible types: 551/651 (85%) elapsed 21m22s, ETA 3m53s
+[2026-12-07 05:17:16] e2 init/visible types: 601/651 (92%) elapsed 23m04s, ETA 1m55s
+[2026-12-07 05:17:20] e2 init/visible types: 651/651 (100%) elapsed 23m09s, ETA 0s
+[2026-12-07 05:17:20] e2 init/visible: 1389.5s
+[2026-12-07 05:17:21] e2 init/shuffled: 651 types, 158403 states, Cov_all from visible uniform (top-3 PCs carry 0.136 of the variance), 0.5s
+[2026-12-07 05:19:05] e2 init/shuffled types: 1/651 (0%) elapsed 1m45s, ETA 18h53m07s
+[2026-12-07 05:20:54] e2 init/shuffled types: 51/651 (8%) elapsed 3m33s, ETA 41m42s
+[2026-12-07 05:22:42] e2 init/shuffled types: 101/651 (16%) elapsed 5m22s, ETA 29m11s
+[2026-12-07 05:24:31] e2 init/shuffled types: 151/651 (23%) elapsed 7m10s, ETA 23m43s
+[2026-12-07 05:26:19] e2 init/shuffled types: 201/651 (31%) elapsed 8m58s, ETA 20m04s
+[2026-12-07 05:28:08] e2 init/shuffled types: 251/651 (39%) elapsed 10m48s, ETA 17m12s
+[2026-12-07 05:29:57] e2 init/shuffled types: 301/651 (46%) elapsed 12m36s, ETA 14m39s
+[2026-12-07 05:31:43] e2 init/shuffled types: 351/651 (54%) elapsed 14m22s, ETA 12m17s
+[2026-12-07 05:33:29] e2 init/shuffled types: 401/651 (62%) elapsed 16m08s, ETA 10m03s
+[2026-12-07 05:35:15] e2 init/shuffled types: 451/651 (69%) elapsed 17m54s, ETA 7m56s
+[2026-12-07 05:36:57] e2 init/shuffled types: 501/651 (77%) elapsed 19m36s, ETA 5m52s
+[2026-12-07 05:38:40] e2 init/shuffled types: 551/651 (85%) elapsed 21m19s, ETA 3m52s
+[2026-12-07 05:40:22] e2 init/shuffled types: 601/651 (92%) elapsed 23m01s, ETA 1m55s
+[2026-12-07 05:40:27] e2 init/shuffled types: 651/651 (100%) elapsed 23m06s, ETA 0s
+[2026-12-07 05:40:27] e2 init/shuffled: 1386.5s
+[2026-12-07 05:40:37] e2 summary in 6.4s: H3 fails; random-subspace phi (trained/masked) median 1.000 [1.000, 1.000]
+[2026-12-07 05:40:37] === stage e2 done in 2h18m49s
+[2026-12-07 05:40:37] ##### jhu-clsp/ettin-enc-from-dec-17m: stage e2
+[2026-12-07 05:40:37] === stage e2 (full) -> runs/rg/ettin17m/ettin-enc-from-dec
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 79356.17it/s]
+[2026-12-07 05:40:37] loaded trained jhu-clsp/ettin-enc-from-dec-17m on mps in 0.2s (read offset -1, causal False)
+[2026-12-07 05:40:37] e2 trained/masked: 651 types, 158403 states, Cov_all from masked uniform (top-3 PCs carry 0.324 of the variance), 0.4s
+[2026-12-07 05:42:20] e2 trained/masked types: 1/651 (0%) elapsed 1m43s, ETA 18h37m46s
+[2026-12-07 05:44:08] e2 trained/masked types: 51/651 (8%) elapsed 3m31s, ETA 41m21s
+[2026-12-07 05:45:57] e2 trained/masked types: 101/651 (16%) elapsed 5m19s, ETA 29m00s
+[2026-12-07 05:47:44] e2 trained/masked types: 151/651 (23%) elapsed 7m07s, ETA 23m35s
+[2026-12-07 05:49:32] e2 trained/masked types: 201/651 (31%) elapsed 8m55s, ETA 19m58s
+[2026-12-07 05:51:21] e2 trained/masked types: 251/651 (39%) elapsed 10m43s, ETA 17m05s
+[2026-12-07 05:53:07] e2 trained/masked types: 301/651 (46%) elapsed 12m30s, ETA 14m32s
+[2026-12-07 05:54:53] e2 trained/masked types: 351/651 (54%) elapsed 14m16s, ETA 12m12s
+[2026-12-07 05:56:39] e2 trained/masked types: 401/651 (62%) elapsed 16m02s, ETA 10m00s
+[2026-12-07 05:58:25] e2 trained/masked types: 451/651 (69%) elapsed 17m48s, ETA 7m54s
+[2026-12-07 06:00:08] e2 trained/masked types: 501/651 (77%) elapsed 19m31s, ETA 5m51s
+[2026-12-07 06:01:51] e2 trained/masked types: 551/651 (85%) elapsed 21m14s, ETA 3m51s
+[2026-12-07 06:03:34] e2 trained/masked types: 601/651 (92%) elapsed 22m57s, ETA 1m55s
+[2026-12-07 06:03:39] e2 trained/masked types: 651/651 (100%) elapsed 23m01s, ETA 0s
+[2026-12-07 06:03:39] e2 trained/masked: 1381.8s
+[2026-12-07 06:03:39] e2 trained/visible: 651 types, 158403 states, Cov_all from visible uniform (top-3 PCs carry 0.339 of the variance), 0.5s
+[2026-12-07 06:05:24] e2 trained/visible types: 1/651 (0%) elapsed 1m45s, ETA 18h55m04s
+[2026-12-07 06:07:12] e2 trained/visible types: 51/651 (8%) elapsed 3m33s, ETA 41m43s
+[2026-12-07 06:09:01] e2 trained/visible types: 101/651 (16%) elapsed 5m22s, ETA 29m13s
+[2026-12-07 06:10:49] e2 trained/visible types: 151/651 (23%) elapsed 7m10s, ETA 23m43s
+[2026-12-07 06:12:37] e2 trained/visible types: 201/651 (31%) elapsed 8m58s, ETA 20m04s
+[2026-12-07 06:14:26] e2 trained/visible types: 251/651 (39%) elapsed 10m46s, ETA 17m10s
+[2026-12-07 06:16:12] e2 trained/visible types: 301/651 (46%) elapsed 12m33s, ETA 14m35s
+[2026-12-07 06:17:58] e2 trained/visible types: 351/651 (54%) elapsed 14m19s, ETA 12m14s
+[2026-12-07 06:19:44] e2 trained/visible types: 401/651 (62%) elapsed 16m05s, ETA 10m02s
+[2026-12-07 06:21:31] e2 trained/visible types: 451/651 (69%) elapsed 17m51s, ETA 7m55s
+[2026-12-07 06:23:13] e2 trained/visible types: 501/651 (77%) elapsed 19m34s, ETA 5m52s
+[2026-12-07 06:24:58] e2 trained/visible types: 551/651 (85%) elapsed 21m19s, ETA 3m52s
+[2026-12-07 06:26:42] e2 trained/visible types: 601/651 (92%) elapsed 23m03s, ETA 1m55s
+[2026-12-07 06:26:47] e2 trained/visible types: 651/651 (100%) elapsed 23m08s, ETA 0s
+[2026-12-07 06:26:47] e2 trained/visible: 1388.5s
+[2026-12-07 06:26:49] e2 summary in 2.1s: H3 fails; random-subspace phi (trained/masked) median 1.000 [0.999, 1.000]
+[2026-12-07 06:26:49] === stage e2 done in 46m13s
+[2026-12-07 06:26:49] ##### jhu-clsp/ettin-dec-from-enc-17m: stage e2
+[2026-12-07 06:26:49] === stage e2 (full) -> runs/rg/ettin17m/ettin-dec-from-enc
+Loading weights:   0%|          | 0/62 [00:00<?, ?it/s]Loading weights: 100%|██████████| 62/62 [00:00<00:00, 87351.98it/s]
+[2026-12-07 06:26:49] loaded trained jhu-clsp/ettin-dec-from-enc-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 06:26:50] e2 trained/next: 651 types, 158403 states, Cov_all from next uniform (top-3 PCs carry 0.419 of the variance), 0.4s
+[2026-12-07 06:28:39] e2 trained/next types: 1/651 (0%) elapsed 1m49s, ETA 19h41m30s
+[2026-12-07 06:30:37] e2 trained/next types: 51/651 (8%) elapsed 3m48s, ETA 44m37s
+[2026-12-07 06:32:31] e2 trained/next types: 101/651 (16%) elapsed 5m41s, ETA 30m58s
+[2026-12-07 06:34:23] e2 trained/next types: 151/651 (23%) elapsed 7m34s, ETA 25m02s
+[2026-12-07 06:36:17] e2 trained/next types: 201/651 (31%) elapsed 9m27s, ETA 21m09s
+[2026-12-07 06:38:10] e2 trained/next types: 251/651 (39%) elapsed 11m20s, ETA 18m03s
+[2026-12-07 06:40:01] e2 trained/next types: 301/651 (46%) elapsed 13m11s, ETA 15m20s
+[2026-12-07 06:41:53] e2 trained/next types: 351/651 (54%) elapsed 15m03s, ETA 12m52s
+[2026-12-07 06:43:44] e2 trained/next types: 401/651 (62%) elapsed 16m54s, ETA 10m32s
+[2026-12-07 06:45:36] e2 trained/next types: 451/651 (69%) elapsed 18m46s, ETA 8m19s
+[2026-12-07 06:47:25] e2 trained/next types: 501/651 (77%) elapsed 20m35s, ETA 6m10s
+[2026-12-07 06:49:14] e2 trained/next types: 551/651 (85%) elapsed 22m24s, ETA 4m04s
+[2026-12-07 06:51:02] e2 trained/next types: 601/651 (92%) elapsed 24m12s, ETA 2m01s
+[2026-12-07 06:51:07] e2 trained/next types: 651/651 (100%) elapsed 24m17s, ETA 0s
+[2026-12-07 06:51:07] e2 trained/next: 1457.6s
+[2026-12-07 06:51:08] e2 summary in 1.1s: H3 fails; random-subspace phi (trained/next) median 1.000 [1.000, 1.000]
+[2026-12-07 06:51:08] === stage e2 done in 24m19s
+[2026-12-07 06:51:08] ##### jhu-clsp/ettin-decoder-17m: stage e2
+[2026-12-07 06:51:08] === stage e2 (full) -> runs/rg/ettin17m/ettin-decoder
+Loading weights:   0%|          | 0/62 [00:00<?, ?it/s]Loading weights: 100%|██████████| 62/62 [00:00<00:00, 66678.68it/s]
+[2026-12-07 06:51:08] loaded trained jhu-clsp/ettin-decoder-17m on mps in 0.2s (read offset -1, causal True)
+[2026-12-07 06:51:09] e2 trained/next: 651 types, 158403 states, Cov_all from next uniform (top-3 PCs carry 0.431 of the variance), 0.4s
+[2026-12-07 06:53:01] e2 trained/next types: 1/651 (0%) elapsed 1m52s, ETA 20h10m32s
+[2026-12-07 06:54:55] e2 trained/next types: 51/651 (8%) elapsed 3m47s, ETA 44m27s
+[2026-12-07 06:56:52] e2 trained/next types: 101/651 (16%) elapsed 5m43s, ETA 31m09s
+[2026-12-07 06:58:48] e2 trained/next types: 151/651 (23%) elapsed 7m39s, ETA 25m21s
+[2026-12-07 07:00:44] e2 trained/next types: 201/651 (31%) elapsed 9m35s, ETA 21m27s
+[2026-12-07 07:02:41] e2 trained/next types: 251/651 (39%) elapsed 11m32s, ETA 18m23s
+[2026-12-07 07:04:35] e2 trained/next types: 301/651 (46%) elapsed 13m27s, ETA 15m38s
+[2026-12-07 07:06:30] e2 trained/next types: 351/651 (54%) elapsed 15m21s, ETA 13m07s
+[2026-12-07 07:08:25] e2 trained/next types: 401/651 (62%) elapsed 17m16s, ETA 10m46s
+[2026-12-07 07:10:19] e2 trained/next types: 451/651 (69%) elapsed 19m10s, ETA 8m30s
+[2026-12-07 07:12:10] e2 trained/next types: 501/651 (77%) elapsed 21m01s, ETA 6m17s
+[2026-12-07 07:14:01] e2 trained/next types: 551/651 (85%) elapsed 22m52s, ETA 4m09s
+[2026-12-07 07:15:51] e2 trained/next types: 601/651 (92%) elapsed 24m42s, ETA 2m03s
+[2026-12-07 07:15:56] e2 trained/next types: 651/651 (100%) elapsed 24m47s, ETA 0s
+[2026-12-07 07:15:56] e2 trained/next: 1487.3s
+[2026-12-07 07:15:57] loaded init jhu-clsp/ettin-decoder-17m on mps in 1.7s (read offset -1, causal True)
+[2026-12-07 07:15:58] e2 init/next: 651 types, 158403 states, Cov_all from next uniform (top-3 PCs carry 0.123 of the variance), 0.4s
+[2026-12-07 07:17:50] e2 init/next types: 1/651 (0%) elapsed 1m52s, ETA 20h13m56s
+[2026-12-07 07:19:47] e2 init/next types: 51/651 (8%) elapsed 3m49s, ETA 44m54s
+[2026-12-07 07:21:44] e2 init/next types: 101/651 (16%) elapsed 5m46s, ETA 31m26s
+[2026-12-07 07:23:41] e2 init/next types: 151/651 (23%) elapsed 7m43s, ETA 25m34s
+[2026-12-07 07:25:38] e2 init/next types: 201/651 (31%) elapsed 9m40s, ETA 21m39s
+[2026-12-07 07:27:37] e2 init/next types: 251/651 (39%) elapsed 11m39s, ETA 18m34s
+[2026-12-07 07:29:33] e2 init/next types: 301/651 (46%) elapsed 13m35s, ETA 15m48s
+[2026-12-07 07:31:35] e2 init/next types: 351/651 (54%) elapsed 15m37s, ETA 13m21s
+[2026-12-07 07:33:30] e2 init/next types: 401/651 (62%) elapsed 17m32s, ETA 10m56s
+[2026-12-07 07:35:24] e2 init/next types: 451/651 (69%) elapsed 19m26s, ETA 8m37s
+[2026-12-07 07:37:15] e2 init/next types: 501/651 (77%) elapsed 21m17s, ETA 6m22s
+[2026-12-07 07:39:08] e2 init/next types: 551/651 (85%) elapsed 23m10s, ETA 4m12s
+[2026-12-07 07:40:59] e2 init/next types: 601/651 (92%) elapsed 25m01s, ETA 2m05s
+[2026-12-07 07:41:04] e2 init/next types: 651/651 (100%) elapsed 25m06s, ETA 0s
+[2026-12-07 07:41:04] e2 init/next: 1506.2s
+[2026-12-07 07:41:06] e2 summary in 2.2s: H3 fails; random-subspace phi (trained/next) median 1.000 [1.000, 1.001]
+[2026-12-07 07:41:06] === stage e2 done in 49m58s
+[2026-12-07 07:41:06] report written to report/rg/ettin-17m-results.md (0.0s)

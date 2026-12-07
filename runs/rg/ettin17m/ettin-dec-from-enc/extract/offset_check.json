@@ -1,0 +1,18 @@
+{
+ "trained": {
+  "read_offset": -1,
+  "wrong_offset": 0,
+  "n_rows": 512,
+  "conditions": {
+   "next": {
+    "acc_read_offset": 0.2890625,
+    "acc_wrong_offset": 0.0,
+    "nll_read_offset": 4.481726437807083
+   }
+  },
+  "max_abs_logit_diff_split_vs_hf": 0.0,
+  "max_abs_logit": 29.71123504638672,
+  "head_split_ok": true,
+  "offset_ok": true
+ }
+}

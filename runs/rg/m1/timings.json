@@ -1,0 +1,47 @@
+{
+ "extract": {
+  "runs": [
+   {
+    "seconds": 3448.3,
+    "finished": "2026-12-06 11:42:35"
+   }
+  ],
+  "seconds": 3448.3
+ },
+ "e1": {
+  "runs": [
+   {
+    "seconds": 1073.0,
+    "finished": "2026-12-06 12:00:28"
+   }
+  ],
+  "seconds": 1073.0
+ },
+ "e2": {
+  "runs": [
+   {
+    "seconds": 3076.4,
+    "finished": "2026-12-06 12:51:44"
+   }
+  ],
+  "seconds": 3076.4
+ },
+ "wic": {
+  "runs": [
+   {
+    "seconds": 35.4,
+    "finished": "2026-12-06 12:58:55"
+   }
+  ],
+  "seconds": 35.4
+ },
+ "report": {
+  "runs": [
+   {
+    "seconds": 0.0,
+    "finished": "2026-12-06 12:58:57"
+   }
+  ],
+  "seconds": 0.0
+ }
+}

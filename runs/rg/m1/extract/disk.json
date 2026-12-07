@@ -1,0 +1,20 @@
+{
+ "bytes_per_store": {
+  "trained/uniform_masked": 76861440,
+  "trained/uniform_visible": 76861440,
+  "trained/types_masked": 257961984,
+  "trained/types_visible": 257961984,
+  "trained/shuffled_visible": 257961984,
+  "trained/wic_masked": 18649088,
+  "trained/wic_visible": 18649088,
+  "init/uniform_masked": 76861440,
+  "init/uniform_visible": 76861440,
+  "init/types_masked": 257961984,
+  "init/types_visible": 257961984,
+  "init/shuffled_visible": 257961984,
+  "init/wic_masked": 18649088,
+  "init/wic_visible": 18649088
+ },
+ "total_bytes": 1929814016,
+ "positions_bytes": 6991872
+}

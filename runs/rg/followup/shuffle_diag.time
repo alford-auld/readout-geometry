@@ -1,0 +1,21 @@
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 35938.34it/s]
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 9599.91it/s]
+     4281.82 real      1486.66 user        60.99 sys
+          2967322624  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+             3726901  page reclaims
+               98191  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                  38  messages sent
+                 127  messages received
+                   1  signals received
+               19378  voluntary context switches
+             3727569  involuntary context switches
+           282444651  instructions retired
+           128503725  cycles elapsed
+            14811664  peak memory footprint

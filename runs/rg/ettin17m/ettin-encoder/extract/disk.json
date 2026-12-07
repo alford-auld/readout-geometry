@@ -1,0 +1,16 @@
+{
+ "bytes_per_store": {
+  "trained/uniform_masked": 25661440,
+  "trained/uniform_visible": 25661440,
+  "trained/types_masked": 81268736,
+  "trained/types_visible": 81268736,
+  "trained/shuffled_visible": 81268736,
+  "init/uniform_masked": 25661440,
+  "init/uniform_visible": 25661440,
+  "init/types_masked": 81268736,
+  "init/types_visible": 81268736,
+  "init/shuffled_visible": 81268736
+ },
+ "total_bytes": 590258176,
+ "positions_bytes": 6475776
+}

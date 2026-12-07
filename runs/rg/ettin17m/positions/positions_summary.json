@@ -1,0 +1,24 @@
+{
+ "n_sentences": 50000,
+ "n_nonspecial_tokens": 1248946,
+ "min_pos": 2,
+ "n_candidate_tokens": 1198946,
+ "subword_scheme": "bpe",
+ "uniform": {
+  "n": 50000,
+  "n_sentences": 30617,
+  "max_per_sentence": 4
+ },
+ "types": {
+  "n_types": 651,
+  "n_positions": 158403,
+  "n_types_eligible_note": "count >= 200 at pos >= 2, specials excluded",
+  "by_class": {
+   "word": 556,
+   "other": 50,
+   "continuation": 45
+  },
+  "n_types_fewer_than_per_type": 166
+ },
+ "seconds": 2.78829288482666
+}

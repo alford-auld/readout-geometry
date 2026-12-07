@@ -1,0 +1,30 @@
+{
+ "n_sentences": 50000,
+ "n_nonspecial_tokens": 1246919,
+ "uniform": {
+  "n": 50000,
+  "n_sentences": 30620,
+  "max_per_sentence": 4
+ },
+ "types": {
+  "n_types": 690,
+  "n_positions": 167828,
+  "n_types_eligible_note": "count >= 200, specials excluded",
+  "by_class": {
+   "word": 613,
+   "continuation": 43,
+   "other": 34
+  },
+  "n_types_fewer_than_per_type": 171
+ },
+ "wic": {
+  "n_records": 6066,
+  "n_ok": 6065,
+  "n_excluded": 1,
+  "n_ok_train": 5427,
+  "n_ok_validation": 638,
+  "n_single_subword": 5582,
+  "n_same_surface": 3974
+ },
+ "seconds": 2.6784651279449463
+}

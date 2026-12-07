@@ -1,0 +1,10 @@
+{
+ "trained/next": {
+  "seconds": 647.2,
+  "n_positions": 41664
+ },
+ "init/next": {
+  "seconds": 576.7,
+  "n_positions": 41664
+ }
+}

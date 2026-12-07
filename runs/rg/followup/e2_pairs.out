@@ -1,0 +1,297 @@
+[2026-12-07 08:34:42] ##### jhu-clsp/ettin-encoder-17m: e2_pairs
+[2026-12-07 08:34:43] === stage e2_pairs (full) -> runs/rg/ettin17m/ettin-encoder
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 22285.43it/s]
+[2026-12-07 08:34:50] loaded trained jhu-clsp/ettin-encoder-17m on mps in 7.0s (read offset 0, causal False)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[2026-12-07 08:35:19] e2_pairs trained/masked types: 24/651 (4%) elapsed 28s, ETA 12m21s
+[2026-12-07 08:35:47] e2_pairs trained/masked types: 48/651 (7%) elapsed 56s, ETA 11m42s
+[2026-12-07 08:36:20] e2_pairs trained/masked types: 72/651 (11%) elapsed 1m29s, ETA 11m55s
+[2026-12-07 08:36:52] e2_pairs trained/masked types: 96/651 (15%) elapsed 2m01s, ETA 11m40s
+[2026-12-07 08:37:25] e2_pairs trained/masked types: 120/651 (18%) elapsed 2m34s, ETA 11m22s
+[2026-12-07 08:37:59] e2_pairs trained/masked types: 144/651 (22%) elapsed 3m08s, ETA 11m01s
+[2026-12-07 08:38:28] e2_pairs trained/masked types: 168/651 (26%) elapsed 3m37s, ETA 10m24s
+[2026-12-07 08:38:57] e2_pairs trained/masked types: 192/651 (29%) elapsed 4m06s, ETA 9m47s
+[2026-12-07 08:39:20] e2_pairs trained/masked types: 216/651 (33%) elapsed 4m29s, ETA 9m01s
+[2026-12-07 08:39:43] e2_pairs trained/masked types: 240/651 (37%) elapsed 4m52s, ETA 8m20s
+[2026-12-07 08:40:08] e2_pairs trained/masked types: 264/651 (41%) elapsed 5m17s, ETA 7m44s
+[2026-12-07 08:40:32] e2_pairs trained/masked types: 288/651 (44%) elapsed 5m41s, ETA 7m10s
+[2026-12-07 08:40:56] e2_pairs trained/masked types: 312/651 (48%) elapsed 6m05s, ETA 6m36s
+[2026-12-07 08:41:19] e2_pairs trained/masked types: 336/651 (52%) elapsed 6m28s, ETA 6m04s
+[2026-12-07 08:41:42] e2_pairs trained/masked types: 360/651 (55%) elapsed 6m52s, ETA 5m33s
+[2026-12-07 08:42:06] e2_pairs trained/masked types: 384/651 (59%) elapsed 7m15s, ETA 5m02s
+[2026-12-07 08:42:30] e2_pairs trained/masked types: 408/651 (63%) elapsed 7m39s, ETA 4m33s
+[2026-12-07 08:42:53] e2_pairs trained/masked types: 432/651 (66%) elapsed 8m02s, ETA 4m05s
+[2026-12-07 08:43:17] e2_pairs trained/masked types: 456/651 (70%) elapsed 8m26s, ETA 3m36s
+[2026-12-07 08:43:41] e2_pairs trained/masked types: 480/651 (74%) elapsed 8m50s, ETA 3m09s
+[2026-12-07 08:44:05] e2_pairs trained/masked types: 504/651 (77%) elapsed 9m14s, ETA 2m42s
+[2026-12-07 08:44:29] e2_pairs trained/masked types: 528/651 (81%) elapsed 9m38s, ETA 2m15s
+[2026-12-07 08:44:52] e2_pairs trained/masked types: 552/651 (85%) elapsed 10m01s, ETA 1m48s
+[2026-12-07 08:45:15] e2_pairs trained/masked types: 576/651 (88%) elapsed 10m24s, ETA 1m21s
+[2026-12-07 08:45:39] e2_pairs trained/masked types: 600/651 (92%) elapsed 10m48s, ETA 55s
+[2026-12-07 08:46:03] e2_pairs trained/masked types: 624/651 (96%) elapsed 11m12s, ETA 29s
+[2026-12-07 08:46:31] e2_pairs trained/masked types: 651/651 (100%) elapsed 11m40s, ETA 0s
+[2026-12-07 08:46:31] e2_pairs trained/masked: 20832 pairs, 20832 reference pairs, 700.8s; random-subspace check E[v]/(k/d) = 0.999
+[2026-12-07 08:46:52] e2_pairs trained/visible types: 24/651 (4%) elapsed 20s, ETA 8m46s
+[2026-12-07 08:47:11] e2_pairs trained/visible types: 48/651 (7%) elapsed 40s, ETA 8m18s
+[2026-12-07 08:47:31] e2_pairs trained/visible types: 72/651 (11%) elapsed 1m00s, ETA 8m03s
+[2026-12-07 08:47:52] e2_pairs trained/visible types: 96/651 (15%) elapsed 1m20s, ETA 7m44s
+[2026-12-07 08:48:11] e2_pairs trained/visible types: 120/651 (18%) elapsed 1m40s, ETA 7m21s
+[2026-12-07 08:48:31] e2_pairs trained/visible types: 144/651 (22%) elapsed 2m00s, ETA 7m02s
+[2026-12-07 08:48:51] e2_pairs trained/visible types: 168/651 (26%) elapsed 2m19s, ETA 6m41s
+[2026-12-07 08:49:10] e2_pairs trained/visible types: 192/651 (29%) elapsed 2m39s, ETA 6m19s
+[2026-12-07 08:49:30] e2_pairs trained/visible types: 216/651 (33%) elapsed 2m58s, ETA 5m59s
+[2026-12-07 08:49:54] e2_pairs trained/visible types: 240/651 (37%) elapsed 3m23s, ETA 5m47s
+[2026-12-07 08:50:16] e2_pairs trained/visible types: 264/651 (41%) elapsed 3m45s, ETA 5m29s
+[2026-12-07 08:50:39] e2_pairs trained/visible types: 288/651 (44%) elapsed 4m08s, ETA 5m13s
+[2026-12-07 08:51:02] e2_pairs trained/visible types: 312/651 (48%) elapsed 4m31s, ETA 4m54s
+[2026-12-07 08:51:25] e2_pairs trained/visible types: 336/651 (52%) elapsed 4m54s, ETA 4m36s
+[2026-12-07 08:51:48] e2_pairs trained/visible types: 360/651 (55%) elapsed 5m16s, ETA 4m16s
+[2026-12-07 08:52:10] e2_pairs trained/visible types: 384/651 (59%) elapsed 5m39s, ETA 3m56s
+[2026-12-07 08:52:34] e2_pairs trained/visible types: 408/651 (63%) elapsed 6m02s, ETA 3m36s
+[2026-12-07 08:52:56] e2_pairs trained/visible types: 432/651 (66%) elapsed 6m25s, ETA 3m15s
+[2026-12-07 08:53:20] e2_pairs trained/visible types: 456/651 (70%) elapsed 6m48s, ETA 2m54s
+[2026-12-07 08:53:43] e2_pairs trained/visible types: 480/651 (74%) elapsed 7m12s, ETA 2m34s
+[2026-12-07 08:54:08] e2_pairs trained/visible types: 504/651 (77%) elapsed 7m36s, ETA 2m13s
+[2026-12-07 08:54:33] e2_pairs trained/visible types: 528/651 (81%) elapsed 8m01s, ETA 1m52s
+[2026-12-07 08:54:57] e2_pairs trained/visible types: 552/651 (85%) elapsed 8m26s, ETA 1m31s
+[2026-12-07 08:55:19] e2_pairs trained/visible types: 576/651 (88%) elapsed 8m48s, ETA 1m09s
+[2026-12-07 08:55:41] e2_pairs trained/visible types: 600/651 (92%) elapsed 9m10s, ETA 47s
+[2026-12-07 08:56:04] e2_pairs trained/visible types: 624/651 (96%) elapsed 9m32s, ETA 25s
+[2026-12-07 08:56:30] e2_pairs trained/visible types: 651/651 (100%) elapsed 9m58s, ETA 0s
+[2026-12-07 08:56:30] e2_pairs trained/visible: 20832 pairs, 20832 reference pairs, 598.9s; random-subspace check E[v]/(k/d) = 1.026
+[2026-12-07 08:56:34] loaded init jhu-clsp/ettin-encoder-17m on mps in 3.9s (read offset 0, causal False)
+[2026-12-07 08:57:11] e2_pairs init/masked types: 24/651 (4%) elapsed 36s, ETA 15m51s
+[2026-12-07 08:57:45] e2_pairs init/masked types: 48/651 (7%) elapsed 1m10s, ETA 14m44s
+[2026-12-07 08:58:18] e2_pairs init/masked types: 72/651 (11%) elapsed 1m43s, ETA 13m50s
+[2026-12-07 08:58:51] e2_pairs init/masked types: 96/651 (15%) elapsed 2m17s, ETA 13m11s
+[2026-12-07 08:59:27] e2_pairs init/masked types: 120/651 (18%) elapsed 2m53s, ETA 12m46s
+[2026-12-07 09:00:06] e2_pairs init/masked types: 144/651 (22%) elapsed 3m31s, ETA 12m24s
+[2026-12-07 09:00:41] e2_pairs init/masked types: 168/651 (26%) elapsed 4m07s, ETA 11m51s
+[2026-12-07 09:01:15] e2_pairs init/masked types: 192/651 (29%) elapsed 4m41s, ETA 11m11s
+[2026-12-07 09:01:52] e2_pairs init/masked types: 216/651 (33%) elapsed 5m18s, ETA 10m40s
+[2026-12-07 09:02:27] e2_pairs init/masked types: 240/651 (37%) elapsed 5m53s, ETA 10m04s
+[2026-12-07 09:03:01] e2_pairs init/masked types: 264/651 (41%) elapsed 6m27s, ETA 9m27s
+[2026-12-07 09:03:35] e2_pairs init/masked types: 288/651 (44%) elapsed 7m00s, ETA 8m50s
+[2026-12-07 09:04:09] e2_pairs init/masked types: 312/651 (48%) elapsed 7m34s, ETA 8m14s
+[2026-12-07 09:04:43] e2_pairs init/masked types: 336/651 (52%) elapsed 8m08s, ETA 7m38s
+[2026-12-07 09:05:17] e2_pairs init/masked types: 360/651 (55%) elapsed 8m43s, ETA 7m03s
+[2026-12-07 09:05:56] e2_pairs init/masked types: 384/651 (59%) elapsed 9m22s, ETA 6m31s
+[2026-12-07 09:06:40] e2_pairs init/masked types: 408/651 (63%) elapsed 10m05s, ETA 6m01s
+[2026-12-07 09:07:23] e2_pairs init/masked types: 432/651 (66%) elapsed 10m49s, ETA 5m29s
+[2026-12-07 09:08:11] e2_pairs init/masked types: 456/651 (70%) elapsed 11m37s, ETA 4m58s
+[2026-12-07 09:08:49] e2_pairs init/masked types: 480/651 (74%) elapsed 12m15s, ETA 4m22s
+[2026-12-07 09:09:19] e2_pairs init/masked types: 504/651 (77%) elapsed 12m44s, ETA 3m43s
+[2026-12-07 09:10:10] e2_pairs init/masked types: 528/651 (81%) elapsed 13m36s, ETA 3m10s
+[2026-12-07 09:10:37] e2_pairs init/masked types: 552/651 (85%) elapsed 14m03s, ETA 2m31s
+[2026-12-07 09:11:01] e2_pairs init/masked types: 576/651 (88%) elapsed 14m26s, ETA 1m53s
+[2026-12-07 09:11:29] e2_pairs init/masked types: 600/651 (92%) elapsed 14m55s, ETA 1m16s
+[2026-12-07 09:11:57] e2_pairs init/masked types: 624/651 (96%) elapsed 15m22s, ETA 40s
+[2026-12-07 09:12:27] e2_pairs init/masked types: 651/651 (100%) elapsed 15m53s, ETA 0s
+[2026-12-07 09:12:28] e2_pairs init/masked: 20832 pairs, 20832 reference pairs, 953.7s; random-subspace check E[v]/(k/d) = 1.000
+[2026-12-07 09:12:31] === stage e2_pairs done in 37m48s
+[2026-12-07 09:12:31] ##### jhu-clsp/ettin-enc-from-dec-17m: e2_pairs
+[2026-12-07 09:12:31] === stage e2_pairs (full) -> runs/rg/ettin17m/ettin-enc-from-dec
+Loading weights:   0%|          | 0/48 [00:00<?, ?it/s]Loading weights: 100%|██████████| 48/48 [00:00<00:00, 23577.30it/s]
+[2026-12-07 09:12:32] loaded trained jhu-clsp/ettin-enc-from-dec-17m on mps in 0.6s (read offset -1, causal False)
+[2026-12-07 09:13:00] e2_pairs trained/masked types: 24/651 (4%) elapsed 28s, ETA 12m05s
+[2026-12-07 09:13:42] e2_pairs trained/masked types: 48/651 (7%) elapsed 1m10s, ETA 14m37s
+[2026-12-07 09:14:18] e2_pairs trained/masked types: 72/651 (11%) elapsed 1m46s, ETA 14m10s
+[2026-12-07 09:14:59] e2_pairs trained/masked types: 96/651 (15%) elapsed 2m27s, ETA 14m10s
+[2026-12-07 09:15:45] e2_pairs trained/masked types: 120/651 (18%) elapsed 3m13s, ETA 14m12s
+[2026-12-07 09:16:26] e2_pairs trained/masked types: 144/651 (22%) elapsed 3m54s, ETA 13m43s
+[2026-12-07 09:17:11] e2_pairs trained/masked types: 168/651 (26%) elapsed 4m39s, ETA 13m22s
+[2026-12-07 09:17:54] e2_pairs trained/masked types: 192/651 (29%) elapsed 5m22s, ETA 12m49s
+[2026-12-07 09:18:33] e2_pairs trained/masked types: 216/651 (33%) elapsed 6m01s, ETA 12m06s
+[2026-12-07 09:19:23] e2_pairs trained/masked types: 240/651 (37%) elapsed 6m51s, ETA 11m44s
+[2026-12-07 09:20:40] e2_pairs trained/masked types: 264/651 (41%) elapsed 8m08s, ETA 11m55s
+[2026-12-07 09:21:29] e2_pairs trained/masked types: 288/651 (44%) elapsed 8m57s, ETA 11m16s
+[2026-12-07 09:22:21] e2_pairs trained/masked types: 312/651 (48%) elapsed 9m49s, ETA 10m40s
+[2026-12-07 09:23:21] e2_pairs trained/masked types: 336/651 (52%) elapsed 10m49s, ETA 10m08s
+[2026-12-07 09:25:12] e2_pairs trained/masked types: 360/651 (55%) elapsed 12m40s, ETA 10m14s
+[2026-12-07 09:26:14] e2_pairs trained/masked types: 384/651 (59%) elapsed 13m42s, ETA 9m31s
+[2026-12-07 09:27:29] e2_pairs trained/masked types: 408/651 (63%) elapsed 14m56s, ETA 8m54s
+[2026-12-07 09:28:23] e2_pairs trained/masked types: 432/651 (66%) elapsed 15m51s, ETA 8m02s
+[2026-12-07 09:29:07] e2_pairs trained/masked types: 456/651 (70%) elapsed 16m35s, ETA 7m06s
+[2026-12-07 09:29:51] e2_pairs trained/masked types: 480/651 (74%) elapsed 17m19s, ETA 6m10s
+[2026-12-07 09:30:40] e2_pairs trained/masked types: 504/651 (77%) elapsed 18m08s, ETA 5m17s
+[2026-12-07 09:31:23] e2_pairs trained/masked types: 528/651 (81%) elapsed 18m51s, ETA 4m23s
+[2026-12-07 09:32:07] e2_pairs trained/masked types: 552/651 (85%) elapsed 19m34s, ETA 3m31s
+[2026-12-07 09:32:46] e2_pairs trained/masked types: 576/651 (88%) elapsed 20m14s, ETA 2m38s
+[2026-12-07 09:33:52] e2_pairs trained/masked types: 600/651 (92%) elapsed 21m20s, ETA 1m49s
+[2026-12-07 09:35:07] e2_pairs trained/masked types: 624/651 (96%) elapsed 22m35s, ETA 59s
+[2026-12-07 09:36:10] e2_pairs trained/masked types: 651/651 (100%) elapsed 23m38s, ETA 0s
+[2026-12-07 09:36:11] e2_pairs trained/masked: 20832 pairs, 20832 reference pairs, 1419.2s; random-subspace check E[v]/(k/d) = 1.003
+[2026-12-07 09:36:51] e2_pairs trained/visible types: 24/651 (4%) elapsed 37s, ETA 16m13s
+[2026-12-07 09:38:07] e2_pairs trained/visible types: 48/651 (7%) elapsed 1m53s, ETA 23m37s
+[2026-12-07 09:38:41] e2_pairs trained/visible types: 72/651 (11%) elapsed 2m27s, ETA 19m39s
+[2026-12-07 09:39:25] e2_pairs trained/visible types: 96/651 (15%) elapsed 3m11s, ETA 18m25s
+[2026-12-07 09:40:04] e2_pairs trained/visible types: 120/651 (18%) elapsed 3m50s, ETA 16m57s
+[2026-12-07 09:40:53] e2_pairs trained/visible types: 144/651 (22%) elapsed 4m39s, ETA 16m21s
+[2026-12-07 09:41:33] e2_pairs trained/visible types: 168/651 (26%) elapsed 5m19s, ETA 15m17s
+[2026-12-07 09:42:28] e2_pairs trained/visible types: 192/651 (29%) elapsed 6m14s, ETA 14m55s
+[2026-12-07 09:43:14] e2_pairs trained/visible types: 216/651 (33%) elapsed 7m00s, ETA 14m05s
+[2026-12-07 09:43:51] e2_pairs trained/visible types: 240/651 (37%) elapsed 7m37s, ETA 13m03s
+[2026-12-07 09:44:48] e2_pairs trained/visible types: 264/651 (41%) elapsed 8m34s, ETA 12m33s
+[2026-12-07 09:45:16] e2_pairs trained/visible types: 288/651 (44%) elapsed 9m02s, ETA 11m23s
+[2026-12-07 09:45:33] e2_pairs trained/visible types: 312/651 (48%) elapsed 9m19s, ETA 10m07s
+[2026-12-07 09:45:48] e2_pairs trained/visible types: 336/651 (52%) elapsed 9m34s, ETA 8m58s
+[2026-12-07 09:46:04] e2_pairs trained/visible types: 360/651 (55%) elapsed 9m50s, ETA 7m57s
+[2026-12-07 09:46:19] e2_pairs trained/visible types: 384/651 (59%) elapsed 10m05s, ETA 7m01s
+[2026-12-07 09:46:35] e2_pairs trained/visible types: 408/651 (63%) elapsed 10m21s, ETA 6m10s
+[2026-12-07 09:46:51] e2_pairs trained/visible types: 432/651 (66%) elapsed 10m37s, ETA 5m23s
+[2026-12-07 09:47:07] e2_pairs trained/visible types: 456/651 (70%) elapsed 10m52s, ETA 4m39s
+[2026-12-07 09:47:36] e2_pairs trained/visible types: 504/651 (77%) elapsed 11m22s, ETA 3m19s
+[2026-12-07 09:48:04] e2_pairs trained/visible types: 552/651 (85%) elapsed 11m50s, ETA 2m07s
+[2026-12-07 09:48:32] e2_pairs trained/visible types: 600/651 (92%) elapsed 12m18s, ETA 1m03s
+[2026-12-07 09:49:01] e2_pairs trained/visible types: 651/651 (100%) elapsed 12m47s, ETA 0s
+[2026-12-07 09:49:02] e2_pairs trained/visible: 20832 pairs, 20832 reference pairs, 770.9s; random-subspace check E[v]/(k/d) = 0.990
+[2026-12-07 09:49:04] === stage e2_pairs done in 36m33s
+[2026-12-07 09:49:04] ##### jhu-clsp/ettin-dec-from-enc-17m: e2_pairs
+[2026-12-07 09:49:04] === stage e2_pairs (full) -> runs/rg/ettin17m/ettin-dec-from-enc
+Loading weights:   0%|          | 0/62 [00:00<?, ?it/s]Loading weights: 100%|██████████| 62/62 [00:00<00:00, 35710.91it/s]
+[2026-12-07 09:49:05] loaded trained jhu-clsp/ettin-dec-from-enc-17m on mps in 0.7s (read offset -1, causal True)
+[2026-12-07 09:49:26] e2_pairs trained/next types: 24/651 (4%) elapsed 21s, ETA 8m58s
+[2026-12-07 09:49:46] e2_pairs trained/next types: 48/651 (7%) elapsed 40s, ETA 8m25s
+[2026-12-07 09:50:06] e2_pairs trained/next types: 72/651 (11%) elapsed 1m01s, ETA 8m11s
+[2026-12-07 09:50:29] e2_pairs trained/next types: 96/651 (15%) elapsed 1m24s, ETA 8m06s
+[2026-12-07 09:50:52] e2_pairs trained/next types: 120/651 (18%) elapsed 1m47s, ETA 7m52s
+[2026-12-07 09:51:14] e2_pairs trained/next types: 144/651 (22%) elapsed 2m09s, ETA 7m33s
+[2026-12-07 09:51:36] e2_pairs trained/next types: 168/651 (26%) elapsed 2m30s, ETA 7m12s
+[2026-12-07 09:52:00] e2_pairs trained/next types: 192/651 (29%) elapsed 2m54s, ETA 6m56s
+[2026-12-07 09:52:21] e2_pairs trained/next types: 216/651 (33%) elapsed 3m16s, ETA 6m34s
+[2026-12-07 09:52:44] e2_pairs trained/next types: 240/651 (37%) elapsed 3m39s, ETA 6m14s
+[2026-12-07 09:53:08] e2_pairs trained/next types: 264/651 (41%) elapsed 4m03s, ETA 5m56s
+[2026-12-07 09:53:31] e2_pairs trained/next types: 288/651 (44%) elapsed 4m25s, ETA 5m35s
+[2026-12-07 09:53:52] e2_pairs trained/next types: 312/651 (48%) elapsed 4m47s, ETA 5m12s
+[2026-12-07 09:54:15] e2_pairs trained/next types: 336/651 (52%) elapsed 5m09s, ETA 4m50s
+[2026-12-07 09:54:39] e2_pairs trained/next types: 360/651 (55%) elapsed 5m33s, ETA 4m29s
+[2026-12-07 09:55:02] e2_pairs trained/next types: 384/651 (59%) elapsed 5m57s, ETA 4m08s
+[2026-12-07 09:55:25] e2_pairs trained/next types: 408/651 (63%) elapsed 6m19s, ETA 3m46s
+[2026-12-07 09:55:47] e2_pairs trained/next types: 432/651 (66%) elapsed 6m42s, ETA 3m24s
+[2026-12-07 09:56:08] e2_pairs trained/next types: 456/651 (70%) elapsed 7m02s, ETA 3m01s
+[2026-12-07 09:56:29] e2_pairs trained/next types: 480/651 (74%) elapsed 7m23s, ETA 2m38s
+[2026-12-07 09:57:03] e2_pairs trained/next types: 504/651 (77%) elapsed 7m57s, ETA 2m19s
+[2026-12-07 09:57:28] e2_pairs trained/next types: 528/651 (81%) elapsed 8m22s, ETA 1m57s
+[2026-12-07 09:57:50] e2_pairs trained/next types: 552/651 (85%) elapsed 8m44s, ETA 1m34s
+[2026-12-07 09:58:14] e2_pairs trained/next types: 576/651 (88%) elapsed 9m09s, ETA 1m11s
+[2026-12-07 09:58:39] e2_pairs trained/next types: 600/651 (92%) elapsed 9m34s, ETA 49s
+[2026-12-07 09:59:06] e2_pairs trained/next types: 624/651 (96%) elapsed 10m01s, ETA 26s
+[2026-12-07 09:59:34] e2_pairs trained/next types: 651/651 (100%) elapsed 10m29s, ETA 0s
+[2026-12-07 09:59:35] e2_pairs trained/next: 20832 pairs, 20832 reference pairs, 629.6s; random-subspace check E[v]/(k/d) = 0.997
+[2026-12-07 09:59:36] === stage e2_pairs done in 10m32s
+[2026-12-07 09:59:36] ##### jhu-clsp/ettin-decoder-17m: e2_pairs
+[2026-12-07 09:59:36] === stage e2_pairs (full) -> runs/rg/ettin17m/ettin-decoder
+Loading weights:   0%|          | 0/62 [00:00<?, ?it/s]Loading weights: 100%|██████████| 62/62 [00:00<00:00, 32632.31it/s]
+[2026-12-07 09:59:36] loaded trained jhu-clsp/ettin-decoder-17m on mps in 0.4s (read offset -1, causal True)
+[2026-12-07 10:00:01] e2_pairs trained/next types: 24/651 (4%) elapsed 24s, ETA 10m23s
+[2026-12-07 10:00:22] e2_pairs trained/next types: 48/651 (7%) elapsed 45s, ETA 9m24s
+[2026-12-07 10:00:44] e2_pairs trained/next types: 72/651 (11%) elapsed 1m07s, ETA 8m56s
+[2026-12-07 10:01:07] e2_pairs trained/next types: 96/651 (15%) elapsed 1m30s, ETA 8m41s
+[2026-12-07 10:01:28] e2_pairs trained/next types: 120/651 (18%) elapsed 1m51s, ETA 8m10s
+[2026-12-07 10:01:49] e2_pairs trained/next types: 144/651 (22%) elapsed 2m12s, ETA 7m44s
+[2026-12-07 10:02:13] e2_pairs trained/next types: 168/651 (26%) elapsed 2m36s, ETA 7m28s
+[2026-12-07 10:02:35] e2_pairs trained/next types: 192/651 (29%) elapsed 2m58s, ETA 7m05s
+[2026-12-07 10:02:57] e2_pairs trained/next types: 216/651 (33%) elapsed 3m20s, ETA 6m43s
+[2026-12-07 10:03:22] e2_pairs trained/next types: 240/651 (37%) elapsed 3m45s, ETA 6m26s
+[2026-12-07 10:03:46] e2_pairs trained/next types: 264/651 (41%) elapsed 4m09s, ETA 6m05s
+[2026-12-07 10:04:11] e2_pairs trained/next types: 288/651 (44%) elapsed 4m34s, ETA 5m45s
+[2026-12-07 10:04:34] e2_pairs trained/next types: 312/651 (48%) elapsed 4m57s, ETA 5m23s
+[2026-12-07 10:04:58] e2_pairs trained/next types: 336/651 (52%) elapsed 5m21s, ETA 5m01s
+[2026-12-07 10:05:27] e2_pairs trained/next types: 360/651 (55%) elapsed 5m50s, ETA 4m43s
+[2026-12-07 10:05:59] e2_pairs trained/next types: 384/651 (59%) elapsed 6m22s, ETA 4m25s
+[2026-12-07 10:06:27] e2_pairs trained/next types: 408/651 (63%) elapsed 6m50s, ETA 4m04s
+[2026-12-07 10:06:52] e2_pairs trained/next types: 432/651 (66%) elapsed 7m15s, ETA 3m41s
+[2026-12-07 10:07:19] e2_pairs trained/next types: 456/651 (70%) elapsed 7m42s, ETA 3m18s
+[2026-12-07 10:07:45] e2_pairs trained/next types: 480/651 (74%) elapsed 8m08s, ETA 2m54s
+[2026-12-07 10:08:08] e2_pairs trained/next types: 504/651 (77%) elapsed 8m31s, ETA 2m29s
+[2026-12-07 10:08:31] e2_pairs trained/next types: 528/651 (81%) elapsed 8m54s, ETA 2m04s
+[2026-12-07 10:08:51] e2_pairs trained/next types: 552/651 (85%) elapsed 9m14s, ETA 1m39s
+[2026-12-07 10:09:11] e2_pairs trained/next types: 576/651 (88%) elapsed 9m34s, ETA 1m15s
+[2026-12-07 10:09:33] e2_pairs trained/next types: 600/651 (92%) elapsed 9m56s, ETA 51s
+[2026-12-07 10:09:56] e2_pairs trained/next types: 624/651 (96%) elapsed 10m19s, ETA 27s
+[2026-12-07 10:10:21] e2_pairs trained/next types: 651/651 (100%) elapsed 10m44s, ETA 0s
+[2026-12-07 10:10:24] e2_pairs trained/next: 20832 pairs, 20832 reference pairs, 647.2s; random-subspace check E[v]/(k/d) = 1.002
+[2026-12-07 10:10:25] loaded init jhu-clsp/ettin-decoder-17m on mps in 1.7s (read offset -1, causal True)
+[2026-12-07 10:10:51] e2_pairs init/next types: 24/651 (4%) elapsed 25s, ETA 10m58s
+[2026-12-07 10:11:14] e2_pairs init/next types: 48/651 (7%) elapsed 48s, ETA 10m03s
+[2026-12-07 10:11:38] e2_pairs init/next types: 72/651 (11%) elapsed 1m12s, ETA 9m37s
+[2026-12-07 10:12:02] e2_pairs init/next types: 96/651 (15%) elapsed 1m36s, ETA 9m16s
+[2026-12-07 10:12:26] e2_pairs init/next types: 120/651 (18%) elapsed 2m00s, ETA 8m51s
+[2026-12-07 10:12:47] e2_pairs init/next types: 144/651 (22%) elapsed 2m22s, ETA 8m19s
+[2026-12-07 10:13:08] e2_pairs init/next types: 168/651 (26%) elapsed 2m43s, ETA 7m48s
+[2026-12-07 10:13:30] e2_pairs init/next types: 192/651 (29%) elapsed 3m04s, ETA 7m20s
+[2026-12-07 10:13:52] e2_pairs init/next types: 216/651 (33%) elapsed 3m26s, ETA 6m55s
+[2026-12-07 10:14:12] e2_pairs init/next types: 240/651 (37%) elapsed 3m46s, ETA 6m28s
+[2026-12-07 10:14:33] e2_pairs init/next types: 264/651 (41%) elapsed 4m07s, ETA 6m02s
+[2026-12-07 10:14:54] e2_pairs init/next types: 288/651 (44%) elapsed 4m28s, ETA 5m38s
+[2026-12-07 10:15:15] e2_pairs init/next types: 312/651 (48%) elapsed 4m49s, ETA 5m14s
+[2026-12-07 10:15:35] e2_pairs init/next types: 336/651 (52%) elapsed 5m09s, ETA 4m50s
+[2026-12-07 10:15:55] e2_pairs init/next types: 360/651 (55%) elapsed 5m29s, ETA 4m26s
+[2026-12-07 10:16:14] e2_pairs init/next types: 384/651 (59%) elapsed 5m49s, ETA 4m02s
+[2026-12-07 10:16:39] e2_pairs init/next types: 408/651 (63%) elapsed 6m13s, ETA 3m42s
+[2026-12-07 10:17:01] e2_pairs init/next types: 432/651 (66%) elapsed 6m35s, ETA 3m20s
+[2026-12-07 10:17:21] e2_pairs init/next types: 456/651 (70%) elapsed 6m56s, ETA 2m58s
+[2026-12-07 10:17:42] e2_pairs init/next types: 480/651 (74%) elapsed 7m16s, ETA 2m35s
+[2026-12-07 10:18:04] e2_pairs init/next types: 504/651 (77%) elapsed 7m38s, ETA 2m14s
+[2026-12-07 10:18:24] e2_pairs init/next types: 528/651 (81%) elapsed 7m58s, ETA 1m51s
+[2026-12-07 10:18:44] e2_pairs init/next types: 552/651 (85%) elapsed 8m19s, ETA 1m29s
+[2026-12-07 10:19:04] e2_pairs init/next types: 576/651 (88%) elapsed 8m38s, ETA 1m07s
+[2026-12-07 10:19:22] e2_pairs init/next types: 600/651 (92%) elapsed 8m56s, ETA 46s
+[2026-12-07 10:19:40] e2_pairs init/next types: 624/651 (96%) elapsed 9m15s, ETA 24s
+[2026-12-07 10:20:02] e2_pairs init/next types: 651/651 (100%) elapsed 9m36s, ETA 0s
+[2026-12-07 10:20:02] e2_pairs init/next: 20832 pairs, 20832 reference pairs, 576.7s; random-subspace check E[v]/(k/d) = 1.000
+[2026-12-07 10:20:04] === stage e2_pairs done in 20m28s
+[2026-12-07 10:20:04] ##### bert-base-uncased: e2_pairs (top-K, K = 256)
+[2026-12-07 10:20:04] === stage e2_pairs (full) -> runs/rg/m1_recheck
+Loading weights:   0%|          | 0/202 [00:00<?, ?it/s]Loading weights: 100%|██████████| 202/202 [00:00<00:00, 9586.55it/s]
+[2026-12-07 10:20:05] loaded trained bert-base-uncased on mps in 0.7s (read offset 0, causal False)
+[2026-12-07 10:20:22] e2_pairs trained/masked types: 30/690 (4%) elapsed 16s, ETA 5m58s
+[2026-12-07 10:20:39] e2_pairs trained/masked types: 60/690 (9%) elapsed 33s, ETA 5m52s
+[2026-12-07 10:20:56] e2_pairs trained/masked types: 90/690 (13%) elapsed 50s, ETA 5m33s
+[2026-12-07 10:21:11] e2_pairs trained/masked types: 120/690 (17%) elapsed 1m05s, ETA 5m11s
+[2026-12-07 10:21:29] e2_pairs trained/masked types: 150/690 (22%) elapsed 1m23s, ETA 5m00s
+[2026-12-07 10:21:47] e2_pairs trained/masked types: 180/690 (26%) elapsed 1m41s, ETA 4m46s
+[2026-12-07 10:22:02] e2_pairs trained/masked types: 204/690 (30%) elapsed 1m56s, ETA 4m37s
+[2026-12-07 10:22:18] e2_pairs trained/masked types: 228/690 (33%) elapsed 2m12s, ETA 4m28s
+[2026-12-07 10:22:33] e2_pairs trained/masked types: 252/690 (37%) elapsed 2m27s, ETA 4m16s
+[2026-12-07 10:22:48] e2_pairs trained/masked types: 276/690 (40%) elapsed 2m43s, ETA 4m04s
+[2026-12-07 10:23:04] e2_pairs trained/masked types: 294/690 (43%) elapsed 2m58s, ETA 3m59s
+[2026-12-07 10:23:20] e2_pairs trained/masked types: 318/690 (46%) elapsed 3m15s, ETA 3m48s
+[2026-12-07 10:23:37] e2_pairs trained/masked types: 342/690 (50%) elapsed 3m31s, ETA 3m35s
+[2026-12-07 10:23:52] e2_pairs trained/masked types: 366/690 (53%) elapsed 3m47s, ETA 3m21s
+[2026-12-07 10:24:10] e2_pairs trained/masked types: 396/690 (57%) elapsed 4m04s, ETA 3m01s
+[2026-12-07 10:24:27] e2_pairs trained/masked types: 426/690 (62%) elapsed 4m21s, ETA 2m42s
+[2026-12-07 10:24:42] e2_pairs trained/masked types: 450/690 (65%) elapsed 4m36s, ETA 2m27s
+[2026-12-07 10:24:58] e2_pairs trained/masked types: 474/690 (69%) elapsed 4m52s, ETA 2m13s
+[2026-12-07 10:25:16] e2_pairs trained/masked types: 504/690 (73%) elapsed 5m10s, ETA 1m54s
+[2026-12-07 10:25:33] e2_pairs trained/masked types: 534/690 (77%) elapsed 5m27s, ETA 1m36s
+[2026-12-07 10:25:50] e2_pairs trained/masked types: 564/690 (82%) elapsed 5m44s, ETA 1m17s
+[2026-12-07 10:26:09] e2_pairs trained/masked types: 594/690 (86%) elapsed 6m03s, ETA 59s
+[2026-12-07 10:26:26] e2_pairs trained/masked types: 624/690 (90%) elapsed 6m21s, ETA 40s
+[2026-12-07 10:26:44] e2_pairs trained/masked types: 648/690 (94%) elapsed 6m38s, ETA 26s
+[2026-12-07 10:27:01] e2_pairs trained/masked types: 678/690 (98%) elapsed 6m56s, ETA 7s
+[2026-12-07 10:27:10] e2_pairs trained/masked types: 690/690 (100%) elapsed 7m04s, ETA 0s
+[2026-12-07 10:27:10] e2_pairs trained/masked: 22080 pairs, 22080 reference pairs, 425.1s; random-subspace check E[v]/(k/d) = 0.999
+[2026-12-07 10:27:30] e2_pairs trained/visible types: 30/690 (4%) elapsed 18s, ETA 6m36s
+[2026-12-07 10:27:47] e2_pairs trained/visible types: 66/690 (10%) elapsed 36s, ETA 5m36s
+[2026-12-07 10:28:04] e2_pairs trained/visible types: 102/690 (15%) elapsed 52s, ETA 5m00s
+[2026-12-07 10:28:21] e2_pairs trained/visible types: 138/690 (20%) elapsed 1m09s, ETA 4m36s
+[2026-12-07 10:28:37] e2_pairs trained/visible types: 168/690 (24%) elapsed 1m26s, ETA 4m26s
+[2026-12-07 10:28:54] e2_pairs trained/visible types: 198/690 (29%) elapsed 1m42s, ETA 4m14s
+[2026-12-07 10:29:10] e2_pairs trained/visible types: 234/690 (34%) elapsed 1m59s, ETA 3m51s
+[2026-12-07 10:29:27] e2_pairs trained/visible types: 270/690 (39%) elapsed 2m16s, ETA 3m31s
+[2026-12-07 10:29:45] e2_pairs trained/visible types: 300/690 (43%) elapsed 2m33s, ETA 3m19s
+[2026-12-07 10:30:02] e2_pairs trained/visible types: 336/690 (49%) elapsed 2m50s, ETA 3m00s
+[2026-12-07 10:30:19] e2_pairs trained/visible types: 372/690 (54%) elapsed 3m08s, ETA 2m41s
+[2026-12-07 10:30:36] e2_pairs trained/visible types: 408/690 (59%) elapsed 3m25s, ETA 2m22s
+[2026-12-07 10:30:53] e2_pairs trained/visible types: 438/690 (63%) elapsed 3m42s, ETA 2m08s
+[2026-12-07 10:31:08] e2_pairs trained/visible types: 468/690 (68%) elapsed 3m57s, ETA 1m52s
+[2026-12-07 10:31:26] e2_pairs trained/visible types: 504/690 (73%) elapsed 4m14s, ETA 1m34s
+[2026-12-07 10:31:41] e2_pairs trained/visible types: 534/690 (77%) elapsed 4m30s, ETA 1m19s
+[2026-12-07 10:32:01] e2_pairs trained/visible types: 570/690 (83%) elapsed 4m49s, ETA 1m01s
+[2026-12-07 10:32:18] e2_pairs trained/visible types: 606/690 (88%) elapsed 5m06s, ETA 42s
+[2026-12-07 10:32:35] e2_pairs trained/visible types: 642/690 (93%) elapsed 5m23s, ETA 24s
+[2026-12-07 10:32:52] e2_pairs trained/visible types: 678/690 (98%) elapsed 5m40s, ETA 6s
+[2026-12-07 10:32:58] e2_pairs trained/visible types: 690/690 (100%) elapsed 5m46s, ETA 0s
+[2026-12-07 10:32:58] e2_pairs trained/visible: 22080 pairs, 22080 reference pairs, 347.9s; random-subspace check E[v]/(k/d) = 0.988
+[2026-12-07 10:33:00] === stage e2_pairs done in 12m56s

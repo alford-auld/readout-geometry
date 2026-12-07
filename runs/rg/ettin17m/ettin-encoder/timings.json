@@ -1,0 +1,56 @@
+{
+ "extract": {
+  "runs": [
+   {
+    "seconds": 252.2,
+    "finished": "2026-12-07 01:24:22"
+   }
+  ],
+  "seconds": 252.2
+ },
+ "e1": {
+  "runs": [
+   {
+    "seconds": 3044.8,
+    "finished": "2026-12-07 02:17:46"
+   }
+  ],
+  "seconds": 3044.8
+ },
+ "e2": {
+  "runs": [
+   {
+    "seconds": 8329.2,
+    "finished": "2026-12-07 05:40:37"
+   }
+  ],
+  "seconds": 8329.2
+ },
+ "e2_pairs": {
+  "runs": [
+   {
+    "seconds": 2268.0,
+    "finished": "2026-12-07 09:12:31"
+   }
+  ],
+  "seconds": 2268.0
+ },
+ "e2_shufpool": {
+  "runs": [
+   {
+    "seconds": 3229.6,
+    "finished": "2026-12-07 11:27:03"
+   }
+  ],
+  "seconds": 3229.6
+ },
+ "e2_topk": {
+  "runs": [
+   {
+    "seconds": 240.8,
+    "finished": "2026-12-07 11:48:36"
+   }
+  ],
+  "seconds": 240.8
+ }
+}

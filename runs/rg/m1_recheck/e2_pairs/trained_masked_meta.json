@@ -1,0 +1,13 @@
+{
+ "d": 768,
+ "m": 64,
+ "block_types": 6,
+ "n_types": 690,
+ "fisher": "top-K, K = 256",
+ "random_subspace_check": {
+  "mean_v_over_k_d": 0.9986359963043487,
+  "sd": 0.18640374609016286,
+  "n": 640
+ },
+ "seconds": 425.08270502090454
+}

@@ -1,0 +1,34 @@
+{
+ "trained": {
+  "read_offset": -1,
+  "wrong_offset": 0,
+  "n_rows": 512,
+  "conditions": {
+   "next": {
+    "acc_read_offset": 0.294921875,
+    "acc_wrong_offset": 0.0,
+    "nll_read_offset": 4.3707969188690186
+   }
+  },
+  "max_abs_logit_diff_split_vs_hf": 0.0,
+  "max_abs_logit": 32.27532958984375,
+  "head_split_ok": true,
+  "offset_ok": true
+ },
+ "init": {
+  "read_offset": -1,
+  "wrong_offset": 0,
+  "n_rows": 512,
+  "conditions": {
+   "next": {
+    "acc_read_offset": 0.0,
+    "acc_wrong_offset": 0.0,
+    "nll_read_offset": 10.856462270021439
+   }
+  },
+  "max_abs_logit_diff_split_vs_hf": 0.0,
+  "max_abs_logit": 1.581928014755249,
+  "head_split_ok": true,
+  "offset_ok": false
+ }
+}
